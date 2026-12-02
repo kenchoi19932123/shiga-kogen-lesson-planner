@@ -5,12 +5,39 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>志賀高原滑雪選課</title>
   <meta name="description" content="比較志賀高原六間滑雪學校的私人課程價目、教練、集合點及公開評論。">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="data.js"></script>
-  <script defer src="reviews.js"></script>
-  <script defer src="evidence.js"></script>
-  <script defer src="catalogue.js"></script>
-  <script defer src="app.js"></script>
+  <style>
+:root{color-scheme:light;--ink:#172521;--muted:#52645e;--paper:#f5f7f4;--white:#fff;--fir:#123c31;--leaf:#246854;--soft:#e6f0ea;--line:#d9e3db;--lime:#d5ee9c;--sun:#987020;--radius:15px;--shadow:0 10px 28px #1733280b;font:16px/1.6 'Segoe UI','PingFang HK','Noto Sans TC',system-ui,sans-serif}
+*,*::before,*::after{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:92px}body{margin:0;background:var(--paper);color:var(--ink)}[hidden]{display:none!important}a{color:var(--leaf);text-underline-offset:4px}a:hover{color:#0a382b}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.52}p,h1,h2,h3,h4{margin:0}h2,h3,h4{line-height:1.27}h2{font-size:clamp(1.9rem,4vw,2.55rem);letter-spacing:-.04em}h3{font-size:1.17rem;letter-spacing:-.02em}h4{font-size:1rem}p+ p{margin-top:.5rem}small,.fineprint{font-size:.82rem;color:var(--muted)}.muted{color:var(--muted);font-size:.94rem}.wrap{width:min(1240px,calc(100% - 72px));margin-inline:auto}.row{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem}.skip{position:fixed;z-index:10;top:10px;left:15px;background:white;padding:.6rem;transform:translateY(-150%)}.skip:focus{transform:none}:focus-visible{outline:3px solid #2d9471;outline-offset:3px}
+.top{position:sticky;z-index:5;top:0;background:#fafcf9f7;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.top-inner{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:1rem}.brand{text-decoration:none;display:flex;gap:.65rem;align-items:center;font-size:1rem;font-weight:780;color:var(--ink);line-height:1.12;white-space:nowrap}.brand small{display:block;font-size:.77rem;font-weight:600;margin-top:.2rem}.brand-mark{height:35px;width:35px;display:grid;place-items:center;border-radius:9px;background:var(--fir);color:var(--lime);font-size:1.4rem}.top nav{display:flex;align-items:center;gap:clamp(.65rem,2.1vw,2rem)}.top nav a{text-decoration:none;color:var(--ink);font-weight:620;font-size:.92rem;white-space:nowrap}.top nav a:hover{color:var(--leaf);text-decoration:underline}.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;min-height:43px;padding:.48rem .9rem;border:1px solid transparent;border-radius:9px;text-decoration:none;font-weight:680;font-size:.91rem;line-height:1.18;white-space:nowrap}.btn.primary{color:#173327;background:var(--lime)}.btn.primary:hover{background:#e4f8b5}.btn.outline{color:var(--fir);background:var(--white);border-color:var(--line)}.btn.outline:hover,.btn.outline[aria-pressed=true]{background:var(--soft);border-color:#82ad9a}.btn.dark{background:var(--fir);color:white}.btn.dark:hover{background:var(--leaf)}.btn.glass{color:white;background:#10282076;border-color:#ffffff75}.btn.glass:hover{background:#102820b5}.btn.compact{min-height:35px;font-size:.8rem}.btn.compact span{border-radius:40px;background:var(--soft);min-width:1.3rem;text-align:center;padding:.11rem}.hero{isolation:isolate;position:relative;color:white;background:#193d33;background-image:linear-gradient(90deg,#0d2923f5 0%,#102d25da 29%,#0e262257 64%,#0c23162b 100%),url('https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/IwasugeyamaSkiArea.jpg/1280px-IwasugeyamaSkiArea.jpg');background-size:cover;background-position:center 56%}.hero-inner{min-height:430px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding-block:48px}.eyebrow{font-weight:760;letter-spacing:.115em;color:var(--leaf);font-size:.83rem}.hero-meta{color:var(--lime);margin-bottom:.85rem}.hero h1{font-size:clamp(2.7rem,6.2vw,5.45rem);line-height:1.045;letter-spacing:-.07em;font-weight:800}.hero-summary{max-width:32rem;color:#f0f6f2;margin-top:1rem;font-size:1.05rem}.hero-actions{margin-top:1.45rem}.photo-credit{position:absolute;right:20px;bottom:12px;color:white;background:#1b332bc0;border-radius:4px;padding:2px 6px;font-size:.74rem;text-decoration:none}.photo-credit:hover{color:white;text-decoration:underline}.trip-note{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:.95rem;margin-top:1.2rem;background:#e8f1e9;border:1px solid #d7e5d9;border-radius:12px;padding:.9rem 1.1rem}.trip-note .signal{width:11px;height:11px;border-radius:50%;background:#a87421}.trip-note p{font-size:.88rem;color:var(--muted)}.trip-note a{font-size:.88rem;font-weight:670;white-space:nowrap}.section{margin-top:4rem}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1.3rem}.section-head p{margin-top:.25rem}.section-head .eyebrow{margin-bottom:.35rem}.panel,.filter-box,.school-card{background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}.filter-box{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.85rem 1rem;padding:1.2rem}.filter-box label,.review-filters label,.inline-field,.enquiry label{font-weight:670;font-size:.88rem;line-height:1.35;color:#354943}.inline-field{flex:0 0 min(155px,40%)}select,input[type=search],textarea{display:block;width:100%;min-height:43px;margin-top:.38rem;padding:.42rem .7rem;color:var(--ink);background:#fbfdfa;border:1px solid #cbd9cf;border-radius:7px}select{appearance:none;padding-right:2rem;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 14 14'%3E%3Cpath d='m3 5 4 4 4-4' fill='none' stroke='%23445d52' stroke-width='1.5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right .63rem center}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin:1rem 0}.stat{background:#edf3ee;border:1px solid #dae7dd;border-radius:12px;padding:.86rem 1rem}.stat strong{font-size:1.48rem;display:block;line-height:1.2;color:var(--fir);font-variant-numeric:tabular-nums}.stat span{font-size:.83rem;color:var(--muted)}.price-grid{display:grid;grid-template-columns:minmax(0,2.25fr) minmax(260px,1fr);gap:1rem}.panel{padding:1.2rem}.panel-head{display:flex;align-items:flex-start;justify-content:space-between;gap:.65rem;flex-wrap:wrap;margin-bottom:1rem}.panel-head p{margin-top:.22rem}.segments{display:inline-flex;align-items:center;gap:3px;padding:3px;border-radius:8px;background:#eaf0ea}.segments button{padding:.34rem .66rem;border:0;border-radius:6px;background:transparent;font-size:.83rem;color:var(--muted);white-space:nowrap}.segments button[aria-pressed=true]{color:var(--fir);background:white;font-weight:740;box-shadow:0 1px 4px #0a2e251c}.chart{display:grid;gap:.8rem}.bar-row{display:grid;grid-template-columns:9rem minmax(0,1fr) 6rem;gap:.5rem;align-items:center;font-size:.9rem}.bar-row>a{font-weight:670;overflow-wrap:anywhere}.track{position:relative;display:block;height:15px;background:#ebf0ec;border-radius:5px;overflow:hidden}.track span{display:block;height:100%;background:#4b917b;border-radius:5px}.bar-row:first-child .track span{background:#216650}.bar-value{text-align:right;font-variant-numeric:tabular-nums;font-weight:720}.chart-info{border-top:1px solid var(--line);padding-top:.65rem;min-height:2.5rem;font-size:.88rem;color:var(--muted)}.fit{color:#ebf6ee;background:var(--fir);border-color:var(--fir)}.fit h3{color:white}.fit-card{padding:.7rem 0;border-bottom:1px solid #ffffff27}.fit-card span{color:var(--lime);font-size:.86rem;font-weight:740}.fit-card p{font-size:.87rem;margin-top:.18rem}.fit>a{display:inline-block;margin-top:.65rem;color:white;font-size:.88rem}.table-panel{margin-top:1rem}.fineprint{margin-top:.75rem}.checkbox{display:flex;align-items:center;gap:.48rem;font-size:.88rem;cursor:pointer;white-space:nowrap}.checkbox input{width:17px;height:17px;accent-color:var(--leaf)}.table-scroll{overflow:auto;border:1px solid var(--line);border-radius:9px}table{width:100%;border-collapse:collapse;text-align:left;font-size:.9rem}th,td{padding:.66rem .78rem;border-bottom:1px solid #e4ebe5;vertical-align:top}thead th{background:#eff5ef;color:#32483e;white-space:nowrap}tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}tbody tr:hover{background:#f6faf6}.data-table{min-width:700px}.data-table td:first-child,.data-table td:nth-child(3),.data-table td:nth-child(4){white-space:nowrap}.money{font-weight:750;white-space:nowrap;font-variant-numeric:tabular-nums;color:var(--fir)}.secondary{display:block;font-size:.8rem;color:var(--muted)}.empty{padding:1rem;background:#f0f5f1;border-radius:9px;color:var(--muted)}.warning{color:#78541c}.flag{display:inline-block;padding:.13rem .5rem;border-radius:30px;background:#e6f1e8;color:var(--fir);font-weight:700;font-size:.78rem}.flag.amber{background:#f8efdc;color:#75511c}.school-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}.school-card{scroll-margin-top:85px;padding:1.2rem;border-top:4px solid #447e68;display:flex;flex-direction:column;gap:.8rem}.school-card[data-area=north]{border-top-color:#49788a}.school-card h3{font-size:1.38rem}.school-card dl{display:grid;grid-template-columns:minmax(5em,6em) 1fr;gap:.45rem .85rem;margin:0;font-size:.91rem}.school-card dt{color:var(--muted);font-weight:700}.school-card dd{margin:0}.school-card .alert-text{background:#faf4e9;border-radius:7px;padding:.55rem .65rem;font-size:.86rem}.school-card details{border-top:1px solid var(--line);padding-top:.7rem}.school-card summary,.scope summary{font-weight:700;cursor:pointer}.school-card details dl{margin-top:.65rem}.school-card .row{margin-top:auto}.source-links{display:flex;gap:.25rem .75rem;flex-wrap:wrap}.source-links a{font-size:.84rem}.compare-table{min-width:530px}.compare-table th:first-child{width:115px}.compare-table td{min-width:142px}.review-filters{display:grid;grid-template-columns:1fr 1fr 2fr;gap:1rem;margin-bottom:1rem}.source-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.65rem;margin:.7rem 0 1rem}.source{border:1px solid var(--line);background:#f7faf7;padding:.65rem;border-radius:8px;font-size:.85rem}.source a{font-weight:720}.source p{margin-top:.2rem;color:var(--muted);font-size:.83rem}.review-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem;margin-bottom:1rem}.review-card{border:1px solid var(--line);border-radius:9px;padding:.75rem;font-size:.89rem}.review-card h3{margin:.35rem 0;font-size:1.01rem}.review-card small{font-size:.81rem}.review-card a{display:inline-block;margin-top:.5rem;font-size:.83rem}.scope{border-top:1px solid var(--line);padding-top:.8rem;margin-top:1rem;font-size:.9rem}.scope p{margin-top:.4rem;color:var(--muted)}.plan-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:1rem}.checklist ul{padding-left:1.2rem}.checklist li+li{margin-top:.45rem}.enquiry{display:grid;gap:.7rem}.enquiry textarea{resize:vertical;font-size:.89rem}.enquiry #copy-status:empty{display:none}footer{margin-top:4rem;border-top:1px solid var(--line)}.footer-inner{padding:1.25rem 0;display:flex;gap:1rem;flex-wrap:wrap;font-size:.83rem;color:var(--muted)}.footer-inner span{margin-right:auto}
+@media(max-width:1020px){.price-grid{grid-template-columns:minmax(0,1.65fr) minmax(245px,1fr)}.bar-row{grid-template-columns:7.35rem 1fr 5rem}.source-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){html{scroll-padding-top:108px}.wrap{width:calc(100% - 30px)}.top-inner{display:grid;grid-template-columns:1fr auto;gap:.35rem;min-height:62px;padding-block:.48rem}.top nav{grid-area:2/1/3/3;overflow:auto;gap:1.2rem;padding:.1rem 0}.top nav a{font-size:.82rem}.hero-inner{min-height:380px}.hero{background-position:61% center}.trip-note{grid-template-columns:auto 1fr;gap:.55rem}.trip-note .row{grid-column:2}.section{margin-top:3rem}.filter-box{grid-template-columns:repeat(2,minmax(0,1fr));padding:.85rem;gap:.62rem}.stats{gap:.5rem}.stat{padding:.57rem .6rem}.stat strong{font-size:1.1rem}.stat span{font-size:.77rem}.price-grid,.school-grid,.plan-grid{grid-template-columns:1fr}.panel{padding:.85rem}.school-card{padding:1rem}.review-filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:.65rem}.review-filters label:last-child{grid-column:span 2}.review-list{grid-template-columns:1fr}.section-head{align-items:flex-start}.table-panel .panel-head{gap:.4rem}.school-card dl{grid-template-columns:minmax(4em,5em) 1fr}.hero-summary{max-width:20rem}}
+@media(max-width:380px){.wrap{width:calc(100% - 22px)}.source-grid{grid-template-columns:1fr}.bar-row{grid-template-columns:6.5rem 1fr 4.7rem;font-size:.82rem}.photo-credit{font-size:.66rem}.section-head .btn{padding:.4rem .6rem;font-size:.79rem}.school-card .row{gap:.45rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.fit-card a{color:#fff8e6;font-weight:670}.fit-card a:hover{color:var(--lime)}.school-card header .flag{margin-bottom:.38rem}.school-card .source-links{margin-top:.65rem}.data-table td:first-child .btn{margin-top:.32rem}.source-browser{margin:.55rem 0 1rem}.source-browser summary{cursor:pointer;font-weight:700;color:var(--fir);font-size:.92rem}.review-card .flag{margin-bottom:.28rem}.review-filters{grid-template-columns:1fr 1fr 1fr 1.4fr}.review-list .empty{grid-column:1/-1}@media(max-width:760px){.review-filters{grid-template-columns:repeat(2,minmax(0,1fr))}.review-filters label:last-child{grid-column:auto}}@media(max-width:390px){.review-filters label:last-child{grid-column:span 2}}
+.school-pickup{background:#eef6f0;border-radius:8px;padding:.63rem .72rem;font-size:.86rem}.school-pickup strong{color:var(--fir)}.school-pickup p{margin:.16rem 0}.pickup-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.pickup-card{display:flex;flex-direction:column;align-items:flex-start;gap:.65rem}.pickup-card header h3{margin-top:.3rem;font-size:1.26rem}.pickup-card p,.pickup-card dd{font-size:.9rem}.pickup-card summary{cursor:pointer;font-weight:710;color:var(--fir);font-size:.9rem}.pickup-card dl{margin:.6rem 0 0}.pickup-card dt{font-weight:710;font-size:.85rem;color:var(--muted);margin-top:.53rem}.pickup-card dd{margin:0}.pickup-card .source-links{padding-top:.3rem;margin-top:auto}.review-chooser{border:0;margin:0 0 1rem;padding:0}.review-chooser legend{font-weight:740;font-size:.94rem;margin-bottom:.4rem}.review-school-buttons{display:flex;gap:.42rem;flex-wrap:wrap}.review-school-buttons .btn[aria-pressed=true]{background:var(--fir);color:#fff;border-color:var(--fir)}#review-evidence-gap{margin-top:.75rem}.review-list{margin-top:.75rem}.original{margin-top:.56rem;padding:.45rem .64rem;background:#edf4ef;border-inline-start:3px solid #71a390;border-radius:5px}.original blockquote{margin:.12rem 0;color:var(--ink);font-size:.91rem;overflow-wrap:anywhere}.analysis-panel{margin-top:1rem;padding:1.5rem;background:#f7faf6}.analysis-panel>h3{font-size:clamp(1.35rem,3vw,1.92rem);margin:.3rem 0}.analysis-verdict{font-size:1rem;line-height:1.65;font-weight:680;margin:.4rem 0 1rem}.analysis-coverage{padding:.75rem .9rem;border-radius:8px;background:#dfebe2}.analysis-coverage p{margin-top:.24rem;font-size:.91rem}.analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin-top:1rem}.analysis-grid section{background:#fff;border:1px solid var(--line);padding:.85rem;border-radius:9px}.analysis-grid h4{color:var(--fir);margin-bottom:.42rem}.analysis-grid p,.analysis-questions li{font-size:.93rem;line-height:1.65}.analysis-questions{margin:1.15rem 0 .8rem}.analysis-questions ol{padding-left:1.48rem}.analysis-questions li+li{margin-top:.45rem}@media(max-width:930px){.pickup-list{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:760px){.pickup-list,.analysis-grid{grid-template-columns:1fr}.analysis-panel{padding:1rem}.review-school-buttons .btn{min-height:38px;padding:.34rem .65rem}}
+
+input[type=date] {
+  display: block;
+  width: 100%;
+  min-height: 43px;
+  margin-top: .38rem;
+  padding: .42rem .7rem;
+  color: var(--ink);
+  background: #fbfdfa;
+  border: 1px solid #cbd9cf;
+  border-radius: 7px;
+}
+#catalogue-list th[scope=row] { font-weight: 650; }
+#catalogue-list .fineprint { margin-top: 0; }
+#catalogue-list .source-links { margin-top: auto; }
+.original blockquote + p { margin-top: .35rem; }
+
+</style>
+  
+  
+  
+  
+  
 </head>
 <body>
   <a class="skip" href="#main">跳到主要內容</a>
@@ -83,5 +110,3958 @@
   </main>
   <footer><div class="wrap footer-inner"><span>志賀高原滑雪選課 · 公開資料查核於 2026 年 12 月 3 日（香港時間）</span><a href="https://commons.wikimedia.org/wiki/File:IwasugeyamaSkiArea.jpg" target="_blank" rel="noopener">相片 JoelynnJoelynn</a><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></div></footer>
   <noscript>請啟用 JavaScript，以使用價目、候選和評論篩選。</noscript>
+<script>
+window.ShigaData = {
+  "schools": [
+    {
+      "id": "ys",
+      "name": "Y’s Snow & Outdoor School",
+      "short": "Y’s",
+      "area": "central",
+      "areaName": "一之瀨・志賀中央區",
+      "summary": "公布的短課私人班按 1–3 人收費，也有兒童、長者及適應性滑雪課程。英語教練名額需預先確認。",
+      "fit": "適合 1–3 人想先試一節、住一之瀨，或需要適應性滑雪支援的旅客。",
+      "language": "觀光協會列有英語。校方說明能接待海外客人的教練有限，請預先確認指派教練與英語總價。",
+      "audience": "雙板及單板，成人及兒童均有選項。",
+      "meeting": "一之瀨志賀 Grand Hotel 地庫 B1 為校方辦事處，確實集合點按預約確認。",
+      "coaches": "日本職業滑雪教師協會（SIA）公認。校方名單列出代表芹川正弘具 SIA AP IV／SB II 及適應性滑雪考官資格，校長三島光德具 SIA AP IV、適應性滑雪教師資格及曾任高山滑雪考官。這是公開師資例子，報名時請確認實際教練。",
+      "logistics": "私人課公開價不含纜車票。校方公布 1–4 小時方案，未列私人課固定開始時段。未查到適用的公開取消／雪況條款。",
+      "group": "4 人起自組團。校方列接待海外旅客的團體價為 2 小時 ¥30,000、全日 ¥45,000。另有個別適應性滑雪，2 小時 ¥25,000、4 小時 ¥35,000，特殊器材另計。",
+      "ask": "先問英語教練能否連日帶同一組、英語是否加價、每日最早時段，以及延遲開放的改期或退款安排。",
+      "email": "y.s-serikawa@kih.biglobe.ne.jp",
+      "phones": [
+        "＋81 269 24 2180",
+        "＋81 47 458 7861"
+      ],
+      "booking": "https://ys-outdoorschool.urkt.in/direct/offices/1191/courses",
+      "contact": "https://sia-japan.or.jp/official_school/school.html",
+      "source": "https://ys-outdoorschool.com/ski-school/",
+      "links": [
+        {
+          "label": "校方課程、價目及師資",
+          "url": "https://ys-outdoorschool.com/ski-school/"
+        },
+        {
+          "label": "SIA 公認校名單及電郵",
+          "url": "https://sia-japan.or.jp/official_school/school.html"
+        },
+        {
+          "label": "校方公司資料及辦事處",
+          "url": "https://ys-outdoorschool.com/company/"
+        },
+        {
+          "label": "觀光協會課程名錄",
+          "url": "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html"
+        }
+      ],
+      "englishByQuote": true
+    },
+    {
+      "id": "skiwi",
+      "name": "Skiwi Ski School",
+      "short": "Skiwi",
+      "area": "central",
+      "areaName": "一之瀨",
+      "summary": "想指定有公開資歷的教練，或在一之瀨上 1 至 6 小時私人課的人。",
+      "fit": "想指定有公開資歷的教練，或在一之瀨上 1 至 6 小時私人課的人。",
+      "language": "英語、日語、意大利語（先問）、西班牙語（先問）",
+      "audience": "初學至進階，5 歲起。5–6 歲建議一對一。雙板、單板需分配不同教練。每位教練最多 5 人。",
+      "meeting": "Hotel Khuls 一樓，近一之瀨 Family 雪道",
+      "coaches": "校方將私人課設計歸於 SIA 認證教練。Yuri Kitagami 是校方列出的 SIA Level 4、奧地利認證教練，日語與英語皆為母語水平。Tomo Fujiwara 是 SIA Level 4 和示範員，校方列出其英語有限。Ryo Hasegawa 是 SIA 單板 Level 2、雙板 Level 1，英語為基本水平。指定人選須看檔期。",
+      "logistics": "一般 09:30 開始，其他時段可洽。可安排部分志賀高原其他雪區，Sun Valley 或奧志賀加 ¥3,000，不到橫手山或熊之湯，無飯店接送。全天一般安排 1 小時午休，午休不計入課時。",
+      "costs": "價格包括最多 2 人。第 3 至第 5 人按課時逐位加價。英語每堂加 ¥2,000，Executive 價格比 Qualified 高 ¥3,000。雪票、裝備及午餐另計。30 分鐘延時︰Qualified ¥5,000，Executive ¥7,000。取消條款按訂單洽詢。",
+      "conditions": "擬上課日期的英語教練及連日同一人均需校方確認。",
+      "group": "只提供私人課。",
+      "ask": "請確認 擬上課日期 能否指定 Yuri 或另一位具相近資歷的英語教練、連日能否安排同一位，以及一之瀨初學地形關閉時的集合點與費用。",
+      "email": "skiwiskischool@gmail.com",
+      "phones": [
+        "+81 269 34 3355"
+      ],
+      "whatsapp": "https://wa.me/818061926397",
+      "booking": "https://www.skiwi-ski-school.com/en/book-online",
+      "contact": "https://www.skiwi-ski-school.com/contact-7",
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "links": [
+        {
+          "label": "Skiwi 官方私人課價目",
+          "url": "https://www.skiwi-ski-school.com/en/services-9"
+        },
+        {
+          "label": "Skiwi FAQ、集合及收費規則",
+          "url": "https://www.skiwi-ski-school.com/en/q-a"
+        },
+        {
+          "label": "Skiwi 教練資歷及語言",
+          "url": "https://www.skiwi-ski-school.com/en/%E8%A4%87%E8%A3%BD-about-us"
+        },
+        {
+          "label": "志賀高原觀光協會名錄",
+          "url": "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html#Skiwi"
+        }
+      ],
+      "englishByQuote": false
+    },
+    {
+      "id": "ride",
+      "name": "Ride Shiga",
+      "short": "Ride Shiga",
+      "area": "central",
+      "areaName": "一之瀨・志賀中央區",
+      "summary": "1–5 小時多種方案，最多 6 人以一位教練計價。志賀高原區內住宿可在酒店前台會合。",
+      "fit": "適合需要酒店集合、希望下午開始、想找公開列明經驗的單板教練，或需要有午餐的兒童團體班。",
+      "language": "校方確認英語授課；觀光協會另列意大利語、西班牙語，需預先確認。",
+      "audience": "雙板和單板，初學及較高階均可。兒童有獨立 4–12 歲團體班；私人課最低年齡未見公布。",
+      "meeting": "校址在 Hotel Khuls Shigakogen。私人課的志賀高原區內學員可在住宿前台會合，區外接送可詢價。團體課在一之瀨指定集合點，10:00 開始並須提前 15 分鐘。",
+      "coaches": "SIA 公認名單有列名。校方列雙板教練 Rafal 有逾十年任教經驗並自 2017 年帶志賀地區嚮導，單板教練 Adam 為 Level 3，列有 AST2 及 WFR，Aaron 列有 AST1 及 WFR。實際配對由校方確認。",
+      "logistics": "私人 4 小時方案彈性開課，含 3 小時雪上加 1 小時午休。私人 5 小時全日 10:00–15:00，實教 10:00–12:00 及 13:00–15:00。2 小時上午 10:00–12:00、下午 13:00–15:00；3 小時上午 09:00–12:00、下午 13:00–16:00。夜間 18:30 開始，2 小時 ¥29,000／教練、3 小時 ¥38,000／教練，視夜滑營運及實際課位。課費不含纜車票、裝備或保險，兒童私人班可加 ¥5,000／人與教練用餐。校方可因天氣、雪況或纜車調整地點或活動；校方取消時全額退款或改期。客方取消按通知距開課時間計，逾 7 日退 90%、7 日至 48 小時退 70%、48 至 24 小時退 50%、少於 24 小時不退款。",
+      "group": "一般雙板／單板團體 10:00–13:00 ¥15,000／人；10:00–15:00 ¥21,000／人，含一小時午休、餐費另計。4–12 歲兒童班 10:00–15:00 ¥22,000／人，最多 6 人，實教 4 小時及含午餐。",
+      "ask": "確認酒店集合是否需要交通費、授課坡道是否適合首學者、指定教練能否連續授課，以及午餐與雪上時間。",
+      "email": "info@ride-shiga.com",
+      "phones": [
+        "＋81 70 9209 5829",
+        "＋81 269 34 3355"
+      ],
+      "booking": "https://www.symplehost.rentals/sites/ride-shiga",
+      "contact": "https://ride-shiga.com/contact-us/",
+      "source": "https://ride-shiga.com/experiences/ski-snowboarding-lessons/",
+      "links": [
+        {
+          "label": "校方私人班及成人團體課價目",
+          "url": "https://ride-shiga.com/experiences/ski-snowboarding-lessons/"
+        },
+        {
+          "label": "雙板私人課預約及確實時間",
+          "url": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb"
+        },
+        {
+          "label": "單板私人課預約及確實時間",
+          "url": "https://www.symplehost.rentals/sites/ride-shiga/book-service/86ebe5c0-f95f-4b69-b6f6-93a0acabdf8b"
+        },
+        {
+          "label": "夜間私人課預約及價目",
+          "url": "https://www.symplehost.rentals/sites/ride-shiga/book-service/night-ski-and-snowboard-lessons"
+        },
+        {
+          "label": "校方師資",
+          "url": "https://ride-shiga.com/about-us/"
+        },
+        {
+          "label": "4–12 歲兒童團體班",
+          "url": "https://ride-shiga.com/experiences/kids-group-lessons/"
+        },
+        {
+          "label": "取消及早季改動條款",
+          "url": "https://ride-shiga.com/terms-and-conditions/"
+        },
+        {
+          "label": "校方電郵、電話及 WhatsApp QR",
+          "url": "https://ride-shiga.com/contact-us/"
+        },
+        {
+          "label": "觀光協會課程名錄",
+          "url": "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html"
+        },
+        {
+          "label": "SIA 公認校名單",
+          "url": "https://sia-japan.or.jp/official_school/school.html"
+        }
+      ],
+      "englishByQuote": false
+    },
+    {
+      "id": "canyons",
+      "name": "Canyons Shiga Snowsports School",
+      "short": "Canyons",
+      "area": "central",
+      "areaName": "一之瀨・志賀中央區",
+      "summary": "英語私人班每位教練最多帶 6 人。半日選中央區或燒額山，全日方案涵蓋志賀高原各雪區。",
+      "fit": "適合水平相近的家庭或 4–6 人、想保留全日換雪區彈性，或需要本區住宿接送的旅客。",
+      "language": "校方確認英語授課；觀光協會亦列意大利語、西班牙語，需預先確認。",
+      "audience": "雙板 3 歲起、單板 6 歲起，從初學至高階。同組需同一雪種，校方建議能力及年齡相近。沒有公開招生團體班。",
+      "meeting": "主要是 Shiga Ichii Hotel，後備是一之瀨 Family Ski Area，以確認電郵為準。Premium 包本地住宿來回接送，適用酒店請校方確認。",
+      "coaches": "SIA 公認校名單列有 Canyons Shiga。校方確認由英語國際教練授課，未找到志賀專屬的當季一般課教練證照名冊。校網列有野雪嚮導證照資訊，野雪導覽季節為 1 月 15 日至 3 月 15 日。",
+      "logistics": "課費不含纜車票、租用裝備或意外保險。一般課的天氣政策為雪場開放即照常。若雪場無法營運，校方會安排可用替代雪場、改期，或退回無法提供的課程費用。官網列客方取消費 15–7 日 20%、6–2 日 30%、前一日 50%、24 小時內 100%，以訂單為準。",
+      "group": "私人班 1–6 人按每位教練計。普通全日 09:00–16:00 含午休一小時，實教 6 小時。Premium 09:00–17:00，最多實教 6 小時，配合纜車運作，含住宿來回接送及租裝備協助。",
+      "ask": "確認所選時段的實際集合點、可用初學坡、教練的技術等級和證照，及 擬上課日期能否安排同一位。預約請求要經校方查位及付款確認。",
+      "email": "shiga@canyons.jp",
+      "phones": [
+        "＋81 50 4560 3800"
+      ],
+      "booking": "https://canyons.active-manager.io/customers/book-now/start?area=5",
+      "contact": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/",
+      "source": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/",
+      "links": [
+        {
+          "label": "校方課程、價目及集合點",
+          "url": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/"
+        },
+        {
+          "label": "校方預訂及取消 FAQ",
+          "url": "https://canyons.jp/en/winter-tours/snowsports-faq/"
+        },
+        {
+          "label": "SIA 公認校名單",
+          "url": "https://sia-japan.or.jp/official_school/school.html"
+        },
+        {
+          "label": "觀光協會課程名錄及電話",
+          "url": "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html"
+        }
+      ],
+      "englishByQuote": false
+    },
+    {
+      "id": "sugiyama",
+      "name": "Sugiyama Ski & Snowsports School",
+      "short": "Sugiyama",
+      "area": "north",
+      "areaName": "奧志賀",
+      "summary": "想控制私人教練預算、需要彈性課時或多人包班的人。",
+      "fit": "想控制私人教練預算、需要彈性課時或多人包班的人。",
+      "language": "日語、英語（先問）",
+      "audience": "私人課 1–9 人，雙板／單板，初學至進階。成人雙板團課為初學至半犁式轉彎，單板團課為初學至橫滑程度，兩項都限中學生或以上。兒童雙板 4–12 歲或小六以下。",
+      "meeting": "Sportsheim Okushiga（校方聯絡點）；私人課集合點另約",
+      "coaches": "奧志賀滑雪場及校方均指學校獲 SIA 認可。校方的教學方法融合奧地利滑雪與 SIA 方法。公開頁面未標明 擬上課日期 會指派哪位英語教練。",
+      "logistics": "私人課可到志賀高原內其他滑雪區，時段和地點按需求安排。12 月 1 日起私人課向 Sportsheim Okushiga 或常設櫃台查詢。團課於奧志賀 Centre House 二樓報到。兒童雙板在第一纜車附近集合。",
+      "costs": "私人課雪票另計。教練指名加課費 10%，延長 30 分鐘 ¥7,000。校方 2026–27 頁面價格高於奧志賀度假村舊價，採用校方的新雪季價目。",
+      "conditions": "私人課公布為 12 月中旬起。成人雙板團課 12 月 21 日才開始。成人單板、兒童雙板與親子陪同課程在雪況許可下，行程內最早為 12 月 19 日。",
+      "group": "成人雙板 ¥6,500／2h，10:00–12:00 或 13:15–15:15，12 月 21 日起平日。成人單板 ¥6,500／1.5h，09:00、11:00、13:30，12 月 19 日起週末及假日。兒童雙板半日 ¥6,500／全日 ¥9,500，12 月 19 日起；校方兒童價格頁注明包上課期間纜車。符合兒童課家長資格可查親子雙板團課 ¥6,500／2h。",
+      "ask": "請確認英語教練資歷、能否按住宿地安排集合、是否適合將不同能力學員放在同組，以及 擬上課日期 可上課的雪道。成人團課語言需另問。",
+      "email": "info@sugiyama-ski.com",
+      "phones": [
+        "+81 269 34 2551"
+      ],
+      "booking": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "contact": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "links": [
+        {
+          "label": "Sugiyama 2026–27 私人／團體課",
+          "url": "https://www.sugiyama-ski.com/lesson/detail_permanent/"
+        },
+        {
+          "label": "Sugiyama 兒童課及纜車安排",
+          "url": "https://www.sugiyama-ski.com/kids/"
+        },
+        {
+          "label": "Sugiyama 教學方法",
+          "url": "https://www.sugiyama-ski.com/lesson/"
+        },
+        {
+          "label": "奧志賀度假村認證及聯絡資料",
+          "url": "https://okushigakogenresort.com/en/winter/ski/school/"
+        }
+      ],
+      "englishByQuote": true
+    },
+    {
+      "id": "siss",
+      "name": "Shiga International Ski School",
+      "short": "Shiga International",
+      "area": "north",
+      "areaName": "奧志賀",
+      "summary": "想上英語小班，或需要私人課在時段、起點及語言上有彈性的人。",
+      "fit": "想上英語小班，或需要私人課在時段、起點及語言上有彈性的人。",
+      "language": "英語、其他語言（先問）",
+      "audience": "私人課一般最多 4 人，更多人可問校方。英語團課最多 6 人；成人雙板和單板接受 13 歲或以上，兒童有雙板團課。",
+      "meeting": "Okushiga Centre House 二樓校內大堂；私人課可另約",
+      "coaches": "校方團課 FAQ 指教練須持日本或認可國際體系 Level 1 或以上資格，例 CSIA、NZSIA、BASI，並指教練英語流利。成人雙板團課有六個程度，單板有四個程度，開課時再評估分組。",
+      "logistics": "校方稱私人課開始時間、時長與集合點可安排。奧志賀校內大堂位於 Centre House 二樓，校方交通頁有接駁指引。",
+      "costs": "私人課公布價格含稅。成人團課雪票另買，兒童雙板團課包括雪票，全日兒童雙板包括午餐。私人課的雪票、裝備、午餐及取消條款建議確認。",
+      "conditions": "私人課只公布 2、3、4、5 小時，旺時可能無 2 或 4 小時選項。擬上課日期課程容量及實際上課雪道尚未核實。",
+      "group": "成人 13 歲起雙板／單板，半日 ¥11,500（10:00–12:00 或 13:00–15:00）、全日 ¥16,500（4 小時教學，兩段合計）。兒童雙板上午 ¥12,000（09:30–12:00），下午 ¥10,500（13:00–15:00，初次滑雪者不可選），全日 ¥17,000（09:30–15:00，包午餐）；兒童團課包雪票。實際日期需查。",
+      "ask": "請確認初學者雪道、教練資歷及三天能否跟同一個教練；需全日可問 5 小時課的實際時段及午休安排。",
+      "email": "info@shigaskischool.com",
+      "phones": [
+        "+81 269 24 2007",
+        "+81 70 6480 2169"
+      ],
+      "booking": "https://shigaskischool.bookfast.jp/public/booking/order02.jsf?vid=2c9890f06cf3c9a8016cfb4326065741",
+      "contact": "https://www.shigaskischool.com/contact-us/",
+      "source": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/",
+      "links": [
+        {
+          "label": "Shiga International 私人課價目",
+          "url": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/"
+        },
+        {
+          "label": "雙板團課及教練資格 FAQ",
+          "url": "https://www.shigaskischool.com/ski-snowboard-lessons/ski-group-lessons/"
+        },
+        {
+          "label": "單板團課及教練資格 FAQ",
+          "url": "https://www.shigaskischool.com/ski-snowboard-lessons/snowboard-group-lessons/"
+        },
+        {
+          "label": "集合及交通",
+          "url": "https://www.shigaskischool.com/getting-here/"
+        }
+      ],
+      "englishByQuote": false
+    }
+  ],
+  "courses": [
+    {
+      "school": "ys",
+      "hours": 1,
+      "snow": 1,
+      "base": 10000,
+      "session": "unknown",
+      "max": 3,
+      "source": "https://ys-outdoorschool.com/ski-school/",
+      "prices": [
+        10000,
+        12000,
+        14000
+      ],
+      "slot": "開課時間待確認"
+    },
+    {
+      "school": "ys",
+      "hours": 2,
+      "snow": 2,
+      "base": 12000,
+      "session": "unknown",
+      "max": 3,
+      "source": "https://ys-outdoorschool.com/ski-school/",
+      "prices": [
+        12000,
+        14000,
+        18000
+      ],
+      "slot": "開課時間待確認"
+    },
+    {
+      "school": "ys",
+      "hours": 3,
+      "snow": 3,
+      "base": 16000,
+      "session": "unknown",
+      "max": 3,
+      "source": "https://ys-outdoorschool.com/ski-school/",
+      "prices": [
+        16000,
+        20000,
+        24000
+      ],
+      "slot": "開課時間待確認"
+    },
+    {
+      "school": "ys",
+      "hours": 4,
+      "snow": 4,
+      "base": 20000,
+      "session": "unknown",
+      "max": 3,
+      "source": "https://ys-outdoorschool.com/ski-school/",
+      "prices": [
+        20000,
+        25000,
+        28000
+      ],
+      "slot": "開課時間待確認"
+    },
+    {
+      "school": "skiwi",
+      "hours": 1,
+      "snow": 1,
+      "base": 20000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 4000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Qualified"
+    },
+    {
+      "school": "skiwi",
+      "hours": 1,
+      "snow": 1,
+      "base": 23000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 4000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Executive"
+    },
+    {
+      "school": "skiwi",
+      "hours": 2,
+      "snow": 2,
+      "base": 30000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 5000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Qualified"
+    },
+    {
+      "school": "skiwi",
+      "hours": 2,
+      "snow": 2,
+      "base": 33000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 5000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Executive"
+    },
+    {
+      "school": "skiwi",
+      "hours": 3,
+      "snow": 3,
+      "base": 38000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 6000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Qualified"
+    },
+    {
+      "school": "skiwi",
+      "hours": 3,
+      "snow": 3,
+      "base": 41000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 6000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Executive"
+    },
+    {
+      "school": "skiwi",
+      "hours": 4,
+      "snow": 4,
+      "base": 46000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 7000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Qualified"
+    },
+    {
+      "school": "skiwi",
+      "hours": 4,
+      "snow": 4,
+      "base": 49000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 7000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": false,
+      "label": "Executive"
+    },
+    {
+      "school": "skiwi",
+      "hours": 5,
+      "snow": 5,
+      "base": 54000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 8000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": true,
+      "label": "Qualified · 長課"
+    },
+    {
+      "school": "skiwi",
+      "hours": 5,
+      "snow": 5,
+      "base": 57000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 8000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": true,
+      "label": "Executive · 長課"
+    },
+    {
+      "school": "skiwi",
+      "hours": 6,
+      "snow": 6,
+      "base": 60000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 8000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": true,
+      "label": "Qualified · 長課"
+    },
+    {
+      "school": "skiwi",
+      "hours": 6,
+      "snow": 6,
+      "base": 63000,
+      "session": "flex",
+      "max": 5,
+      "source": "https://www.skiwi-ski-school.com/en/services-9",
+      "englishFee": 2000,
+      "extra": 8000,
+      "included": 2,
+      "slot": "通常 09:30，可洽其他時段",
+      "full": true,
+      "label": "Executive · 長課"
+    },
+    {
+      "school": "sugiyama",
+      "hours": 1,
+      "snow": 1,
+      "base": 10000,
+      "session": "flex",
+      "max": 9,
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "full": false,
+      "slot": "地點及時間可洽"
+    },
+    {
+      "school": "sugiyama",
+      "hours": 2,
+      "snow": 2,
+      "base": 18000,
+      "session": "flex",
+      "max": 9,
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "full": false,
+      "slot": "地點及時間可洽"
+    },
+    {
+      "school": "sugiyama",
+      "hours": 3,
+      "snow": 3,
+      "base": 26000,
+      "session": "flex",
+      "max": 9,
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "full": false,
+      "slot": "地點及時間可洽"
+    },
+    {
+      "school": "sugiyama",
+      "hours": 4,
+      "snow": 4,
+      "base": 33000,
+      "session": "flex",
+      "max": 9,
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "full": false,
+      "slot": "地點及時間可洽"
+    },
+    {
+      "school": "sugiyama",
+      "hours": 5,
+      "snow": 5,
+      "base": 39000,
+      "session": "flex",
+      "max": 9,
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "full": true,
+      "slot": "地點及時間可洽",
+      "label": "長課"
+    },
+    {
+      "school": "sugiyama",
+      "hours": 6,
+      "snow": 6,
+      "base": 46000,
+      "session": "flex",
+      "max": 9,
+      "source": "https://www.sugiyama-ski.com/lesson/detail_permanent/",
+      "full": true,
+      "slot": "地點及時間可洽",
+      "label": "長課"
+    },
+    {
+      "school": "siss",
+      "hours": 2,
+      "snow": 2,
+      "base": 28000,
+      "session": "flex",
+      "max": 4,
+      "source": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/",
+      "full": false,
+      "slot": "開始時間可洽",
+      "note": "繁忙時段或不提供。"
+    },
+    {
+      "school": "siss",
+      "hours": 3,
+      "snow": 3,
+      "base": 37000,
+      "session": "flex",
+      "max": 4,
+      "source": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/",
+      "full": false,
+      "slot": "開始時間可洽",
+      "note": ""
+    },
+    {
+      "school": "siss",
+      "hours": 4,
+      "snow": 4,
+      "base": 49000,
+      "session": "flex",
+      "max": 4,
+      "source": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/",
+      "full": false,
+      "slot": "開始時間可洽",
+      "note": "繁忙時段或不提供。"
+    },
+    {
+      "school": "siss",
+      "hours": 5,
+      "snow": 5,
+      "base": 58000,
+      "session": "flex",
+      "max": 4,
+      "source": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/",
+      "full": true,
+      "slot": "開始時間可洽",
+      "note": "",
+      "label": "長課"
+    },
+    {
+      "school": "canyons",
+      "hours": 3,
+      "snow": 3,
+      "base": 45000,
+      "session": "am",
+      "max": 6,
+      "source": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/",
+      "slot": "09:00–12:00",
+      "label": "半日"
+    },
+    {
+      "school": "canyons",
+      "hours": 3,
+      "snow": 3,
+      "base": 36000,
+      "session": "pm",
+      "max": 6,
+      "source": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/",
+      "slot": "13:00–16:00",
+      "label": "半日"
+    },
+    {
+      "school": "canyons",
+      "hours": 6,
+      "snow": 6,
+      "base": 75000,
+      "session": "am",
+      "max": 6,
+      "source": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/",
+      "full": true,
+      "slot": "09:00–16:00",
+      "label": "全日",
+      "note": "含 1 小時午休。"
+    },
+    {
+      "school": "canyons",
+      "hours": 6,
+      "snow": 6,
+      "base": 90000,
+      "session": "am",
+      "max": 6,
+      "source": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/",
+      "full": true,
+      "slot": "09:00–17:00",
+      "label": "Premium 全日",
+      "snowCap": true,
+      "note": "最多 6 小時雪上，含本區接送及租裝備協助。"
+    },
+    {
+      "school": "ride",
+      "hours": 1,
+      "snow": 1,
+      "base": 19000,
+      "session": "flex",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "slot": "可洽時間"
+    },
+    {
+      "school": "ride",
+      "hours": 2,
+      "snow": 2,
+      "base": 29000,
+      "session": "am",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "slot": "10:00–12:00"
+    },
+    {
+      "school": "ride",
+      "hours": 2,
+      "snow": 2,
+      "base": 26000,
+      "session": "pm",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "slot": "13:00–15:00"
+    },
+    {
+      "school": "ride",
+      "hours": 3,
+      "snow": 3,
+      "base": 38000,
+      "session": "am",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "slot": "09:00–12:00"
+    },
+    {
+      "school": "ride",
+      "hours": 3,
+      "snow": 3,
+      "base": 34000,
+      "session": "pm",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "slot": "13:00–16:00"
+    },
+    {
+      "school": "ride",
+      "hours": 4,
+      "snow": 3,
+      "base": 44000,
+      "session": "flex",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "slot": "可洽時間",
+      "note": "含 1 小時午休。"
+    },
+    {
+      "school": "ride",
+      "hours": 5,
+      "snow": 4,
+      "base": 54000,
+      "session": "am",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/cabacf66-8ec7-45cf-902f-46f9fce8e8fb",
+      "full": true,
+      "slot": "10:00–15:00",
+      "label": "全日",
+      "note": "含 1 小時午休。"
+    },
+    {
+      "school": "ride",
+      "hours": 2,
+      "snow": 2,
+      "base": 29000,
+      "session": "night",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/night-ski-and-snowboard-lessons",
+      "slot": "18:30–20:30",
+      "label": "夜間",
+      "note": "需夜滑營運及開課確認。"
+    },
+    {
+      "school": "ride",
+      "hours": 3,
+      "snow": 3,
+      "base": 38000,
+      "session": "night",
+      "max": 6,
+      "source": "https://www.symplehost.rentals/sites/ride-shiga/book-service/night-ski-and-snowboard-lessons",
+      "slot": "18:30–21:30",
+      "label": "夜間",
+      "note": "需夜滑營運及開課確認。"
+    }
+  ]
+};
+
+</script>
+<script>
+window.ShigaReviews = {
+  "sources": [
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html",
+      "title": "店家評論 · 4.7/5（50 則）",
+      "coverage": "第 1–10 則；涵蓋課程、導覽及接送，與商品評論可能重疊。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html",
+      "title": "店家評論第 2 頁",
+      "coverage": "第 11–20 則；涵蓋課程、導覽及接送，與商品評論可能重疊。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html",
+      "title": "店家評論第 3 頁",
+      "coverage": "第 21–30 則；涵蓋課程、導覽及接送，與商品評論可能重疊。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html",
+      "title": "店家評論第 4 頁",
+      "coverage": "第 31–40 則；涵蓋課程、導覽及接送，與商品評論可能重疊。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html",
+      "title": "店家評論第 5 頁",
+      "coverage": "第 41–50 則；涵蓋課程、導覽及接送，與商品評論可能重疊。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/AttractionProductReview-g1117904-d25129039-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun_Nag.html",
+      "title": "4 小時產品 · 4.6/5（41 則）",
+      "coverage": "第 1–10 則；同一產品與 Viator 共用評論，部分旅客實際參加其他時長或地區。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/AttractionProductReview-g1117904-d25129039-or10-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gu.html",
+      "title": "4 小時產品評論第 2 頁",
+      "coverage": "第 11–20 則；同一產品與 Viator 共用評論，部分旅客實際參加其他時長或地區。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/AttractionProductReview-g1117904-d25129039-or20-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gu.html",
+      "title": "4 小時產品評論第 3 頁",
+      "coverage": "第 21–30 則；同一產品與 Viator 共用評論，部分旅客實際參加其他時長或地區。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/AttractionProductReview-g1117904-d25129039-or30-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gu.html",
+      "title": "4 小時產品評論第 4 頁",
+      "coverage": "第 31–40 則；同一產品與 Viator 共用評論，部分旅客實際參加其他時長或地區。"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/AttractionProductReview-g1117904-d25129039-or40-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gu.html",
+      "title": "4 小時產品評論第 5 頁",
+      "coverage": "第 41–41 則；同一產品與 Viator 共用評論，部分旅客實際參加其他時長或地區。"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html",
+      "title": "學校評論 · 4.9/5（59 則）",
+      "coverage": "公開索引第 1–10 則；頁首顯示 59 則，分頁顯示 58 則。含往年學員體驗。"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html",
+      "title": "學校評論第 2 頁",
+      "coverage": "公開索引第 11–20 則；頁首顯示 59 則，分頁顯示 58 則。含往年學員體驗。"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html",
+      "title": "學校評論第 3 頁",
+      "coverage": "公開索引第 21–30 則；頁首顯示 59 則，分頁顯示 58 則。含往年學員體驗。"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html",
+      "title": "學校評論第 4 頁",
+      "coverage": "公開索引第 31–40 則；頁首顯示 59 則，分頁顯示 58 則。含往年學員體驗。"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html",
+      "title": "學校評論第 5 頁",
+      "coverage": "公開索引第 41–50 則；頁首顯示 59 則，分頁顯示 58 則。含往年學員體驗。"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html",
+      "title": "學校評論第 6 頁",
+      "coverage": "公開索引第 51–58 則；頁首顯示 59 則，分頁顯示 58 則。含往年學員體驗。"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings",
+      "title": "雪道課程與雪場導覽 · 5.0/5（25 則）",
+      "coverage": "滑雪及單板課程與雪場導覽共用評分；與同站店家頁重疊。網站提供預約轉介。"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx",
+      "title": "店家評論 · 4.9/5（41 則）",
+      "coverage": "包括雪道課程、雪場導覽及雪道外活動；與同站產品頁重疊。"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga/guided-powder-tours.aspx",
+      "title": "粉雪導覽評論",
+      "coverage": "這個產品的體驗屬雪道外導覽；適合研究導覽，與基礎教學分開看。"
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#reviews",
+      "title": "3 小時含接送產品 · 3.5/5（6 則）",
+      "coverage": "可閱讀全部 6 則；當中 2 則給 1 星，主要涉及集合前聯絡、接送或退款。"
+    },
+    {
+      "school": "ride",
+      "platform": "Viator",
+      "url": "https://www.viator.com/en-IN/tours/Nagano/Ski-or-Snowboard-Lesson-in-Shiga-Kogen-4Hours/d23523-333201P1",
+      "title": "4 小時產品 · Viator 原頁",
+      "coverage": "平台註明評分來自 Viator 與 Tripadvisor；此快照較舊，與 Tripadvisor 商品頁的較新數字有差異。"
+    },
+    {
+      "school": "canyons",
+      "platform": "Klook",
+      "url": "https://www.klook.com/en-US/activity/231473-shiga-kogen-private-ski-snowboard-lesson/",
+      "title": "志賀高原私人課程產品",
+      "coverage": "查閱時頁面列作新活動；其 LIVE JAPAN 同產品頁的公開快照顯示 0 則。"
+    },
+    {
+      "school": "canyons",
+      "platform": "LIVE JAPAN",
+      "url": "https://livejapan.com/en/in-tokyo/in-pref-nagano/in-nagano-suburbs/activity-hot_springs/ac0231473/",
+      "title": "志賀高原私人課程 · 0 則",
+      "coverage": "與 Klook 同一產品；來源快照未展示學員評論。"
+    },
+    {
+      "school": "canyons",
+      "platform": "Wendy Perrin",
+      "url": "https://www.wendyperrin.com/reviews/andrea-oschetti/#:~:text=The%20guide%20service%2C%20Canyons",
+      "title": "旅客自述：妙高及志賀高原雪道導覽",
+      "coverage": "旅客在旅行顧問的客戶評論頁點名 Canyons；涵蓋兩個雪區及導覽服務，志賀私人課程仍缺可核對的獨立學員評論。"
+    },
+    {
+      "school": "siss",
+      "platform": "See You Again",
+      "url": "https://seeyouagain-japan.com/en/articles/ski-ski-school-in-japan",
+      "title": "旅行顧問的兒童課程推薦",
+      "coverage": "旅行業者整理的選校指南，屬編輯推薦。未見該文交代實際上課經歷。"
+    },
+    {
+      "school": "ride",
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Ride%20Shiga%20Ski%20School%20Shiga%20Kogen",
+      "title": "Google 地圖搜尋",
+      "coverage": "可自行開啟地圖查閱即時評論，搜尋可能同時找到酒店、雪場或其他分校。這次未核實可獨立歸屬學校的地圖評分和評論數。"
+    },
+    {
+      "school": "siss",
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Shiga%20International%20Ski%20School%20Okushiga",
+      "title": "Google 地圖搜尋",
+      "coverage": "可自行開啟地圖查閱即時評論，搜尋可能同時找到酒店、雪場或其他分校。這次未核實可獨立歸屬學校的地圖評分和評論數。"
+    },
+    {
+      "school": "canyons",
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Canyons%20Shiga%20Kogen%20Ski%20School%20Shiga%20Ichii%20Hotel",
+      "title": "Google 地圖搜尋",
+      "coverage": "可自行開啟地圖查閱即時評論，搜尋可能同時找到酒店、雪場或其他分校。這次未核實可獨立歸屬學校的地圖評分和評論數。"
+    },
+    {
+      "school": "ys",
+      "platform": "じゃらん",
+      "url": "https://www.jalan.net/kankou/spt_guide000000207611/",
+      "title": "志賀高原滑雪課程頁",
+      "coverage": "查閱時志賀高原專頁顯示 0 則評論。"
+    },
+    {
+      "school": "ys",
+      "platform": "じゃらん",
+      "url": "https://www.jalan.net/kankou/spt_guide000000205148/kuchikomi/0005305693/",
+      "title": "同品牌千葉戶外活動評論",
+      "coverage": "5.0／5（5 則）是千葉的釣魚、直立板等戶外活動。單篇提及職員亦教滑雪，受評服務仍是釣魚。"
+    },
+    {
+      "school": "ys",
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Y%27s%20Snow%20%26%20Outdoor%20School%20Shiga%20Grand%20Hotel",
+      "title": "搜尋志賀高原校址",
+      "coverage": "地圖搜尋入口。公開網頁未能核對可歸屬志賀滑雪課程的星等或個別評論。"
+    },
+    {
+      "school": "skiwi",
+      "platform": "じゃらん",
+      "url": "https://www.jalan.net/kankou/spt_20561aa6712108729/",
+      "title": "Skiwi 旅遊平台頁",
+      "coverage": "查閱時顯示 0 則評論，頁面沿用舊校址與舊價。"
+    },
+    {
+      "school": "skiwi",
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=SKIWI%20Ski%20School%20Hotel%20Hols%20Shiga%20Kogen",
+      "title": "搜尋一之瀨 Hotel Hols 校址",
+      "coverage": "地圖搜尋入口。公開網頁未能直接核對目前的評分、評論全文及校址。"
+    },
+    {
+      "school": "skiwi",
+      "platform": "POIData",
+      "url": "https://poidata.io/report/ski-school/japan/shimotakai-district-nagano",
+      "title": "商業地點資料快照",
+      "coverage": "資料商的 2025 年 8 月快照列出 5.0／5（5 則），未提供留言或原平台連結。學校質素及現有評分仍待核實。"
+    },
+    {
+      "school": "skiwi",
+      "platform": "韓文旅遊網誌",
+      "url": "https://offthemap.tistory.com/entry/%EC%8B%9C%EA%B0%80%EA%B3%A0%EC%9B%90-%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8%ED%8C%A8%EB%B0%80%EB%A6%AC-%EC%8A%A4%ED%82%A4%EC%9E%A5-%EC%AA%BD-%EC%8A%A4%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A0%8C%ED%83%88%EC%83%B5-%ED%9B%84%EA%B8%B0",
+      "title": "一之瀨器材租借體驗",
+      "coverage": "2026 年一之瀨的實際租借經驗。作者沒有分享 Skiwi 上課體驗。"
+    },
+    {
+      "school": "skiwi",
+      "platform": "Ski Net",
+      "url": "https://skinet.jp/features/elan-ace2026?s_page=3",
+      "title": "教練履歷的第三方出處",
+      "coverage": "日本滑雪媒體的器材專題列出 Skiwi 所屬藤原友範曾在第 48–49 期 SIA 示範員選拔排名第二。此為教練背景資料。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "じゃらん",
+      "url": "https://www.jalan.net/kankou/spt_20561aa6712092346/kuchikomi/",
+      "title": "杉山學校全部平台評論",
+      "coverage": "查閱時 4.5／5，共 2 則。兩則均已摘錄，分屬 2017、2019 年到訪。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Yahoo! 知恵袋",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14162049349",
+      "title": "奧志賀住宿型滑雪營使用者問答",
+      "coverage": "2016 年兩則舊討論，涉及按程度分班、錄影回饋和體力需求。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Yahoo! 知恵袋",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1299063907",
+      "title": "幼兒課與集合地點討論",
+      "coverage": "2012 年日文問答。只用作歷史參考，集合點和課程安排需以校方資料為準。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Tripadvisor 論壇",
+      "url": "https://www.tripadvisor.com.sg/ShowTopic-g298565-i7789-k8995690-Ski_School_in_Ichinose_Shiga_Kogen_HELP-Nagano_Nagano_Prefecture_Koshinetsu_Chubu.html",
+      "title": "英語教練預約失敗報告",
+      "coverage": "一個早期預約個案。討論後段另有 Shiga International 的評論，兩校應分開看。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "4travel",
+      "url": "https://4travel.jp/travelogue/11114035",
+      "title": "奧志賀春滑私人課遊記",
+      "coverage": "2016 年二小時私人雙板課。遊記的整體旅行評分涵蓋住宿等行程。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Tesoro 奧志賀",
+      "url": "https://okushigatesoro.com/topics/689/",
+      "title": "當地民宿家庭的私人課紀錄",
+      "coverage": "2017 年當地民宿業者寫的家人體驗，代表單一家長觀察。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "楽天ブログ",
+      "url": "https://plaza.rakuten.co.jp/ski2002/diary/201202130000/",
+      "title": "半日課個人網誌",
+      "coverage": "2012 年小班及晚間講評的舊紀錄。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Alpine Ski Club",
+      "url": "https://jac-asc.sakura.ne.jp/club-kiroku/club-kiroku-0803/index.html",
+      "title": "成人滑雪會受訓紀錄",
+      "coverage": "2008 年九人向創辦人學習彎尾技術。這是團體特別行程。"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Google Maps",
+      "url": "https://www.google.com/maps/search/?api=1&query=Sugiyama%20Ski%20and%20Snowsports%20School%20Okushiga%20Kogen",
+      "title": "搜尋奧志賀校址",
+      "coverage": "地圖搜尋入口。Sports Heim 奧志賀的住宿評分及雪場評分不能直接用於滑雪教學比較。"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Backcountry-Tours.aspx?template=Resort_ResortRatings",
+      "title": "雪道外巡遊產品評論",
+      "coverage": "同店家在 Powderhounds 的雪道外巡遊產品，與店家總頁有重疊。"
+    }
+  ],
+  "reviews": [
+    {
+      "school": "sugiyama",
+      "platform": "Tripadvisor 論壇",
+      "date": "約 2015 年",
+      "title": "家庭錯過英語教練名額",
+      "summary": "發帖人稱校方回覆原查詢落入垃圾郵件匣，回覆時無教練空位。這是歷史預約個案，未有上課體驗。",
+      "url": "https://www.tripadvisor.com.sg/ShowTopic-g298565-i7789-k8995690-Ski_School_in_Ichinose_Shiga_Kogen_HELP-Nagano_Nagano_Prefecture_Koshinetsu_Chubu.html",
+      "kind": "discussion"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-04",
+      "title": "教學主動性不足",
+      "summary": "四小時產品的評論者稱教練很少主動指導，要發問才有回應。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1055894758-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+      "tone": "concern",
+      "kind": "lesson"
+    },
+    {
+      "school": "skiwi",
+      "platform": "韓文旅遊網誌",
+      "date": "2026-03-13",
+      "title": "一之瀨粉雪板租借",
+      "summary": "作者臨時在 Hotel Hols 的店舖租了一天粉雪板，形容板況正常，覺得租金偏高。這篇只記錄器材租借。",
+      "url": "https://offthemap.tistory.com/entry/%EC%8B%9C%EA%B0%80%EA%B3%A0%EC%9B%90-%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8%ED%8C%A8%EB%B0%80%EB%A6%AC-%EC%8A%A4%ED%82%A4%EC%9E%A5-%EC%AA%BD-%EC%8A%A4%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A0%8C%ED%83%88%EC%83%B5-%ED%9B%84%EA%B8%B0",
+      "kind": "rental"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2026-03-10",
+      "title": "重拾基礎並練平行轉彎",
+      "summary": "夫婦上兩個半日私人課，稱 Victor 在原練習未奏效時改用其他方法。",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings#:~:text=Fantastic%20experience",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2026-02-16",
+      "title": "Lucy 的技術指導",
+      "summary": "學員稱 Lucy 提供切合需要的技術指導。",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings#:~:text=Lessons",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-02",
+      "title": "認識志賀雪區",
+      "summary": "旅客讚 Alastair 熟悉志賀，帶他們認識不同雪道；屬導覽。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html#:~:text=Ride%20Shiga%20-%20ski%20guiding",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-02",
+      "title": "家庭臨時轉私人課",
+      "summary": "家長稱前一日能把團體改為四小時私人課，集合點旁可租裝備。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1050234451-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-02",
+      "title": "兩小時中級技巧",
+      "summary": "客人稱 George 提供有用的雙板中級技巧。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html#:~:text=2026%20February%20Bluebird%20Day%20at%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-02",
+      "title": "妙高赤倉溫泉受傷自述",
+      "summary": "初學者指教練安排偏陡雪道，其後膝部重傷。評論明言地點是妙高赤倉溫泉，經過屬當事人陳述。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1048765321-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+      "tone": "concern",
+      "kind": "other-resort"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2026-01-24",
+      "title": "六小時志賀導覽",
+      "summary": "旅客稱 Lucy 熟悉多個區域，可用一天帶領走訪多條雪道。相同文字在該頁另有一則。",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings#:~:text=Ride%20Shiga%20Guide",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "canyons",
+      "platform": "Wendy Perrin",
+      "date": "2026-01-16",
+      "title": "同一次旅程的妙高及志賀導覽",
+      "summary": "旅客透過旅行顧問安排滑雪，稱 Canyons 分別配對兩位熟悉當日雪道的嚮導。此自述同時涵蓋兩個雪區，內容是導覽。",
+      "url": "https://www.wendyperrin.com/reviews/andrea-oschetti/#:~:text=The%20guide%20service%2C%20Canyons",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "三小時中級私人課",
+      "summary": "旅客稱電郵與預約安排順暢，Alistair 以練習改善技巧並選合適的雪道。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d23825790-r1047798185-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectur.html",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "兩名緊張的初學者",
+      "summary": "初學者稱 Victor 解說耐心、逐步建立信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html#:~:text=Ski%20lesson",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "兩日合共六小時",
+      "summary": "學員稱 Karol 將技術拆解成練習，由基礎逐步提升信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Review%3A%20Exceptional%20Progress%20with%20Karol%20at%20Shiga%20Kogen!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "四名兒童連續五日",
+      "summary": "家長稱四位首次滑雪的小朋友與 George 上了五天課，過程有趣。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20lessons",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "能見度較低仍上課",
+      "summary": "旅客稱 Bronte 在能見度有限時仍能教課，另由 Fabrizio 帶半日導覽。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Lesson%20and%20Guiding",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "四人的新手單板課",
+      "summary": "學員稱 Bronte 和 Ruri 對四人各給了具體技巧建議。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Amazing%20first%20time%20skiing%2Fsnowboarding%20lessons%20with%20incredible%20service!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2026-01",
+      "title": "一小時初學私人課",
+      "summary": "初學者稱教練準時，並在酒店附近教基本技巧。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Fantastic%20private%20beginner%20ski%20lesson",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2025-12-30",
+      "title": "為兩個孩子安排不同活動",
+      "summary": "家長稱在海外預約時得到租具及交通答覆，一名孩子上初學私教，另一名參加粉雪導覽。",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings#:~:text=Two%20Days%20in%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "date": "2025-12-10",
+      "title": "一對一初學進度",
+      "summary": "學員稱教練提醒放鬆，約一小時後能乘吊椅；評論所購套餐列明連裝備、雪票及接送。",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=2025%2F12%2F10",
+      "tone": "positive",
+      "kind": "lesson",
+      "rating": 5
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-12",
+      "title": "不同信心程度的兩人",
+      "summary": "旅客稱 Vicky 同時照顧兩人的不同程度和信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Perfect%20experience%20with%20Vicky!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-12",
+      "title": "三位青少年首次單板",
+      "summary": "家長稱三名青少年首次見雪和玩單板，對 Luca 的教學反應正面。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Snowboarding%20lesson%20for%20first%20timers",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2025-04",
+      "title": "成人及兒童指導",
+      "summary": "家長稱孩子按不同程度得到耐心和具體的指導。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20coaching%20for%20adults%20and%20kids",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-04",
+      "title": "家長與孩子的體驗不同",
+      "summary": "家長稱孩子喜歡 Sarah 的課、預約也順暢，但自己指未先評估便上纜車，跌傷膝後未獲預期協助。地點未在原文清楚指明。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1001502863-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+      "tone": "mixed",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2025-03-08",
+      "title": "妙高五天一對一",
+      "summary": "學員稱 Kamil 按其目標結合雪道教學和妙高導覽；地點是妙高。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Awesome",
+      "tone": "positive",
+      "kind": "other-resort"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2025-02-16",
+      "title": "新雪日早上導覽",
+      "summary": "旅客稱嚮導協助認識志賀雪區閘口及尋找新雪。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Great%20Powder%20Day",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2025-02-03",
+      "title": "十歲及十四歲兩次半日",
+      "summary": "家長稱兩名男孩上了兩個半日私教，感到技巧有進步。",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings#:~:text=My%20two%20sons%2014%20and%2010",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-02",
+      "title": "兩日雪道導覽",
+      "summary": "旅客稱 Felix 帶他們探索樹林等地形；屬導覽經驗。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Skiing",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-02",
+      "title": "三天由雙板改單板",
+      "summary": "學員稱 Ivan 因應其學習方式調整練習，第四天可獨立滑。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Learning%20to%20Snowboard%20in%203%20days",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2025-02",
+      "title": "五歲兒童四日私人課",
+      "summary": "家長讚 Lenn 以適齡遊戲混合技巧訓練，按五歲孩子的進度調整。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d9603905-r993824378-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectur.html",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-02",
+      "title": "私人單板和集合聯絡",
+      "summary": "學員稱 Jan 用 WhatsApp 協調集合，與 Ivan 上私人課並有進步。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Loved%20the%20private%20snowboard%20lesson",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-02",
+      "title": "降雪數天後找粉雪",
+      "summary": "旅客稱 Adam 熟悉地形，在下雪幾天後仍帶他找到粉雪；屬導覽。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Must%20do%20if%20you%20a%20looking%20to%20ride%20powder%20in%20Shiga!",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "date": "2025-01-23",
+      "title": "未能收到課前集合資訊",
+      "summary": "旅客稱出發前一直追問集合點及內容，至課程前一日仍未收到教練信息，並遇到取消時間及退款跟進問題。",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=2025%2F01%2F23",
+      "tone": "concern",
+      "kind": "lesson",
+      "rating": 1
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2025-01-23",
+      "title": "三小時兒童停車與轉彎",
+      "summary": "家長稱 Hannah 有耐性，協助七歲及十歲孩子在三小時內練停車與轉向。",
+      "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings#:~:text=Great%20experience%20with%20Ride%20Shiga",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "date": "2025-01-18",
+      "title": "首次單板後試初級道",
+      "summary": "團員稱教練解說清楚，首次單板課完結前已能乘纜車並沿初級道滑下。",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=SZEMINN",
+      "tone": "positive",
+      "kind": "lesson",
+      "rating": 5
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "實際只有一位的三小時團課",
+      "summary": "兩次三小時課均只有一名學生，學員稱教練安排練習及帶路。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Excellent%20personalised%20lesson%20and%20piste%20tour",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "初學課的簡單技巧",
+      "summary": "學員稱 Sarah 分享實用初級技巧，團員享受課程。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or10-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=For%20Beginners",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "半日導覽及溝通",
+      "summary": "旅客稱 Martin 主動找合適路線，教務溝通順暢。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20half%20day%20with%20our%20guide.",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "有耐性的雙板教練",
+      "summary": "學員稱 Martin 上課耐心和專業。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20experience%20ski%20and%20great%20coach%20Martin!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "三小時練停車轉向",
+      "summary": "完全初學者稱 Genaro 解說清楚，三小時後較有信心停車及轉向。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Patient%20and%20skillful%20coaches!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "湯田中接送與初學",
+      "summary": "學員稱校方接送並等候租裝備，亦讚英語電郵支援和教學。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Highly%20recommended%20for%20ski%20lessons%20at%20Shiga-Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "一家五人的首課",
+      "summary": "家長稱 Sarah 耐心指導三名孩子，最後能在一之瀨完成初級雪道。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Amazing%20experience%20for%20first%20timers!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "平日進階團體班",
+      "summary": "評論者兩日上全天班，早上三人、下午偶爾一人，仍覺得各人得到個別指導。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d9603905-r1014214690-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectu.html",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2025-01",
+      "title": "孩子首次玩單板",
+      "summary": "家長稱 Felix 教孩子首次玩單板，溝通簡單，當時可在酒店集合。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Felix%20the%20legend",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "date": "2024-12-31",
+      "title": "耐心教零經驗學員",
+      "summary": "初學者稱教練有耐性，推薦零經驗者選私人課。",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=2024%2F12%2F31",
+      "tone": "positive",
+      "kind": "lesson",
+      "rating": 5
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "date": "2024-12-18",
+      "title": "旅客指未獲接送",
+      "summary": "旅客稱未見車輛、電話未能接通，家人要重排行程，當時正要求退款。",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=2024%2F12%2F18",
+      "tone": "concern",
+      "kind": "lesson",
+      "rating": 1
+    },
+    {
+      "school": "ride",
+      "platform": "Klook",
+      "date": "2024-12-16",
+      "title": "教練評價正面，租裝備偏貴",
+      "summary": "學員覺得教練與學習區合適，但租裝備費比預期貴。",
+      "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=2024%2F12%2F16",
+      "tone": "mixed",
+      "kind": "lesson",
+      "rating": 4
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-12",
+      "title": "首次雙板與單板",
+      "summary": "家長稱自己跟 Genaro 初學雙板，兒子則由另一位教練學單板。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or20-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Ski%20lessons%20in%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-12",
+      "title": "有雪道外內容的導覽",
+      "summary": "旅客稱 Rafal 熟悉情況並留意安全；屬導覽經歷。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20guided%20day%20out",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-12",
+      "title": "第二日課前一晚取消",
+      "summary": "旅客稱首日教得好，第二日課前一晚收到取消訊息；店方回應教練病倒、期間無替補。",
+      "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r986539875-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun_.html",
+      "tone": "concern",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-03-22",
+      "title": "暖天雪道外活動",
+      "summary": "旅客稱當日雪況欠佳，仍獲安排雪崩安全練習。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Backcountry%20Tour%20with%20Adam%20from%20Ride%20Shiga",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-03-10",
+      "title": "尋找未滑過的雪",
+      "summary": "旅客稱嚮導 Rafal 熟悉志賀地形，亦有給技術建議。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Powder%20hunter",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-03",
+      "title": "三月粉雪導覽",
+      "summary": "旅客稱 Adam 與 Aaron 選了合乎其能力的林間路線，可租安全裝備。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20ski%20guiding%20at%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-02-23",
+      "title": "五十一歲首次滑雪",
+      "summary": "初學者稱 Will 協助減輕焦慮，四日後掌握更多技巧。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Absolutely%20Fantastic",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-02-22",
+      "title": "四天雪道外安排",
+      "summary": "旅客稱 Martin 主動照顧團隊需求，其他同事支援後勤。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Ride%20Shiga%20Backcountry%20Tours%20-%20fabulous!",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-02-19",
+      "title": "未有新雪仍調整行程",
+      "summary": "一家人稱 Martin 按雪況選路線，並安排雪崩練習。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Backcountry%20tour%20in%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-02-15",
+      "title": "志賀一週粉雪導覽",
+      "summary": "旅客稱 Rafal 在降雪多日後仍找到合適路線。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Amazing%20week",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-02-13",
+      "title": "嚮導和溝通評價",
+      "summary": "旅客稱回覆清楚，亦認為 Rafal 熟悉地形。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Excellent%20professional%20guiding%20in%20SHIGA%20Kogen",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-02-12",
+      "title": "升溫令粉雪行程落空",
+      "summary": "旅客稱嚮導盡力找路線，但雪況因升溫不似預期，希望能改期或調整費用。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Roll%20of%20the%20dice",
+      "tone": "mixed",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-02",
+      "title": "雪道外及巡遊體驗",
+      "summary": "學員稱 Adam 與 Rafal 熟悉志賀，分享的是巡遊及雪道外經驗。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Rafal%20and%20Adam%20are%20excellent",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-01-27",
+      "title": "降雪日單板導覽",
+      "summary": "學員稱 Adam 全日帶向較少人滑過的雪道。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Best%20Powder%20of%20my%20Life",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-01-22",
+      "title": "三小時由雪道走向林區",
+      "summary": "單板學員稱 Rafal 指導粉雪技巧，讓他較有信心踏入林區。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Great%20ride",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2024-01-13",
+      "title": "孩子第一次單板轉彎",
+      "summary": "家長稱 Adam 帶看林間地形，亦協助兒子練首次轉彎。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Ride%20Shiga%2C%20%40Adam%2C%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-01",
+      "title": "粉雪導覽及服務",
+      "summary": "旅客對 Rafal 的粉雪導覽和服務評價正面。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Excellent%20Job!",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2024-01",
+      "title": "學習雙板和單板",
+      "summary": "旅客稱志賀的教練有幫助，雙板與單板都有進步。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20Experience",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2024-01",
+      "title": "四歲與八歲初學團體課",
+      "summary": "兩名初學孩子參加多天長短課程；住一之瀨的家長覺得接駁到奧志賀可行。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Great%20ski%20school%20for%20English%20lessons%20in%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-12",
+      "title": "六歲雙板和成人單板",
+      "summary": "孩子獲一對一雙板指導，家長則稱 Ricardo 幫忙修正單板姿勢。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Skillful%20instructor",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2023-04-06",
+      "title": "橫跨數個雪區",
+      "summary": "旅客稱 Rafal 兩日帶他滑行志賀不同區域。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Great%20Shiga%20Guides",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-04",
+      "title": "四月姐妹單板私人課",
+      "summary": "兩名初學者稱 Adam 由基礎開始，按其步伐教單板。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=They%20are%20simply%20great!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-04",
+      "title": "改正滑了數季的習慣",
+      "summary": "單板學員稱 Adam 協助重練基礎，也能帶他認識雪道。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Super%20fun%20and%20learnt%20so%20much",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-04",
+      "title": "英語單板與體力",
+      "summary": "旅客稱 Adam 英語交流清楚，亦提醒初學者在練習坡搬板上斜會消耗體力。相同帳號也發表了姐妹私人課評論。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Best%20snowboarding%20school%20for%20international%20tourist!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2023-03-20",
+      "title": "第一次雪道外行程",
+      "summary": "旅客稱兩位嚮導有耐性，路線有挑戰仍感到受照顧。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Shiga%20Kogen%20Backcountry%20Tour.",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2023-03-16",
+      "title": "志賀雪道外地形",
+      "summary": "旅客稱 Rafal 帶他找雪，並體驗短途登坡折返。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Great%20guide%20who%20knows%20the%20area",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "巡遊與雪道技術",
+      "summary": "參加者稱 Rafal 熟悉粉雪路線，亦願意在雪道上給技巧建議。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html#:~:text=Ski%20touring%20po%20po%20po%20%3B)",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "全家兩節雪道外活動",
+      "summary": "家長稱 Adam 能按兩名孩子和家人的程度調整；屬導覽活動。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Awesome!",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "多日粉雪行程",
+      "summary": "客人稱和嚮導一起滑了多天；屬導覽經歷。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Awesome%20days%20with%20awesome%20guides",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "單板基礎技巧",
+      "summary": "旅客讚 Rafal 和 Adam 耐心教基礎單板技巧。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20snowboarding%20experience",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "粉雪裝備及雪崩準備",
+      "summary": "學員稱 Rafal 協助租裝備和介紹雪崩安全準備；屬雪道外產品。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Superb%20powder%20snow%20experience",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "連續五個早上練技術",
+      "summary": "學員稱 Jan 先評估需要，再為五堂課安排具挑戰而有趣的練習。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Take%20your%20skiing%20to%20the%20next%20level%20at%20Shiga%20International%20Ski%20School",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "兩個兒童初學者與午餐",
+      "summary": "五歲與七歲兄弟在淡日子多次獲一對一照顧，家長亦稱孩子喜歡全日課午餐。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Great%20ski%20instructors%2C%20great%20location",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-02",
+      "title": "六十多歲初學者",
+      "summary": "學員稱 Simon 幫他由綠道進展至藍道，提升信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Great%20ski%20Instructor%20to%20build%20skill%20and%20confidence",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2023-01-29",
+      "title": "按同團能力安排下坡",
+      "summary": "旅客稱嚮導安排接送並依團員程度選雪道。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Transfers%20to%20the%20ski%20lifts",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2023-01-11",
+      "title": "風雪天四小時私人課",
+      "summary": "初學學員稱學了直滑、減速、停車與轉彎。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Great%20Ski%20Lesson",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "志賀粉雪導覽",
+      "summary": "一群朋友稱導遊依情況帶往不同地形，並留意安全。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html#:~:text=Powder%20on%20Nagano",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "首次滑雪的私人課",
+      "summary": "客人稱 Rafal 和 Adam 回覆快，且 Rafal 特別照顧同行的初學者。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html#:~:text=Good%20choice%20for%20who%20are%20visiting%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "滑雪技巧進步",
+      "summary": "旅客稱教學團隊專業，有助改善滑雪技巧。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or30-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Great%20lessons%20and%20service",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "連續五天粉雪導覽",
+      "summary": "旅客稱遇上能見度極低時導遊另找運作纜車；屬導覽經歷。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Best%20Guides%20in%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "長野多個雪區粉雪導覽",
+      "summary": "旅客稱 Adam 和 Rafal 帶訪不同雪場；屬導覽體驗。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Extraordinary%20guide%20and%20great%20host",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "兩日新手與接送",
+      "summary": "學員稱 Rafal 鼓勵初級學員，從澀溫泉接送並按能力選雪道。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=Two%20great%20days%20with%20expert%20instructors!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "雙日私人課與安全感",
+      "summary": "兩天的私教學員覺得 Raf 願意因應要求調整，並在帶進較長雪道前建立信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Best%20Ski%20Instructor%20Ever!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "只有一位學生的團體課",
+      "summary": "當日只有自己上課，與英國教練 Connor 溝通順暢，得到改正習慣的練習。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Great%20instructor%3Astudent%20ratio",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "父子中級私人課",
+      "summary": "Raf 在兩天半日課中指出兒子的技術問題，家長稱往後幾天滑得更有把握。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Great%20lessons%20meant%20a%20great%20holiday",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "不同級別的兩名孩子",
+      "summary": "家長分別提到 Toni 及 Simon，稱兩人能按孩子的不同程度給予建議。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=wonderful%20experience",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "修正滑雪細節",
+      "summary": "學員稱 Connor 幫忙修正細節並提供實用技巧。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Lessons%20at%20Shiga",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "多雪區粉雪與技巧",
+      "summary": "旅客稱 Rafal 協助租粉雪板並按雪況走訪不同雪場，同時提供技術指導。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-or40-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefec.html#:~:text=A%20perfect%20guide%20for%20powder%20snow%20seekers.",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2023-01",
+      "title": "初學者重拾信心",
+      "summary": "曾在別處因結冰提早結束課程的學員稱，Toni 這次協助改善雙板控制，重建信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Had%20a%20great%20time%20learning%20and%20building%20confidence",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2022-12-30",
+      "title": "家庭下午課",
+      "summary": "家庭稱與 Rafal 同上一節午後課，覺得有所收穫。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Excellent%20lesson!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2022-12-30",
+      "title": "第一次滑雪",
+      "summary": "初學學員稱 Rafal 有耐性，願意再次向他學習。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Great%20ski%20instructor",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2022-12-30",
+      "title": "五名家庭初學者",
+      "summary": "家長稱 Rafal 英語清楚，當時還提供酒店接送選項。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Perfect%20ski%20instructor",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "ride",
+      "platform": "Powderhounds",
+      "date": "2022-12-17",
+      "title": "十二月中家庭第一課",
+      "summary": "家長稱兩位十歲孩子起初想放棄，教練逐步幫助她們使用纜車。",
+      "url": "https://www.powderhounds.com/ski-shop/travel-services/tour-operators/ride-shiga.aspx#:~:text=Ski%20lesson%20with%20ride-shiga%20at%20Shiga%20Kogen%20resort",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2022-12",
+      "title": "十一歲與十五歲學員",
+      "summary": "家長稱 Oliver 有耐性，指令清楚，也讓兩名青少年投入。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html#:~:text=Excellent%20ski%20instructor%20-%20Oliver",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2021-11",
+      "title": "雙人初學單板私人課",
+      "summary": "學員稱校方協助交通與租裝備，課前有持續跟進。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=10%2F10%20Beginner%20Snowboarding%20Private%20lessons",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2021-02",
+      "title": "回訪及臨時安排",
+      "summary": "家庭回訪，稱校方能處理短期要求及協助調校自備裝備。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20Ski%20School%20with%20skilled%20instructors",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2021-02",
+      "title": "首次到日本的滑雪家庭",
+      "summary": "家長對初學孩子本來有疑慮，稱 Robel 和 Luis 提供良好體驗。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Fantastic%20ski%20experience",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-02",
+      "title": "夫婦全天小組課",
+      "summary": "學員稱 Spencer 耐心，團體人數少，對已會滑雪的人亦有幫助。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Time%20to%20brush%20up%20the%20skills",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-02",
+      "title": "三小時單板一對一",
+      "summary": "學員稱電郵回覆快，Aki 留意細節並給予鼓勵。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Excellent%20coach%20and%20management!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-02",
+      "title": "由初級到中級",
+      "summary": "旅客稱曾獲安排首日接送，並指 Rafel 讓其挑戰原有舒適區。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Excellent!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-01",
+      "title": "三名兒童與價錢",
+      "summary": "家長比較過多地滑雪學校，覺得此校英語教學好，但價錢偏高。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=One%20of%20the%20best%20ski%20schools%20my%20kids%20have%20been%20to",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-01",
+      "title": "預約三日課程",
+      "summary": "旅客提前預約三天，稱往來電郵清楚、安排容易。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or10-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Excellent%20management%20and%20instruction",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-01",
+      "title": "兩名兒童五個全日",
+      "summary": "五歲與八歲孩子參加五日班；家長稱多位教練讓課程有趣。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Awesome%20ski%20school!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2020-01",
+      "title": "四年六次回訪",
+      "summary": "一家人多次來訪，稱可按程度編入小組，並提及當年可安排德語。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Just%3A%20Amazing",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2019-12",
+      "title": "連續三天英語私人課",
+      "summary": "夫婦稱預先安排三天由 Rune 授課，英語溝通良好。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Highly%20recommended%20Shiga%20International%20Ski%20School",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2019-04",
+      "title": "四月全家教學",
+      "summary": "家長稱全家在教練指導下提高技術和信心；雪道情況只反映當年四月。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Shiga-Kogen%20English%20Ski%20School",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "じゃらん",
+      "date": "2019-03-03",
+      "rating": 5,
+      "title": "4、5 歲孩子的單對單課",
+      "summary": "家長說兩個孩子上完都想翌日繼續。5 歲孩子可獨立滑緩坡，4 歲孩子上雪後較有信心。這次是平日體驗。",
+      "url": "https://www.jalan.net/kankou/spt_20561aa6712092346/kuchikomi/0004772346/",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2019-01",
+      "title": "早晨首滑活動",
+      "summary": "客人分享乘雪地車上山搶滑新雪；屬導覽活動經歷。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Making%20great%20days%20incredible",
+      "tone": "positive",
+      "kind": "guiding"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2019-01",
+      "title": "英語單板溝通",
+      "summary": "學員比較此前在另一個雪場的溝通困難，稱這次英語單板課更順暢。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Excellent%20Experience!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2019-01",
+      "title": "初學轉彎與停車",
+      "summary": "初學者稱 Freddie 以耐心指導處理轉彎、停車。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20ski%20school%20and%20instructors",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2019-01",
+      "title": "在 Prince West 上課",
+      "summary": "家長稱教練有耐性，回顧時認為初學者可以優先問奧志賀集合。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or20-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Sooooo%20Patient!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-12",
+      "title": "聖誕假期首次單板",
+      "summary": "家長稱十六歲孩子跟 William 上課，短時間內可乘纜車；家長亦提醒當時免費巴士班距較疏。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Just%20marvellous!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-03",
+      "title": "協助交通及育兒安排",
+      "summary": "學員表示 Robert 因材施教，校方亦曾協助家庭安排育兒及交通。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Awsome%20Ski%20School",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "じゃらん",
+      "date": "2018-02-05",
+      "rating": 4,
+      "title": "與朋友上雙板和單板私人課",
+      "summary": "兩位朋友在 2017 年 12 月到訪，表示雙板和單板均可預約私人指導，喜歡一對一的安排。",
+      "url": "https://www.jalan.net/kankou/spt_20561aa6712092346/kuchikomi/",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-02",
+      "title": "分開私人課修正習慣",
+      "summary": "兩位學員分別獲指導，認為教練有指出並修正各自的習慣。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Excellent%20instructors",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-02",
+      "title": "預約及臨場收費爭議",
+      "summary": "旅客稱已收確認但到場後安排延遲，同行者團體課改為單人後收費接近私教；校方在原文致歉。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Disorganised%20and%20disappointing",
+      "tone": "concern",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-01",
+      "title": "教練帶領探索雪場",
+      "summary": "學員稱和 Rune 滑遍多區，同行者亦喜歡各自的教練。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20life",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-01",
+      "title": "在酒店旁上課的舊評",
+      "summary": "旅客稱在王子酒店西館跟 Robert 練習；原文亦提及另一校名，歸屬有待釐清。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Best%20Ski%20School%20Experience",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2018-01",
+      "title": "兩名首次見雪的孩子",
+      "summary": "家長稱 Robert 以三個半日教兩名孩子使用纜車和完成初級雪道。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20organisation%2C%20excellent%20service%2C%20awesome%20instructors",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-12",
+      "title": "單人首次滑雪",
+      "summary": "學員稱 Aki 按步驟教學，讓其逐步建立信心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20ski%20experience!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-05",
+      "title": "兩日滑雪及湯田中接送",
+      "summary": "旅客稱獲安排早上接送，並讚 Steph 授課耐心。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20instructors%2C%20great%20ski!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Tesoro 奧志賀",
+      "date": "2017-04-20",
+      "title": "幼童與成人的私人課",
+      "summary": "民宿業者說，妻女參加私人課，教練用幽默和鼓勵讓小朋友投入，成人則練習犁式轉彎。當時個案的接收年齡不代表現行條款。",
+      "url": "https://okushigatesoro.com/topics/689/",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-02",
+      "title": "教練因應個人需要",
+      "summary": "旅客稱 Ko 有耐性，團隊對其配偶的練習提供支援。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Robel%20and%20team%20peronalize%20the%20experience!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-02",
+      "title": "英語講解有耐性",
+      "summary": "學員稱 Rohin 英語流暢、教學耐心，亦形容職員友善。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Ski%20lessons",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-02",
+      "title": "風雪中的三日初學課",
+      "summary": "初學者稱 Gus 耐心教基礎，並在下雪時改選不同區域。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Amazing%203%20days%20of%20skiing",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-01",
+      "title": "香港旅客預約體驗",
+      "summary": "旅客稱預約後收到確認，遇到天氣轉差時教練能調整。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=We%20recommend",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-01",
+      "title": "暴風雪時改安排",
+      "summary": "全日有纜車關閉，學員表示校方仍協助另作上課安排。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Wish%20we%20had%20more%20time%20with%20this%20Ski%20School...",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-01",
+      "title": "孩子課和全家路線",
+      "summary": "家長稱 Michael 先教孩子，再帶全家向 Sun Valley 一帶滑行。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Fantastic%20ski%20school",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2017-01",
+      "title": "不同雪種的家庭",
+      "summary": "旅客和母親程度及所滑項目不同，稱預約到上課均有跟進。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=WOW!%20Shiga%20international%20ski%20school",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-12",
+      "title": "幼童及進階的不同教練",
+      "summary": "家長稱 James 能用故事吸引小朋友，也提及 Michael 的進階路線經驗。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Excellent%20service%3B%20great%20ski%20instructors!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-12",
+      "title": "英語教練體驗",
+      "summary": "評論者稱教練英語表達清楚、經驗充足。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Professional%20ski%20instructors",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Yahoo! 知恵袋",
+      "date": "2016-07-26",
+      "title": "滑雪營的錄影回饋與體力要求",
+      "summary": "回覆者形容當時會在不同雪坡錄影，晚上由教練講評。作者指出部分平日班步調較慢，熱門時段和名師專班很快額滿。",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14162049349",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Yahoo! 知恵袋",
+      "date": "2016-07-24",
+      "title": "按實地滑行分組的住宿營",
+      "summary": "回覆者稱分級細，上級班有一定技術要求，教練按現場表現分組，先處理組員常見的技術問題。",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14162049349",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "4travel",
+      "date": "2016-03-19",
+      "title": "兩小時私人雙板課",
+      "summary": "作者上課後能明白自己滑行的問題，隨即自行練習。作者亦記錄要等校方另外確認私人課空位。",
+      "url": "https://4travel.jp/travelogue/11114035",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-03",
+      "title": "臨時安排翌日英語課",
+      "summary": "旅客稱電郵回覆快，成功安排翌日上課。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Fun%20English-speaking%20ski%20school%20near%20Ichinose",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-03",
+      "title": "兒童團體班進度",
+      "summary": "家長稱孩子喜歡數名教練的團體課，經一周後信心增加。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or40-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Top-notch%20and%20non-stop%20fun!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-02",
+      "title": "三個初見雪的孩子",
+      "summary": "家長稱即使天冷，孩子仍願意繼續上課，並讚教練友善。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=The%20best%20for%20family!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-02",
+      "title": "課前電郵及調整",
+      "summary": "旅客稱預約資料清楚，教練因應他們的程度調整。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Fantastic!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-02",
+      "title": "第一次單板課",
+      "summary": "旅客稱 Sam 讓第一堂容易入門，並讚預約流程順暢。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Very%20professional%2C%20great%20fun%20learning%20here!",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-01",
+      "title": "受傷後改期",
+      "summary": "學員在上課前傷膝，稱校方當時接受臨時改期。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Exceptional",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-01",
+      "title": "成人首次接觸單板",
+      "summary": "同行者均為初學者，稱 Sam 及 Stu 教導技巧並分享雪區資訊。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Great%20International%20ski%20school",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-01",
+      "title": "首次滑雪印象",
+      "summary": "旅客稱當年的價費合理、職員有耐性。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=First%20time%20skier",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2016-01",
+      "title": "從一之瀨搭車上課",
+      "summary": "家庭利用免費接駁前往，分別上私人雙板和單板課。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=English%20Speaking%20Ski%20School%20in%20Shiga%20Kogen",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "siss",
+      "platform": "Tripadvisor",
+      "date": "2015-12",
+      "title": "同團不同年齡和程度",
+      "summary": "團員在技巧和年齡上有差異；家長稱校方能安排不同教練。",
+      "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or50-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Native%20English-speaking%20Instructors%3B%20patient%20with%20young%20children%20and%20first%20time%20skiers.",
+      "tone": "positive",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Yahoo! 知恵袋",
+      "date": "2012-12-28",
+      "title": "幼兒入門班與雪地輸送帶",
+      "summary": "有人指當時幼兒班有專責教練及雪地輸送帶，建議家長先溝通孩子的需要。另一回覆提到住宿營有訓練記錄和課後講評。",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1299063907",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "楽天ブログ",
+      "date": "2012-02-13",
+      "title": "半日四人小班",
+      "summary": "作者說當時因有人取消，半日課只剩四人，課堂有趣，另安排伸展及晚間講評。",
+      "url": "https://plaza.rakuten.co.jp/ski2002/diary/201202130000/",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Yahoo! 知恵袋",
+      "date": "2010-02-08",
+      "title": "獨自參加住宿營",
+      "summary": "一名常客說自己獨自參加住宿型課程，認為教練指導扎實，亦喜歡與其他學員交流。",
+      "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q1436407814",
+      "kind": "lesson"
+    },
+    {
+      "school": "sugiyama",
+      "platform": "Alpine Ski Club",
+      "date": "2008-03-10",
+      "title": "九人特別課練習轉彎完成段",
+      "summary": "滑雪會記錄九名成人在奧志賀跟杉山進練習，教練集中講解彎尾身體位置及重心，亦有晚間講座。",
+      "url": "https://jac-asc.sakura.ne.jp/club-kiroku/club-kiroku-0803/index.html",
+      "kind": "lesson"
+    }
+  ]
+};
+
+</script>
+<script>
+window.ShigaEvidence = {
+  "pickup": {
+    "skiwi": {
+      "status": "校方不提供接送",
+      "summary": "校方 FAQ 明列沒有飯店接送或交通服務。學員須自行前往確認後的集合點。",
+      "details": [
+        {
+          "label": "接待和集合",
+          "value": "主接待處在一之瀨 Hotel Khuls 一樓，近一之瀨 Family 雪道。通常 09:30 上課，其他時段視教練人手安排。"
+        },
+        {
+          "label": "其他雪區",
+          "value": "視教練人手可約在志賀高原內其他雪區集合。Sun Valley 或奧志賀加 ¥3,000，屬教練往返費。橫手山及熊之湯沒有授課服務。"
+        },
+        {
+          "label": "英語教練",
+          "value": "校方資料列 Yuri Kitagami 為 SIA Level 4、日英母語水平，Tomo Fujiwara 為 SIA Level 4 示範員、英語有限，Ryo Hasegawa 為 SIA 單板 Level 2、基本英語。報名時應同時確認指定人選的專長和教學語言。"
+        },
+        {
+          "label": "年齡與安全",
+          "value": "5 歲起，5–6 歲建議一對一。雙板與單板須分別安排教練。每位教練最多 5 人。"
+        },
+        {
+          "label": "裝備與雪票",
+          "value": "Hotel Khuls 接待處有租借服務，單板裝備存量有限。課費不包裝備和雪票。校方建議完全初學者先問教練是否只需點數券。"
+        },
+        {
+          "label": "擬上課日期 要確認",
+          "value": "提交日期、時長、住宿、能力、人數及年齡，約定集合點和早季備用雪道。指定英語教練及連日上課要等校方回覆。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "校方 FAQ（Q16–Q18 集合及接送）",
+          "url": "https://www.skiwi-ski-school.com/en/q-a"
+        },
+        {
+          "label": "校方教練資歷與語言",
+          "url": "https://www.skiwi-ski-school.com/en/%E8%A4%87%E8%A3%BD-about-us"
+        },
+        {
+          "label": "校方報名頁",
+          "url": "https://www.skiwi-ski-school.com/en/book-online"
+        }
+      ],
+      "type": "self"
+    },
+    "sugiyama": {
+      "status": "可約雪區集合",
+      "summary": "校方可派教練到志賀高原內協議雪區授課。私人課沒有公布學員飯店接送服務。",
+      "details": [
+        {
+          "label": "私人課教練派遣",
+          "value": "校方的『教師派遣』指派教練到學員指定的志賀高原雪區，集合點及時間另約。"
+        },
+        {
+          "label": "住宿接駁",
+          "value": "校方另設住宿交通頁，個別合作住宿有山之站接駁，部分特定住宿計劃亦列接送。這些條件按住宿預約，私人課價目未列學員接送。"
+        },
+        {
+          "label": "成人團課報到",
+          "value": "奧志賀 Centre House 二樓，08:30 開始受付。成人雙板團課 12/21 起平日上課；成人單板團課 12/19 起週末及假日。"
+        },
+        {
+          "label": "兒童雙板",
+          "value": "4–12 歲至小六，奧志賀第一纜車附近集合。12/19 起，受雪況及場地開放影響。學校兒童專頁確認課中纜車費已包括。"
+        },
+        {
+          "label": "教學方法",
+          "value": "校方寫明將奧地利滑雪方法與 SIA 教學方法結合。私人課涵蓋初學至進階、雙板／單板，1–9 人。"
+        },
+        {
+          "label": "擬上課日期 要確認",
+          "value": "12/1 起向 Sportsheim Okushiga 或常設櫃台問私人課。請確認能否在近住宿雪道集合、英語教練有否空位、雪道未開時可否改場，以及交通和可能附加費。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "校方 2026–27 私人及團課安排（教師派遣）",
+          "url": "https://www.sugiyama-ski.com/lesson/detail_permanent/"
+        },
+        {
+          "label": "校方住宿交通與接駁",
+          "url": "https://www.sugiyama-ski.com/stay/"
+        },
+        {
+          "label": "校方兒童課程與集合點",
+          "url": "https://www.sugiyama-ski.com/kids/"
+        },
+        {
+          "label": "校方教學方法",
+          "url": "https://www.sugiyama-ski.com/lesson/"
+        }
+      ],
+      "type": "meeting"
+    },
+    "siss": {
+      "status": "可約酒店會合",
+      "summary": "校方可與學員約在志賀高原的飯店或雪區見面，並提供免費區內巴士指引。校方沒有公布教練駕車到飯店接送學員的服務。",
+      "details": [
+        {
+          "label": "飯店見面",
+          "value": "校方首頁稱可約在志賀高原內不同雪區或飯店會合，私人課可協議開始時間、時長與集合點。預約時要確認是飯店門口見面、可直接前往雪道，還是要另搭車。"
+        },
+        {
+          "label": "校方建議的區內交通",
+          "value": "搭往奧志賀高原飯店（Okushiga Kogen Hotel）的區內巴士，在終點站下車。接待處在雪場 Centre House 二樓；免費區間和車次以 2026–27 運行表為準。"
+        },
+        {
+          "label": "團課集合",
+          "value": "雙板／單板團體課由奧志賀 Centre House 二樓的學校大堂出發。校方介紹接待櫃台亦可租借裝備，租借要預留時間。"
+        },
+        {
+          "label": "班級與教練",
+          "value": "英語團課每班最多 6 人。成人／青少年雙板和單板為 13 歲起；兒童團課有雙板，兒童單板可問私人課。校方稱教練至少持日本或認可國際體系 Level 1，開課時按能力再評估分組。"
+        },
+        {
+          "label": "擬上課日期 要確認",
+          "value": "校方公布旺期可能不開放 2 及 4 小時私人課。請逐日確認可選時段、兒童團課空位、實際雪道，以及是否可以約在你的飯店會合。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "校方首頁（飯店／雪區會合）",
+          "url": "https://www.shigaskischool.com/"
+        },
+        {
+          "label": "校方交通指南（巴士及接待處）",
+          "url": "https://www.shigaskischool.com/getting-here/"
+        },
+        {
+          "label": "校方私人課（可協議集合點）",
+          "url": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/"
+        },
+        {
+          "label": "校方團課及教練 FAQ",
+          "url": "https://www.shigaskischool.com/ski-snowboard-lessons/ski-group-lessons/"
+        },
+        {
+          "label": "觀光協會冬季巴士運行表（外部）",
+          "url": "https://www.shigakogen.gr.jp/english/topics/winter-bus-access.html"
+        }
+      ],
+      "type": "meeting"
+    },
+    "ys": {
+      "status": "接送需查詢",
+      "summary": "校方列出一之瀨志賀 Grand Hotel 地庫 B1 辦事處。私人及自組團課的住宿接送政策未見公布。",
+      "details": [
+        {
+          "label": "集合",
+          "value": "辦事處在一之瀨志賀 Grand Hotel 地庫 B1。私人班及 4 人起自組團的確實集合點和時間，需向校方確認。"
+        },
+        {
+          "label": "接送與費用",
+          "value": "官方課程頁列明可在志賀高原各雪區授課，也可赴其他雪場授課。出張授課指教練移動；學員酒店至雪場的車程、回程、覆蓋範圍和費用均未見公布。"
+        },
+        {
+          "label": "個別活動",
+          "value": "校方的 Nice Middle Ski Club 專欄列明到場集合、原地解散；這項說明只適用於該專欄的活動。"
+        },
+        {
+          "label": "擬上課日期",
+          "value": "聯絡時提供住宿名稱、雪種和年齡，請校方書面確認集合點，以及能否安排去程與回程。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Y’s 官方課程及服務地區",
+          "url": "https://ys-outdoorschool.com/ski-school/"
+        },
+        {
+          "label": "Y’s 官方辦事處及電話",
+          "url": "https://ys-outdoorschool.com/company/"
+        }
+      ],
+      "type": "self"
+    },
+    "canyons": {
+      "status": "指定全日方案包來回",
+      "summary": "Premium Full Day 每位教練 ¥90,000，明列從本地住宿接送。其他私人班列有指定集合點。",
+      "details": [
+        {
+          "label": "Premium Full Day",
+          "value": "¥90,000／教練，最多 6 人，09:00–17:00 內最多 6 小時授課，含從本地住宿接出及送返、租裝備協助。校方未公布「本地」的明確半徑、湯田中／澀溫泉資格或各酒店接車時間。"
+        },
+        {
+          "label": "普通全日或半日",
+          "value": "普通全日 ¥75,000；上午 3 小時 ¥45,000、下午 3 小時 ¥36,000。這三個方案未列接送，校方公布主要集合點為 Shiga Ichii Hotel，後備為一之瀨 Family Ski Area，以預約確認電郵為準。酒店集合點是校方指定地點。"
+        },
+        {
+          "label": "授課範圍",
+          "value": "半日可在中央區及燒額山授課；普通及 Premium 全日可在志賀高原各區授課。可授課雪區與可接住宿範圍各有條件。"
+        },
+        {
+          "label": "擬上課日期",
+          "value": "須由校方確認課位、住宿是否位於接送區及每日接送時間。官網另列含來回接送的野雪導覽，營運季為 1 月 15 日至 3 月 15 日。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Canyons 志賀校方價目、Premium 接送及集合",
+          "url": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/"
+        },
+        {
+          "label": "Canyons 官方授課區域",
+          "url": "https://canyons.jp/en/winter-tours/resort-guides/shiga-kogen-resort-guide/"
+        },
+        {
+          "label": "Canyons 官方預約與雪況安排",
+          "url": "https://canyons.jp/en/winter-tours/snowsports-faq/"
+        }
+      ],
+      "type": "vehicle"
+    },
+    "ride": {
+      "status": "區內酒店會合・區外可加購",
+      "summary": "私人班可在志賀高原區內的住宿前台與教練會合；湯田中／澀溫泉可加購酒店接車，每人 ¥2,000，視名額。",
+      "details": [
+        {
+          "label": "區內私人班",
+          "value": "課程頁列明教練在志賀高原區內住宿前台會合，首頁也稱可到區內酒店接你。普通私人班的條款未承諾會合後搭車去雪道，亦未列下課送返。需車輛時請校方確認。"
+        },
+        {
+          "label": "湯田中／澀溫泉",
+          "value": "私人課或導覽可在預約時加購 Transport，官網列明酒店或旅館接車 ¥2,000／人，視名額。普通課公開資料未說明該價是否含回程，亦未公布其他區外地點的固定費率。"
+        },
+        {
+          "label": "公開團體班",
+          "value": "成人與兒童團體班都在一之瀨指定集合點 10:00 開始，請提早 15 分鐘抵達。團體班不包接送，可自行乘當地巴士前往。"
+        },
+        {
+          "label": "另選 Ski Concierge",
+          "value": "Ski Concierge 是獨立收費方案。校方明列到住宿或約定地點接人、雪區之間的私家車交通及當天結束後送返住宿。"
+        },
+        {
+          "label": "擬上課日期",
+          "value": "住宿前台會合、加購車位及實際上課雪區請逐日確認。尤其應確認接車時間、回程、有否額外費用及上車可否攜帶雪具。"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ride Shiga 官方 FAQ，住宿接車及 ¥2,000 加購",
+          "url": "https://ride-shiga.com/"
+        },
+        {
+          "label": "Ride Shiga 官方私人及團體課集合",
+          "url": "https://ride-shiga.com/experiences/ski-snowboarding-lessons/"
+        },
+        {
+          "label": "Ride Shiga 官方兒童團體課，列明沒有接送",
+          "url": "https://ride-shiga.com/experiences/kids-group-lessons/"
+        },
+        {
+          "label": "Ride Shiga 官方 Ski Concierge 來回車程",
+          "url": "https://ride-shiga.com/experiences/ski-concierge/"
+        },
+        {
+          "label": "Ride Shiga 官方條款及費用範圍",
+          "url": "https://ride-shiga.com/terms-and-conditions/"
+        }
+      ],
+      "type": "vehicle"
+    }
+  },
+  "analyses": {
+    "ride": {
+      "verdict": "近兩季看得到較多具體教學事例。若校方能寫明教練、每日集合點和替補安排，Ride Shiga 值得與其他一之瀨選項比較。若是第一次上雪，首堂應優先確定能力評估和初級地形，再考慮加長或連訂。",
+      "coverage": "本次評論檔案收錄 Ride Shiga 84 則，來自 Tripadvisor 50、Powderhounds 28、Klook 6。按內容分為課程 52、導覽 30、其他雪區 2。15 則日期標為 2026 年、23 則標為 2025 年。日期按各平台可見資訊採用體驗月份或發表日。Tripadvisor 店家頁與四小時產品頁有 41 則重疊，Viator 也使用部分同一評論。Powderhounds 店家評分涵蓋導覽，Klook 3.5/5 的 6 則則針對接送套餐。各渠道分數不能直接相加。公開評論屬自選樣本，無法計算教學或事故發生率。",
+      "sections": [
+        {
+          "label": "最有參考價值的教學證據",
+          "text": "能反映教學方法的例子包括 2026 年 1 月 Karol 為初學者拆解動作，兩日共六小時按進度練習，以及 2026 年 3 月 Victor 在夫婦跟不上原有練習時提供替代方法。2025 年 2 月有單板學員稱 Ivan 依學習方式調整，三日後能較獨立滑行。跨教練出現類似正評，足以支持詢問結構化私教，但每則都描述個別配對。要為自己確認，最實用的是請校方用兩三句說明首堂如何評估、示範、糾錯和記錄進度。"
+        },
+        {
+          "label": "教練差異與連日上課",
+          "text": "2026 年 4 月有旅客形容教練被動，要提問才收到回應。同時，其他評論稱指定教練有耐性，會按不同速度調整。2024 年 12 月有家庭滿意首日教練，第二日卻在前一晚收到取消通知；校方回應教練突然病倒，旺期沒有替補。兩件事分別指向主動教學和營運替補。連日上課應把同一教練、替換資格、取消通知時間、指定教練附加費列入確認；如要更換，請校方交接各人的程度與目標。"
+        },
+        {
+          "label": "初學地形及受傷自述",
+          "text": "2025 年 4 月一則評價同時稱讚孩子的課，並敘述成人未先評估便上纜車、跌傷膝後未獲預期協助，原文未清楚說明地點。另一則 2026 年 2 月受傷自述明指妙高赤倉溫泉。這些是個人陳述，欠缺獨立事件記錄。對志賀預約的啟示是先問如何測試停車及控速、甚麼條件才上吊椅、有無更緩的備選地形，以及如學員跌傷或無法自行下山，教練如何聯絡雪場巡邏。"
+        },
+        {
+          "label": "預約管道與接送落差",
+          "text": "2026 年 2 月有 Tripadvisor 家庭稱成功在前一天換課，集合點附近可以租具。Klook 三小時含接送產品的六則中，有兩則一星，分別提及未收到集合資訊及旅客稱未獲接送；其餘有人讚教練、有人覺得租具較貴。平台客服、校方聯絡、車輛接送及教學是不同環節。選好預約渠道後，應在付款前或可取消期內取得時間、地圖定位、司機或教練電話、租具預留時間及該渠道的退款計時規則。"
+        },
+        {
+          "label": "早季雪況與改課",
+          "text": "擬上課日期即使部分雪區已按計劃啟用，也可能只營運少數纜車或欠適合初學者的地形。Ride Shiga 直訂條款容許因雪況、纜車關閉或能力改動地形、集合點、時間或活動；校方取消時可退款或在可行情況下改期。應另問半開、只剩較陡雪道、改往另一雪區或由私人課改導覽時，你可否選擇取消，交通和雪票由誰承擔。若用第三方購買，按實際套餐條款再核對。"
+        },
+        {
+          "label": "導覽評價應用在甚麼決定",
+          "text": "Powderhounds 的正面取樣常寫熟悉地形、在降雪後找路線和按能見度轉區。這支持把 Ride Shiga 列入有經驗的滑雪者選導覽時的比較。用來選初級私教時，應優先篩 52 則課程描述中的具體教學內容，再看日期、雙板或單板、年齡、班型和是否與自己的課時相近。長時數或高評分的導覽未必能回答入門教學和照顧問題。"
+        },
+        {
+          "label": "擬上課日期的下單判斷",
+          "text": "單板初學、需要一之瀨出發或重視時數彈性，可以先拿 Ride Shiga 的確切報價。同時平行詢問另一校，使用相同課時、雪種、程度、組別人數和語言比較。三日一次付清之前，至少取得首日練習坡、每一日教練安排、替補與退款口徑。同行程度差距大時，一起上課會否犧牲某一方的練習，要先問能否拆成兩組或分開目標。"
+        }
+      ],
+      "questions": [
+        "請提供 12 月 17、18、19 日每個備選時段的教練姓名、相關雪種的資格級別、教學語言和初學者教學經驗。三天可以用同一位嗎？",
+        "請寫明第一堂如何評估、何時上吊椅、技術差異大的同行者如何安排，以及課末會如何回顧個別進度。",
+        "若今天只開部分纜車，首選和備選練習坡是哪一條？若改區，接送和雪票費由誰負擔？",
+        "教練生病、車輛未到或臨時改集合點時，可用哪個直通電話？找不到同等替補時如何退款？",
+        "所報全包金額涵蓋多少雪上分鐘？午休、租具或接送從甚麼時間開始扣課時？請標示雪票、租具及指定教練費。"
+      ],
+      "sources": [
+        {
+          "label": "Tripadvisor 店家評論總覽",
+          "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d23825790-Reviews-Ride_shiga_com_Lessons_Tours-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture_.html"
+        },
+        {
+          "label": "四小時商品評論及校方回應",
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r986539875-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun_.html"
+        },
+        {
+          "label": "Powderhounds 課程與雪場導覽",
+          "url": "https://www.powderhounds.com/Ski-Shop/Travel-Services/Tour-Operators/Ride-Shiga/Lessons-Resort-Tours.aspx?template=Resort_ResortRatings"
+        },
+        {
+          "label": "Klook 三小時含接送評論",
+          "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#reviews"
+        },
+        {
+          "label": "Ride Shiga 直訂條款",
+          "url": "https://ride-shiga.com/terms-and-conditions/"
+        },
+        {
+          "label": "志賀高原 2026–27 雪區資訊",
+          "url": "https://www.shigakogen.gr.jp/english/topics/shigakogen-ski-infomation.html"
+        },
+        {
+          "label": "纜車即時狀況",
+          "url": "https://shigakogen.gr.jp/english/lift_information/"
+        }
+      ],
+      "excerpts": [
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1055894758-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+          "original": "The instructor was very passive."
+        },
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r986539875-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun_.html",
+          "original": "our lesson on the 2nd day was cancelled abruptly."
+        },
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1001502863-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+          "original": "Without checking what I was able to do"
+        },
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d25129039-r1050234451-Ski_or_Snowboard_Lesson_in_Shiga_Kogen_4Hours-Yamanouchi_machi_Shimotakai_gun.html",
+          "original": "able to accommodate changes the day before."
+        },
+        {
+          "url": "https://www.klook.com/en-US/activity/124980-ski-or-snowboard-3-hours-private-lesson-in-shiga-kogen/#:~:text=2024%2F12%2F18",
+          "original": "no one picked us up."
+        }
+      ]
+    },
+    "siss": {
+      "verdict": "若你住奧志賀、重視英語授課，或小朋友要由入門開始，SISS 是值得先問的選項。公開評論有多種年齡和程度的教學事例，但歷史樣本偏舊。2026 年行程應以校方交代的課表、雪區和教練為準。",
+      "coverage": "Tripadvisor 頁首顯示 4.9/5、59 則。公開分頁實際可查閱 58 則，本網站收錄全 58 則。44 則日期在 2021 年或以前，2024–2025 年共 4 則，未看到列入樣本的 2026 年體驗。本網站有 57 則與課程有關、1 則談首滑活動。評論主要來自同一平台，且會受語言、旅客撰文意願、索引篩選和季節影響。評論年月按平台顯示的體驗月份，平台頁首評分以查閱時所見為準。",
+      "sections": [
+        {
+          "label": "兒童私教的直接證據",
+          "text": "2025 年 2 月家長描述五歲孩子連上四天私人課，稱 Lenn 把技術和適齡活動結合；2024 年 1 月有家長記錄四歲和八歲首次滑雪的長短課程組合。多天例子比單句稱讚更能看出對兒童節奏的適應。但新一季是否由同一批教練任教、能否指定，仍須問學校。若是孩子第一趟，請校方具體說明如何處理寒冷、害怕、體力不支或中途退出。"
+        },
+        {
+          "label": "成人技術進步與課堂密度",
+          "text": "2025 年 1 月的進階中級團課評論提到上午三人、下午只有一人，仍有清楚的練習設計。2023 年另有 Connor 的兩小時團課意外成為單人及 Jan 連續五個上午按需要安排的例子。這些支持 SISS 有成人進階練習的歷史記錄，也提醒小班反饋與當日實際人數有關。比較成人私教時，可請校方給出能處理控速、平行轉彎、短彎或陡坡信心的教練，以及同樣價格下每小時預計得到的個別反饋。"
+        },
+        {
+          "label": "科目、語言和不同程度",
+          "text": "樣本大多談雙板，也有 2020–2021 年初學單板和一對一單板例子。英語溝通在多個年份得到肯定，另有舊評提及其他語言；若要指定中文或廣東話應確認當季教練。有兒童、成人且同時學雙板與單板時，應先把年齡、程度和滑雪種類拆開向校方問。即使同一家校可以安排兩種雪具，團體課仍受年齡、班級與開班條件限制。"
+        },
+        {
+          "label": "高分下仍需問的預約問題",
+          "text": "2018 年有旅客指私人課到場後延遲，同行者團課分班後單人收費接近私教，校方在原文致歉。事件距今已久，應用它來問現在的處理流程。相對地，其他舊評亦描述調課、接送、快速電郵回覆及下雪時重排。最能減少爭議的是保留一份書面確認，寫明時間、班型、如只餘一人會否改價、如程度不合如何分班或轉課。"
+        },
+        {
+          "label": "奧志賀地點與交通摩擦",
+          "text": "奧志賀上課的優勢在於若你住附近，可避免早上跨區接駁。住一之瀨的家庭有 2024 年正面接駁經驗，卻只反映當時班次。一則較舊 Prince West 上課評論認為初學者若在奧志賀集合或較合適，提醒集合點可以改變練習地形。私教官網列明時間、時長及集合點可商議，預約時仍應問集合位置改動是否影響票種、租具、交通成本及實際上雪時間。"
+        },
+        {
+          "label": "早季與教學安全的驗證",
+          "text": "旅遊局 2026–27 計畫列奧志賀 12 月 12 日開放；擬上課日期預約未能由這個日期推定所有纜車、學習坡或地毯可用。近期評論未覆蓋同一雪季與條件。幾則舊評談暴風雪時靈活安排，但仍應請學校直接說明初學地形不足時的備案、提早到達要求、私人課或童班遇到局部停運如何處理。"
+        },
+        {
+          "label": "擬上課日期的下單判斷",
+          "text": "若住奧志賀，優先問第一天兩至三小時私教，取得一個可完成的近期目標，再問第二、三天同教練或不同班型的可行性。若重視兒童全天班，直接核對 17、18、19 日哪一天開班、首次上課是否只可上午、午餐與雪票的安排、監護接送和班級轉換。若住中央區且酒店到奧志賀耗時，應把往返和租具時間放入總成本，並比較最近的中央區選項。"
+        }
+      ],
+      "questions": [
+        "請列 擬上課日期每一天的奧志賀兒童雙板、成人雙板及單板班，分別說明年齡、程度、班型、人數和首次學員報到時間。",
+        "如果我指定英語和同一教練連上三天，可否先確認人選、雪種資格和有無費用？",
+        "團體課未達人數、只剩一人或程度分班時，會照原價、要求補差額、轉另一班，還是退款？",
+        "能否提供 Centre House 的集合定位、報到時間和中央區住宿過來的接駁建議；如果改在其他區上課，誰安排交通？",
+        "奧志賀只開部分纜車時，會在哪條初級雪道練習？如果適合本組的地形未開，能否轉區、縮短、改期或退款？"
+      ],
+      "sources": [
+        {
+          "label": "Tripadvisor 58 則公開分頁的起點",
+          "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefecture.html"
+        },
+        {
+          "label": "2025 年五歲兒童私人課評價",
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d9603905-r993824378-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectur.html"
+        },
+        {
+          "label": "2025 年成人進階團課評價",
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d9603905-r1014214690-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectu.html"
+        },
+        {
+          "label": "2018 年預約及團體收費爭議",
+          "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Disorganised%20and%20disappointing"
+        },
+        {
+          "label": "學校官方私人課詳情",
+          "url": "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/"
+        },
+        {
+          "label": "志賀高原官方學校名錄",
+          "url": "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html"
+        },
+        {
+          "label": "志賀高原 2026–27 雪區資訊",
+          "url": "https://www.shigakogen.gr.jp/english/topics/shigakogen-ski-infomation.html"
+        },
+        {
+          "label": "纜車即時狀況",
+          "url": "https://shigakogen.gr.jp/english/lift_information/"
+        }
+      ],
+      "excerpts": [
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d9603905-r993824378-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectur.html",
+          "original": "tailored perfectly to her age and skill level."
+        },
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowUserReviews-g1117904-d9603905-r1014214690-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefectu.html",
+          "original": "Every student received plenty of attention from the instructor"
+        },
+        {
+          "url": "https://www.tripadvisor.com.sg/Attraction_Review-g1117904-d9603905-Reviews-or30-Shiga_International_Ski_School-Yamanouchi_machi_Shimotakai_gun_Nagano_Prefe.html#:~:text=Disorganised%20and%20disappointing",
+          "original": "was charged almost the cost for a private lesson."
+        }
+      ]
+    },
+    "canyons": {
+      "verdict": "資料足以比較一之瀨的私人課格式和集合彈性，但志賀分校的獨立私教口碑仍薄。若 Canyons 能先提供教練資歷、早季備案和清楚的上課時間，可和中央區其他選項同時比較。",
+      "coverage": "可歸屬志賀相關的第一手公開文字為一篇 2026 年 1 月發表的旅行顧問客戶自述，旅程在 2025 年 12 月下旬至 2026 年 1 月中，內容跨妙高與志賀，談雪道導覽。LIVE JAPAN 的同一志賀高原私人產品公開快照顯示 0 則，Klook 將該產品列為新活動。這次沒有找到可單獨歸屬志賀分校私人課的獨立評價。其他雪區分校、酒店、雪場評論和校方自刊內容不計入分校樣本，不能算分校平均分。",
+      "sections": [
+        {
+          "label": "現有好評能回答甚麼",
+          "text": "旅行顧問的客人表示，兩位 Canyons 嚮導在志賀與妙高能依當日情況推薦路線、減少他們花時間找雪道。他們本身住在滑雪城鎮，原本對導覽是否值得有所疑問。這段提供的是熟悉地形及配對的弱線索，沒有分開敘述兩位嚮導各在哪個雪區，也沒有教學目標、初學坡、孩子照顧或私教時間內容。"
+        },
+        {
+          "label": "質素與一致性的證據空白",
+          "text": "志賀課程官網提供私人課規格，員工頁列出志賀營運經理，但均不能證明你實際獲分配的教練。沒有志賀私人課獨立樣本，亦無法評估教練主動糾錯、對害怕的初學者如何處理、不同人上課結果是否一致。若校方能提供本季可用教練背景與首日上課方案，這些資料才可用來補足選校問題。"
+        },
+        {
+          "label": "同一教練最多六人代表甚麼",
+          "text": "官網列出同程度最多六人、按一位教練收費。對程度接近的同行者，攤分後每人成本會下降；每位得到多少反饋仍取決於程度差異、地形和教練操作。若你想快速進步或有成人和孩子混合，應同時比較兩至三人一組和全家同班，請校方說明等待、個別練習、示範和改線的安排。其 FAQ 也提醒孩子和成人學習步伐不同。"
+        },
+        {
+          "label": "半日、全日和高階全日",
+          "text": "官網將三小時上午、下午，六小時全日和可提供額外支援的高階全日分開。半日通常限中央及燒額山範圍，全日理論上可走更多區域；高階全日才列出本地住宿接送。早季較多標示可用的區域，仍受現場纜車及地形影響。比較價格時先以實際上雪時間為基準，問午餐、集合至第一條雪道、換區交通及租具是否包含在時段內。"
+        },
+        {
+          "label": "集合、停運與條款",
+          "text": "官網列主要集合在 Shiga Ichii Hotel，另可在一之瀨 Family，最終以確認電郵為準。一般 FAQ 指雪場仍開會上課，無法營運時可安排開放的替代雪場、延期或退款。對 擬上課日期較重要的灰色情況是雪場營業卻沒有適合該學員的地形。建議逐字確認「有開但無合適初學坡」如何處理，以及哪個產品的交通涵蓋該替代方案。"
+        },
+        {
+          "label": "怎樣理解沒有負評",
+          "text": "尋找公開評論時遇到大量同品牌其他雪區資料、Canyons 自刊宣傳和志賀雪場一般評價。這些可用來了解服務規格與地點，對志賀私人教學的結果幫助有限。零則產品評論不提供教學風險的分母。有具體要求時可先問灰色場景，例如兒童拒絕上吊椅、雪道只剩中級開放、同組進度差異大，觀察校方會否給出實際處理方案。"
+        },
+        {
+          "label": "擬上課日期的下單判斷",
+          "text": "如果住 Shiga Ichii 或一之瀨附近、四至六名同程度者希望同一私人組，可以把 Canyons 納入三小時比較。若是一至兩位初學者，或已預計連日，宜先拿個別教練資料和可以比較的全包報價，再決定三小時或六小時。若升級高階全日主要為跨區與接送，需要事先確認當日開放範圍與酒店是否在接送區；早季只剩一個合適雪區時，跨區的額外價值較少。"
+        }
+      ],
+      "questions": [
+        "請列 擬上課日期可選教練的名字、雙板或單板資格、教學語言及最近教初學者或兒童的經驗，可否同一位連日授課？",
+        "我們的程度不同時可否分組？如四至六人同級，請描述私教會怎樣給每人個別反饋。",
+        "三小時課確實在哪集合、在哪條練習坡？六小時課實際上雪多久，午餐或轉區是否計時間？",
+        "半日能否跨區？高階全日的酒店接送涵蓋哪一間酒店，是否包含教練改區交通及雪票差額？",
+        "若雪場有營業但初學坡未開、教練不能出席或需要更換集合點，有無書面的改期、替換、退款和即日聯絡安排？"
+      ],
+      "sources": [
+        {
+          "label": "Wendy Perrin 旅客的志賀及妙高導覽自述",
+          "url": "https://www.wendyperrin.com/reviews/andrea-oschetti/#:~:text=The%20guide%20service%2C%20Canyons"
+        },
+        {
+          "label": "LIVE JAPAN 志賀高原私人課（頁面快照 0 則）",
+          "url": "https://livejapan.com/en/in-tokyo/in-pref-nagano/in-nagano-suburbs/activity-hot_springs/ac0231473/"
+        },
+        {
+          "label": "Klook 志賀高原私人產品",
+          "url": "https://www.klook.com/en-US/activity/231473-shiga-kogen-private-ski-snowboard-lesson/"
+        },
+        {
+          "label": "Canyons 志賀私人課及集合點",
+          "url": "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/"
+        },
+        {
+          "label": "Canyons 通用雪上課程 FAQ",
+          "url": "https://canyons.jp/en/winter-tours/snowsports-faq/"
+        },
+        {
+          "label": "Canyons 營運團隊",
+          "url": "https://sites.google.com/canyons.jp/snowsports-employment-info/meet-the-managers"
+        },
+        {
+          "label": "志賀高原 2026–27 雪區資訊",
+          "url": "https://www.shigakogen.gr.jp/english/topics/shigakogen-ski-infomation.html"
+        },
+        {
+          "label": "纜車即時狀況",
+          "url": "https://shigakogen.gr.jp/english/lift_information/"
+        }
+      ],
+      "excerpts": [
+        {
+          "url": "https://www.wendyperrin.com/reviews/andrea-oschetti/#:~:text=The%20guide%20service%2C%20Canyons",
+          "original": "The guides added immense value."
+        }
+      ]
+    },
+    "ys": {
+      "verdict": "住一之瀨、要短時數或問幼童專項，可先向 Y’s 取具名教練及總價報價。現時可核對的志賀滑雪課評論太少，無法按獨立評價判斷英語教學或進步幅度。",
+      "coverage": "志賀高原的じゃらん滑雪專頁顯示 0 則。另一個千葉戶外活動專頁顯示 5.0／5（5 則），兩個專頁的服務、地點及評分樣本不同。Google Maps 搜尋入口仍可供自行追看，現時未核對到可歸屬志賀課程的獨立原評。",
+      "sections": [
+        {
+          "label": "評論能回答甚麼",
+          "text": "公開材料足以辨認營運者和志賀課程據點。未找到能核對日期、教練、課程及地點的志賀教學評價，亦未找到可核實的近期負評。無評論可能源於客人未使用該平台或未公開留言，網站不可由 0 則推論服務好壞。"
+        },
+        {
+          "label": "最容易被誤當成滑雪好評的資料",
+          "text": "千葉戶外活動有家長稱讚職員耐心教孩子海釣，並提及職員也教滑雪或直立板。這提供了該次釣魚活動的服務印象，無法辨認此人本季是否在志賀教雪，也不能回答滑雪進度、雪地安全或英語指導。若地圖顯示志賀 Grand Hotel 的住宿評論，亦應先查留言有沒有具體提到 Y’s 的課程。"
+        },
+        {
+          "label": "校方背景與英語教學",
+          "text": "SIA 公認名錄及校方頁面可核對據點、滑雪及單板項目，校方另列兒童與適應性課程。觀光協會稱可提供英語，並提醒先確認供應。學校公認資格能核對機構背景，實際授課仍要看教練本人資格、適合的學生程度，以及能否用你的首選語言清楚解釋落刃、停步和安全指令。"
+        },
+        {
+          "label": "課程配對與總價",
+          "text": "觀光協會列有一至四小時私人課，並按一至三人報不同價格。四人起的團體項目適合拿著自己的人數跟學校核對；是否同別人合班、每位教練帶多少人及價格以甚麼為計價單位，應讓校方書面說明。網上兒童套裝與一般私人課的租具、保險等內容可有差別，應分開報價。"
+        },
+        {
+          "label": "擬上課日期應如何用這些資料",
+          "text": "如果住一之瀨，志賀 Grand Hotel 的櫃台可作交通起點；日期接近早季，請把當日實際開始位置、初學坡與可用纜車列入預約條件。孩子首次滑、同組有不同程度，或只需要技巧診斷時，可先問一至兩小時後有沒有延長或次日追課選項。若英語對安全上課屬必要條件，書面確認要早於付款。"
+        },
+        {
+          "label": "需要補上的證據",
+          "text": "目前仍缺合適程度的英語教練名字、實際班底、單板與雙板混組政策、早季轉場條款，以及同一位教練三日皆有空的確認。我會以校方對這些問題的具體回覆，判斷此校是否值得排前。"
+        }
+      ],
+      "questions": [
+        "12 月 17、18、19 日每天可安排哪位具名教練？請提供其雙板或單板教練資格、熟悉的學員程度及授課語言。",
+        "若兩人程度不同，可否分流、減人或分時？兒童的實際最低年齡及一對一安排如何？",
+        "按我們的人數，1、2 或 4 小時的實付總價各是多少？租具、保險、纜車票和外語課是否分開收費？",
+        "請以地圖釘提供當天集合點及建議雪道。若一之瀨初學區未開，會否改集合點、加收交通費或提供改期？",
+        "能否同一教練連續兩或三天，每日課末給我們明確的個人練習項目？"
+      ],
+      "sources": [
+        {
+          "label": "じゃらん｜志賀滑雪校址評論",
+          "url": "https://www.jalan.net/kankou/spt_guide000000207611/"
+        },
+        {
+          "label": "じゃらん｜千葉戶外活動評論",
+          "url": "https://www.jalan.net/kankou/spt_guide000000205148/kuchikomi/0005305693/"
+        },
+        {
+          "label": "志賀高原觀光協會｜課型及英語供應",
+          "url": "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html"
+        },
+        {
+          "label": "Y’s｜校方課程與兒童課",
+          "url": "https://ys-outdoorschool.com/ski-school/"
+        },
+        {
+          "label": "SIA｜公認校紀錄",
+          "url": "https://sia-japan.or.jp/official_school/en/school.html"
+        }
+      ],
+      "excerpts": []
+    },
+    "skiwi": {
+      "verdict": "想找一之瀨私人課或用耳機即時修正技術，Skiwi 值得查詢。可驗證的教練履歷比公開私人課體驗強；應按實際獲派教練及完整外語報價決定。",
+      "coverage": "じゃらん舊校址專頁顯示 0 則。商業地點資料樣本列 5.0／5（5 則），頁面稱整批資料截至 2025 年 8 月，沒有評論全文、到訪日期或可核對的原評連結。2026 年可追溯的旅遊網誌只記錄租借。",
+      "sections": [
+        {
+          "label": "星等與原文限制",
+          "text": "POIData 的數字是資料商樣本，不足以認定現時 Google 評分，也不知道五則是否來自本校同一地址、是否談上課、租借或其他互動。じゃらん的 0 則只是另一平台的紀錄，兩個平台的數字可以同時成立。因無法逐則查證，這些小樣本無法計算教學口碑、負評率或對比星等。"
+        },
+        {
+          "label": "教練資歷實際支持甚麼",
+          "text": "日本滑雪媒體 Ski Net 列出 Skiwi 所屬藤原友範在第 48–49 期 SIA 示範員選拔排名第二。這可支持他的個人技術履歷。校方另提到有旅日國際教練及無線耳機教學。即使資深教練在校，也要確認你的班由誰教；示範表現、幼童教學、英語解說和單板資歷是不同評估項目。"
+        },
+        {
+          "label": "甚麼人從耳機教學受益",
+          "text": "校方的耳機方案讓學員滑行時有機會立即收到提示。中級雙板客若想練轉彎節奏或分階段糾正姿勢，可以問教練如何把耳機即時指示與停下來示範配合。完全初學或年幼學員則可先問是否用近距離示範、如何觀察學員安全，以及耳機是否適合兒童頭盔或是否另需收費。現有獨立評論未驗證其成效。"
+        },
+        {
+          "label": "舊地址與租借評論要分開",
+          "text": "現時校方把接待處放在一之瀨 Hotel Hols。一些較舊第三方頁面仍把 Skiwi 指向高天原 Hotel Takimoto，舊地址、電話或價目不宜直接用來預約。2026 年韓文遊記作者在一之瀨租粉雪板，表示器材狀況正常、覺得價格偏高，這提示上課和租板應分開比較。"
+        },
+        {
+          "label": "分組、時長和早季備案",
+          "text": "校方 FAQ 說只提供私人課，每教練最多 5 人，基本費含最多 2 人，第三位起加價。5、6 歲建議一對一，程度差距大應問能否分班。長課要核對實際雪上時數是否扣除午休，跨區則要確認能否安排；FAQ 列奧志賀或 Sun Valley 另收 ¥3,000，並說不在橫手山或熊之湯授課。"
+        },
+        {
+          "label": "擬上課日期的取捨",
+          "text": "若住宿在中央區，先向校方確認三天的英語教練檔期、起課位置和早季課程安排。若住奧志賀，把跨區費與交通時間加進比較，並要求校方說明一之瀨初學坡關閉時有哪些獲准替代場地。對短課而言，教練能否提供清楚的下一步練習，比選擇更多時數更容易驗證。"
+        }
+      ],
+      "questions": [
+        "擬上課日期有哪些英語教練可指定？可否提供姓名、對應項目的資格及相似程度的帶課經驗？",
+        "耳機會否用於這節課，可否配合兒童或我自備的頭盔？教練會否安排簡短的課後動作講評？",
+        "按選擇的人數、語言及集合地點，請分列基本費、外語費、第三人起附加費、跨區費及應付總額。",
+        "全日方案請列出集合時間、實際上雪總時數、午休時段、休息計法及退改條件。",
+        "如一之瀨雪況不足，哪些替代地點能承接，誰決定轉場，以及我們如何收到確認？"
+      ],
+      "sources": [
+        {
+          "label": "Skiwi｜校方常見問題",
+          "url": "https://www.skiwi-ski-school.com/en/q-a"
+        },
+        {
+          "label": "Skiwi｜校方課程及英語費",
+          "url": "https://www.skiwi-ski-school.com/en/services-9"
+        },
+        {
+          "label": "じゃらん｜舊址評論欄",
+          "url": "https://www.jalan.net/kankou/spt_20561aa6712108729/"
+        },
+        {
+          "label": "POIData｜商業地點樣本",
+          "url": "https://poidata.io/report/ski-school/japan/shimotakai-district-nagano"
+        },
+        {
+          "label": "Ski Net｜藤原友範履歷",
+          "url": "https://skinet.jp/features/elan-ace2026?s_page=3"
+        },
+        {
+          "label": "韓文旅遊網誌｜一之瀨租借體驗",
+          "url": "https://offthemap.tistory.com/entry/%EC%8B%9C%EA%B0%80%EA%B3%A0%EC%9B%90-%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8%ED%8C%A8%EB%B0%80%EB%A6%AC-%EC%8A%A4%ED%82%A4%EC%9E%A5-%EC%AA%BD-%EC%8A%A4%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A0%8C%ED%83%88%EC%83%B5-%ED%9B%84%EA%B8%B0"
+        }
+      ],
+      "excerpts": [
+        {
+          "url": "https://offthemap.tistory.com/entry/%EC%8B%9C%EA%B0%80%EA%B3%A0%EC%9B%90-%EC%9D%B4%EC%B9%98%EB%85%B8%EC%84%B8%ED%8C%A8%EB%B0%80%EB%A6%AC-%EC%8A%A4%ED%82%A4%EC%9E%A5-%EC%AA%BD-%EC%8A%A4%ED%82%A4%EB%B3%B4%EB%93%9C-%EB%A0%8C%ED%83%88%EC%83%B5-%ED%9B%84%EA%B8%B0",
+          "original": "장비 상태는 무난하였어요."
+        }
+      ]
+    },
+    "sugiyama": {
+      "verdict": "具歷史課程案例支持兒童啟蒙、私人技術修正及住宿滑雪營。對 擬上課日期而言，能否安排符合語言要求的私人教練及早季適合地形，比歷史平均星等更重要。",
+      "coverage": "じゃらん查閱時 4.5／5（2 則），分別為 2017 年 12 月及 2019 年 2 月到訪，於 2018、2019 年刊登。其餘可核對材料是日文遊記、民宿家人分享、滑雪會歷史記錄及討論區。星等只沿用原平台值，單篇未顯示星等便不補分。",
+      "sections": [
+        {
+          "label": "課堂案例按類型讀",
+          "text": "兩則じゃらん正面評論分別是幼童單對單、成人朋友的私人雙板與單板；2016 年的 4travel 遊記提及二小時私人雙板課，作者了解了自己的滑行問題。2008–2016 年的滑雪會及住宿營材料則涉及轉彎、分班、夜間錄影講評。這幾種產品的學生目標、教練配比和授課時長各不相同。"
+        },
+        {
+          "label": "按學生需求理解正面訊號",
+          "text": "幼童案例反映有教練曾成功讓孩子享受上雪並掌握短期目標；家長如需要單對單或要用初學輸送帶，應問是規則還是按當日調度。成人案例對想糾正既有動作的人較相關，可向校方要求列出課後練習。營隊的錄影和分班只有在你實際預約同類課程才可參考。"
+        },
+        {
+          "label": "反面經驗與限制",
+          "text": "Tripadvisor 歷史論壇有家長說英語課查詢落入垃圾郵件，收到回覆時已無教練空位。這是單次聯絡個案，建議有語言要求時保留書面回覆，必要時向同一校方電話核對。另有滑雪營回覆者覺得某些平日課步調較慢、熱門名師課較早額滿，不能外推到本季私人課或所有教練。"
+        },
+        {
+          "label": "學校名稱、據點及星等",
+          "text": "杉山與 Shiga International 同在奧志賀有服務，近似的地點及部分討論提到兩校。Tripadvisor 的 Shiga International 專頁、Sports Heim 奧志賀住宿評分、燒額山酒店評分，以及雪場評價，不應算入杉山的教學評論。詢問時請把品牌、運動項目及集合點寫入預約確認，避免去錯接待櫃位。"
+        },
+        {
+          "label": "擬上課日期的可行性",
+          "text": "2026–27 校方常設課表列成人雙板團體 12 月 21 日起在指定平日開課，所以此旅程三日均不適用。兒童及成人單板團體預定 12 月 19 日起，須看雪況，適用年齡、程度與名額也要另查。17、18 日如果要學，應詢問私人課；19 日才有條件考慮相關團體項目。"
+        },
+        {
+          "label": "英文、跨區和續課",
+          "text": "校方列有不同教學時數和按程度安排的私人方案，不能從日文舊評推知某一天有英語指導。若擬連日，優先要求確認教練、語言、三天的教學目標與集合點，並問 19 日團體課開課後會否影響教練分配。奧志賀或燒額山是否適合初學，亦要看實際開放區域。"
+        }
+      ],
+      "questions": [
+        "17、18、19 日各能安排哪位英語教練？請提供雙板／單板資格、初學兒童或技術修正的帶課資歷。",
+        "同一位教練能否連續帶課？若轉到其他教練，可否交接進度及課後練習？",
+        "請分列教練費、外語、指定教練、交通和其他附加費，並確認每一項按每組或每人收取。",
+        "孩子班是否確定 12 月 19 日開？第一節能否先用初學坡或輸送帶，若未開又如何安排？",
+        "若要拍攝動作並獲得回饋，能否在普通私人課提供？用途、教學時間及費用如何計？",
+        "如果纜車或初學區關閉，會改在奧志賀其他地點、燒額山或別區嗎？可否免費改期／退款？"
+      ],
+      "sources": [
+        {
+          "label": "杉山｜2026–27 常設課程日期",
+          "url": "https://www.sugiyama-ski.com/lesson/detail_permanent/"
+        },
+        {
+          "label": "じゃらん｜兩則杉山評論與平台分數",
+          "url": "https://www.jalan.net/kankou/spt_20561aa6712092346/kuchikomi/"
+        },
+        {
+          "label": "4travel｜2016 年二小時私人課",
+          "url": "https://4travel.jp/travelogue/11114035"
+        },
+        {
+          "label": "Tesoro 奧志賀｜民宿家人私人課",
+          "url": "https://okushigatesoro.com/topics/689/"
+        },
+        {
+          "label": "Yahoo! 知恵袋｜住宿型課程舊討論",
+          "url": "https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q14162049349"
+        },
+        {
+          "label": "Tripadvisor 論壇｜歷史英語教練預約個案",
+          "url": "https://www.tripadvisor.com.sg/ShowTopic-g298565-i7789-k8995690-Ski_School_in_Ichinose_Shiga_Kogen_HELP-Nagano_Nagano_Prefecture_Koshinetsu_Chubu.html"
+        }
+      ],
+      "excerpts": [
+        {
+          "url": "https://www.jalan.net/kankou/spt_20561aa6712092346/kuchikomi/0004772346/",
+          "original": "一人で緩斜面を滑れるようになり"
+        },
+        {
+          "url": "https://www.jalan.net/kankou/spt_20561aa6712092346/kuchikomi/",
+          "original": "マンツーマン指導が良かったです。"
+        },
+        {
+          "url": "https://4travel.jp/travelogue/11114035",
+          "original": "自分の悪いところが良く分かりました。"
+        },
+        {
+          "url": "https://okushigatesoro.com/topics/689/",
+          "original": "講師の方のユーモアと優しさ"
+        },
+        {
+          "url": "https://www.tripadvisor.com.sg/ShowTopic-g298565-i7789-k8995690-Ski_School_in_Ichinose_Shiga_Kogen_HELP-Nagano_Nagano_Prefecture_Koshinetsu_Chubu.html",
+          "original": "my email had gone into their spam box"
+        }
+      ]
+    }
+  }
+};
+
+</script>
+<script>
+"use strict";
+
+const tourismDirectory = "https://www.shigakogen.gr.jp/english/topics/ski-snowboard-schools.html";
+const sugiyamaLessons = "https://www.sugiyama-ski.com/lesson/detail_permanent/";
+const sissSki = "https://www.shigaskischool.com/ski-snowboard-lessons/ski-group-lessons/";
+const sissBoard = "https://www.shigaskischool.com/ski-snowboard-lessons/snowboard-group-lessons/";
+const canyonsShiga = "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/";
+const rideLessons = "https://ride-shiga.com/experiences/ski-snowboarding-lessons/";
+
+window.ShigaCatalogue = {
+  ys: {
+    prices: [
+      ["私人課・1 人，1／2／3／4 小時", "¥10,000／¥12,000／¥16,000／¥20,000"],
+      ["私人課・2 人，1／2／3／4 小時", "¥12,000／¥14,000／¥20,000／¥25,000"],
+      ["私人課・3 人，1／2／3／4 小時", "¥14,000／¥18,000／¥24,000／¥28,000"],
+      ["自組團・4 人起，2 小時／全日", "一般 ¥20,000／¥30,000；海外客 ¥30,000／¥45,000"],
+      ["適應性雙板・2／4 小時", "¥25,000／¥35,000；特殊器材租金另計"],
+    ],
+    note: "私人課按同行人數每組計算，雪票另計。自組團及適應性課按校方方案列價，海外客須確認實際總額及可用語言。",
+    levels: [
+      ["私人課", "由初次接觸至技術提升，按年齡、體力、技術和目標調整。一般雙板和單板的正式級別表未找到。"],
+      ["長者與兒童", "長者俱樂部按年齡、體力與現有技術分組。兒童設私人教學及另有技術檢定。"],
+      ["適應性滑雪", "可按身體狀況及支援需要安排；報名前確認適用器材、教練及集合。"],
+    ],
+    sources: [["校方課程與價目", "https://ys-outdoorschool.com/ski-school/"], ["觀光協會名錄", tourismDirectory]],
+  },
+  skiwi: {
+    prices: [
+      ["私人課・1／2／3／4／5／6 小時", "Qualified ¥20,000／¥30,000／¥38,000／¥46,000／¥54,000／¥60,000"],
+      ["Executive 同上", "¥23,000／¥33,000／¥41,000／¥49,000／¥57,000／¥63,000"],
+      ["第 3–5 人・按 1／2／3／4／5／6 小時", "每人 +¥4,000／¥5,000／¥6,000／¥7,000／¥8,000／¥8,000"],
+      ["英語／延長半小時", "每堂 +¥2,000；延長 Qualified +¥5,000、Executive +¥7,000"],
+      ["攝影資料・1 小時", "¥15,000，只提供資料"],
+    ],
+    note: "基本價包括最多 2 人，每位教練最多 5 人。校方只辦私人課，雪票、器材另計。",
+    levels: [
+      ["學生能力", "接受初次接觸到進階。校方公開網站未找到學生分級表，可在預約時描述目前能滑的雪道及轉彎方式。"],
+      ["教練級別", "Qualified 與 Executive 是師資及收費級別。Executive 名單及雙板／單板專長見課程頁。"],
+      ["年齡", "5 歲起，5–6 歲建議一對一；雙板與單板分開安排教練。"],
+    ],
+    sources: [["校方私人課價目", "https://www.skiwi-ski-school.com/en/services-9"], ["校方 FAQ", "https://www.skiwi-ski-school.com/en/q-a"]],
+  },
+  sugiyama: {
+    prices: [
+      ["私人雙板／單板・1／2／3／4／5／6 小時", "每組 ¥10,000／¥18,000／¥26,000／¥33,000／¥39,000／¥46,000"],
+      ["延長半小時／指定教練", "+¥7,000／課費 +10%"],
+      ["中學生起雙板團課・平日 2 小時", "每人 ¥6,500；10:00 或 13:15，2026-12-21 至 2027-03-31"],
+      ["中學生起單板團課・週末及假日 1.5 小時", "每人 ¥6,500；09:00、11:00 或 13:30，2026-12-19 至 2027-03-28"],
+      ["兒童雙板 4–12 歲・半日／全日／兒童導覽", "每人 ¥6,500／¥9,500／¥11,000；2026-12-19 至 2027-03-31"],
+      ["家長／兄姊雙板班・週末及假日 2 小時", "每人 ¥6,500；2026-12-19 至 2027-03-31"],
+      ["志賀高原滑雪導覽", "按私人課價目；按能力設計路線"],
+    ],
+    note: "私人課最多 9 人，英語師資及可能附加費請向校方確認。雪場開放會影響團課日期。奧志賀度假村英語頁仍列 ¥17,000／2 小時等較低價，本表採校方 2026–27 價。一般兒童課的課堂雪票與觀光協會說法有出入，兒童導覽明列午餐及雪票另收。",
+    levels: [
+      ["私人雙板／單板", "初次接觸、初級、中級至高級均可安排。"],
+      ["雙板團課", "中學生起。由初次接觸至能做半犁式轉彎（Stem turn）程度。"],
+      ["單板團課", "中學生起。由初次接觸至能用板刃橫滑。"],
+      ["兒童與家長班", "兒童雙板 4–12 歲。家長班供同日有子女參加兒童班的家長，或中學生以上兄姊，由初學至雙板尚未穩定平行，並由第一雪道開始。"],
+    ],
+    sources: [["校方 2026–27 常設課", sugiyamaLessons], ["校方兒童課", "https://www.sugiyama-ski.com/kids/"], ["奧志賀度假村英文頁", "https://okushigakogenresort.com/en/winter/ski/school/"]],
+  },
+  siss: {
+    prices: [
+      ["私人雙板／單板・2／3／4／5 小時", "每組 ¥28,000／¥37,000／¥49,000／¥58,000"],
+      ["13 歲起雙板／單板團課・半日／全日", "每人 ¥11,500／¥16,500，半日 2 小時，全日共教 4 小時"],
+      ["兒童雙板・上午／下午／全日", "每人 ¥12,000／¥10,500／¥17,000；上午 2.5 小時，下午 2 小時"],
+    ],
+    note: "私人課最多 4 人，團課最多 6 人。兒童雙板全日 09:30–15:00 含午餐，兒童雙板團課含上課期間雪票。午後不收從未滑雪的兒童。單板團課 13 歲起，較年幼可問私人課。私人 2／4 小時方案旺季或暫停。",
+    levels: [
+      ["雙板 1–2", "1 從未上雪；2 能在緩坡滑行和停下，開始學轉彎及連續轉彎。"],
+      ["雙板 3–4", "3 緩坡能犁式控速及轉彎；4 能在較易紅線連續做犁式轉平行，開始學全平行。"],
+      ["雙板 5–6", "5 可在紅線連續做基本平行轉彎；6 可在壓雪黑線以平行轉彎維持節奏及控速。"],
+      ["單板 1–4", "1 從未上雪；2 初級、有滑行經驗；3 中級、能連續轉彎；4 高級、能在較陡雪道控制轉彎並學更進階技巧。"],
+      ["分班", "預約時自評，教練首節再評估，可按實際程度調班。"],
+    ],
+    sources: [["校方雙板團課及分級", sissSki], ["校方單板團課及分級", sissBoard], ["校方私人課", "https://www.shigaskischool.com/ski-snowboard-lessons/private-lessons/"]],
+  },
+  canyons: {
+    prices: [
+      ["私人半日・上午／下午各 3 小時", "每教練 ¥45,000／¥36,000"],
+      ["私人全日・普通／Premium（均最多 6 小時教學）", "每教練 ¥75,000／¥90,000；Premium 包本區住宿來回"],
+      ["私人野雪導覽・最多 4 人", "¥120,000／組，第 5、6 人各 +¥30,000"],
+      ["私人雪鞋導覽・3 小時", "¥33,000／組；每多 1 小時 +¥11,000"],
+      ["女子雙板營", "另頁列行程及價格，依日期與方案"],
+    ],
+    note: "私人課每位教練同組最多 6 人，建議程度相近。雙板 3 歲起，單板 6 歲起。雪票與裝備另計。女子雙板營與野雪導覽另有日期及資格限制。",
+    levels: [
+      ["雙板 1–3", "1 從未滑過；2 能犁式滑行及停下；3 能在容易的綠線犁式轉彎。"],
+      ["雙板 4–6", "4 能在綠線連續做犁式轉平行；5 能在綠線及部分紅線維持平行；6 可在各種壓雪及非壓雪地形調整平行轉彎。"],
+      ["單板 1–3", "1 從未滑過；2 能用單一板刃橫滑；3 能以雙刃做落葉飄控速。"],
+      ["單板 4–6", "4 在綠線連續 S 形轉彎；5 能改變轉彎幅度及做基本自由式；6 能在不同地形調整轉彎並做進階自由式。"],
+      ["野雪", "校方另有野雪自評表，依雪況適應、地形經驗與控速能力評估。"],
+    ],
+    sources: [["校方志賀課程、價目及接送", canyonsShiga], ["校方能力分級表", "https://canyons.jp/en/winter-tours/what-level-am-i/"]],
+  },
+  ride: {
+    prices: [
+      ["私人課・1 小時", "每教練 ¥19,000"],
+      ["私人課・2 小時上午／下午", "每教練 ¥29,000／¥26,000"],
+      ["私人課・3 小時上午／下午", "每教練 ¥38,000／¥34,000"],
+      ["私人課・4／5 小時", "每教練 ¥44,000／¥54,000；實教 3／4 小時"],
+      ["私人夜課・2／3 小時", "每教練 ¥29,000／¥38,000；18:30，視夜滑開放"],
+      ["一般團課・3／5 小時", "每人 ¥15,000／¥21,000；5 小時含午休"],
+      ["兒童團課・4–12 歲，10:00–15:00", "每位 ¥22,000；4 小時雪上，包午餐"],
+      ["私人班兒童午餐加購", "每位兒童 +¥5,000"],
+    ],
+    note: "以上日課採校方現行志賀產品頁及觀光協會。私人課區內可在酒店前台會合，區外接送費另詢。纜車票、裝備及保險另計。私人及團課的實際人數、語言及費用按訂位確認。",
+    levels: [
+      ["私人課", "按現有能力、目標和進度調整，可從首次上雪至進階技術。"],
+      ["一般團課", "校方建議 3 小時團課給初學者；5 小時給希望練耐力或探索更多地形的學員。"],
+      ["兒童班", "按年齡及能力安排；初次上課請提供孩子年齡、運動種類及經驗。現行課程頁可見分級提示，文字資料未能核實每級的完整門檻。"],
+    ],
+    sources: [["校方日課、團課及接送", rideLessons], ["校方兒童班", "https://ride-shiga.com/experiences/kids-group-lessons/"], ["夜課訂位與價格", "https://www.symplehost.rentals/sites/ride-shiga/book-service/night-ski-and-snowboard-lessons"]],
+  },
+};
+
+window.ShigaExcerptTranslations = {
+  "The instructor was very passive.": "教練很被動。",
+  "our lesson on the 2nd day was cancelled abruptly.": "我們第二天的課突然被取消了。",
+  "Without checking what I was able to do": "沒有先確認我能做到甚麼。",
+  "able to accommodate changes the day before.": "能配合前一天提出的更改。",
+  "no one picked us up.": "沒有人來接我們。",
+  "tailored perfectly to her age and skill level.": "完全按她的年齡及程度設計。",
+  "Every student received plenty of attention from the instructor": "每名學員都得到教練充足的關注。",
+  "was charged almost the cost for a private lesson.": "付的費用幾乎等同私人課。",
+  "The guides added immense value.": "嚮導讓體驗增色不少。",
+  "장비 상태는 무난하였어요.": "器材的狀況尚可。",
+  "一人で緩斜面を滑れるようになり": "後來已能獨自滑下緩坡。",
+  "マンツーマン指導が良かったです。": "一對一指導很不錯。",
+  "自分の悪いところが良く分かりました。": "我清楚知道自己的問題在哪裏。",
+  "講師の方のユーモアと優しさ": "教練的幽默與親切。",
+  "my email had gone into their spam box": "我的電郵進了他們的垃圾郵件匣。",
+};
+</script>
+<script>
+"use strict";
+
+const { schools, courses } = window.ShigaData;
+const reviewData = window.ShigaReviews;
+const { pickup, analyses } = window.ShigaEvidence;
+const schoolById = Object.fromEntries(schools.map(school => [school.id, school]));
+const filters = document.querySelector("#filters");
+const schoolArea = document.querySelector("#school-area");
+const shortlistOnly = document.querySelector("#shortlist-only");
+const inquirySchool = document.querySelector("#inquiry-school");
+const inquiry = document.querySelector("#inquiry");
+const pickupFilter = document.querySelector("#pickup-filter");
+const reviewSchoolButtons = document.querySelector("#review-school-buttons");
+const reviewPlatform = document.querySelector("#review-platform");
+const reviewKind = document.querySelector("#review-kind");
+const reviewOrder = document.querySelector("#review-order");
+const reviewSearch = document.querySelector("#review-search");
+const money = new Intl.NumberFormat("ja-JP", { style: "currency", currency: "JPY" });
+const listKey = "shiga-schools-shortlist-v1";
+const labels = { total: "每組", hour: "每雪上小時", person: "每人" };
+const sessions = { any: "所有時段", am: "上午", pm: "下午", night: "夜間" };
+const reviewTypes = { lesson: "課程／查詢", guiding: "導覽", rental: "裝備租借", discussion: "討論", "other-resort": "其他雪場" };
+const pickupTypes = { vehicle: "有車輛接送方案", meeting: "可商議酒店／指定地點會合", self: "自行到場／未公布車接" };
+const excerptByUrl = new Map(Object.values(analyses).flatMap(analysis => analysis.excerpts ?? []).map(excerpt => [excerpt.url, excerpt]));
+let shortlist = readShortlist();
+let metric = "total";
+let reviewLimit = 18;
+let reviewSchoolId = "siss";
+let inquiryEdited = false;
+
+function readShortlist() {
+  try {
+    const saved = JSON.parse(localStorage.getItem(listKey));
+    return new Set(Array.isArray(saved) ? saved.filter(id => Object.hasOwn(schoolById, id)) : []);
+  } catch {
+    return new Set();
+  }
+}
+
+function saveShortlist() {
+  try { localStorage.setItem(listKey, JSON.stringify([...shortlist])); } catch { /* Still works for this visit. */ }
+}
+
+function escape(value = "") {
+  return String(value).replace(/[&<>"']/g, character => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[character]);
+}
+
+function external(url, label, className = "") {
+  const href = new URL(url);
+  if (!["https:", "http:"].includes(href.protocol)) throw new Error("Invalid source URL");
+  return `<a class="${className}" href="${escape(href.href)}" target="_blank" rel="noopener noreferrer">${escape(label)}</a>`;
+}
+
+function selection() {
+  const values = Object.fromEntries(new FormData(filters));
+  return { ...values, people: Number(values.people), budget: values.budget === "any" ? Infinity : Number(values.budget) };
+}
+
+function quote(course, settings) {
+  const school = schoolById[course.school];
+  const base = course.prices?.[settings.people - 1] ?? course.base;
+  const additional = Math.max(0, settings.people - (course.included ?? course.max)) * (course.extra ?? 0);
+  const published = base + additional;
+  const english = settings.language === "en";
+  const pending = english && school.englishByQuote ? "英語價待確認" : course.session === "night" ? "旅行日期需確認" : "";
+  return { ...course, id: courses.indexOf(course), published, price: pending ? null : published + (english ? course.englishFee ?? 0 : 0), pending };
+}
+
+function matches(course, settings) {
+  if (settings.people > course.max || (settings.area !== "any" && schoolById[course.school].area !== settings.area)) return false;
+  if (settings.duration === "full" && !course.full) return false;
+  if (!["any", "full"].includes(settings.duration) && course.hours !== Number(settings.duration)) return false;
+  if (course.session === "night") return settings.session === "night";
+  if (settings.session === "any") return true;
+  return course.session === settings.session || (settings.session !== "night" && ["flex", "unknown"].includes(course.session));
+}
+
+function options(settings, onlyShortlist = false) {
+  return courses.filter(course => matches(course, settings) && (!onlyShortlist || shortlist.has(course.school)))
+    .map(course => quote(course, settings))
+    .filter(course => course.price === null || course.price <= settings.budget);
+}
+
+function valueOf(course, settings) {
+  if (course.price === null) return null;
+  if (metric === "hour") return course.snowCap ? null : course.price / course.snow;
+  return metric === "person" ? course.price / settings.people : course.price;
+}
+
+function priceLabel(course) {
+  return course.price === null
+    ? `<span class="flag amber">${escape(course.pending)}</span><span class="secondary">公布價 ${money.format(course.published)}</span>`
+    : `<span class="money">${money.format(course.price)}</span>`;
+}
+
+function courseLabel(course) {
+  return `${course.hours} 小時${course.label ? ` · ${course.label}` : ""}`;
+}
+
+function snowLabel(course) {
+  return `${course.snowCap ? "最多 " : ""}${course.snow} 小時`;
+}
+
+function slotLabel(course, settings) {
+  if (settings.session !== "any" && ["flex", "unknown"].includes(course.session)) return `${course.slot} · ${sessions[settings.session]}待確認`;
+  return course.slot;
+}
+
+function shortlistButton(school, compact = false) {
+  const saved = shortlist.has(school.id);
+  return `<button type="button" class="btn outline ${compact ? "compact" : ""}" data-save="${school.id}" aria-pressed="${saved}" aria-label="${saved ? "移除" : "加入"}${escape(school.short)}候選">${saved ? "已加入候選" : "加入候選"}</button>`;
+}
+
+function renderPrices() {
+  const settings = selection();
+  const list = options(settings, shortlistOnly.checked).sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity));
+  const priced = list.filter(course => course.price !== null);
+  const pending = list.filter(course => course.price === null);
+  const uniqueSchools = new Set(list.map(course => course.school));
+  const stats = [[priced.length ? money.format(priced[0].price) : "待查", "最低已核實每組價"], [uniqueSchools.size, "符合條件的學校"], [pending.length, "價格或日期待確認"]];
+  document.querySelector("#price-stats").innerHTML = stats.map(([value, title]) => `<div class="stat"><strong>${value}</strong><span>${title}</span></div>`).join("");
+
+  const chartOptions = priced.filter(course => valueOf(course, settings) !== null).sort((a, b) => valueOf(a, settings) - valueOf(b, settings));
+  const bars = [...new Set(chartOptions.map(course => course.school))].map(id => chartOptions.find(course => course.school === id));
+  const maximum = Math.max(1, ...bars.map(course => valueOf(course, settings)));
+  const chart = document.querySelector("#chart");
+  chart.innerHTML = bars.length ? bars.map(course => {
+    const school = schoolById[course.school];
+    const value = valueOf(course, settings);
+    return `<div class="bar-row"><a href="#course-${course.id}" data-bar="${course.id}" title="${escape(`${courseLabel(course)} · ${slotLabel(course, settings)}`)}">${escape(school.short)}</a><span class="track" aria-hidden="true"><span style="width:${value / maximum * 100}%"></span></span><span class="bar-value">${money.format(value)}</span></div>`;
+  }).join("") + `<p class="chart-info" id="chart-info">${labels[metric]} · 點選學校名稱可跳到價目明細。</p>`
+    : `<p class="empty">這組條件暫無可繪製的價格。${settings.session === "night" ? "夜間課視雪場營運，請參考下方待確認方案。" : "試試其他時長、語言或預算。"}</p>`;
+  chart.querySelectorAll("[data-bar]").forEach(link => {
+    const course = bars.find(item => item.id === Number(link.dataset.bar));
+    const describe = () => { document.querySelector("#chart-info").textContent = `${courseLabel(course)} · ${slotLabel(course, settings)} · 雪上 ${snowLabel(course)} · 每組 ${money.format(course.price)}`; };
+    link.addEventListener("focus", describe);
+    link.addEventListener("pointerenter", describe);
+  });
+
+  const typeNote = settings.duration === "full" ? "全日範圍包括校方全日方案及公布的 5–6 小時長課。" : "";
+  const date = settings.date ? `${settings.date} · ` : "";
+  document.querySelector("#price-helper").textContent = `${date} ${settings.people} 人 · ${settings.sport === "ski" ? "雙板" : "單板"} · ${settings.language === "en" ? "英語" : "語言不限"}。${typeNote} 所選日期用於規劃，空位仍需校方確認。`;
+  const table = document.querySelector("#price-table");
+  if (!list.length) {
+    table.innerHTML = `<p class="empty">${shortlistOnly.checked ? "你的候選沒有符合這組條件的課程。可取消「只看候選學校」。" : "沒有符合這組條件的公開方案。試試調整人數、預算或時段。"}</p>`;
+    return;
+  }
+  table.innerHTML = `<div class="table-scroll" tabindex="0" aria-label="課程價目橫向捲動表格"><table class="data-table"><thead><tr><th scope="col">學校</th><th scope="col">套票／時段</th><th scope="col">雪上教學</th><th scope="col">每組 JPY</th><th scope="col">官方來源</th></tr></thead><tbody>${list.map(course => {
+    const school = schoolById[course.school];
+    const courseSource = course.school === "ride" && settings.sport === "board" && course.session !== "night" ? "https://www.symplehost.rentals/sites/ride-shiga/book-service/86ebe5c0-f95f-4b69-b6f6-93a0acabdf8b" : course.source;
+    const extra = course.note || (course.pending && settings.budget !== Infinity ? "總價未明，未能套用預算。" : "");
+    const hour = course.price !== null && !course.snowCap ? `<span class="secondary">${money.format(course.price / course.snow)}／雪上小時</span>` : "";
+    return `<tr id="course-${course.id}"><td><a href="#school-${school.id}" data-school-link="${school.id}">${escape(school.short)}</a><span class="secondary">${escape(school.areaName)}</span>${shortlistButton(school, true)}</td><td>${escape(courseLabel(course))}<span class="secondary">${escape(slotLabel(course, settings))}</span>${extra ? `<span class="secondary warning">${escape(extra)}</span>` : ""}</td><td>${snowLabel(course)}</td><td>${priceLabel(course)}${hour}</td><td>${external(courseSource, "查價目")}</td></tr>`;
+  }).join("")}</tbody></table></div>`;
+}
+
+function item(label, value) {
+  return value ? `<dt>${escape(label)}</dt><dd>${escape(value)}</dd>` : "";
+}
+
+function renderSchools() {
+  const expanded = new Set([...document.querySelectorAll(".school-card details[open]")].map(detail => detail.closest(".school-card").id));
+  const filtered = schools.filter(school => schoolArea.value === "any" || schoolArea.value === school.area);
+  document.querySelector("#school-grid").innerHTML = filtered.map(school => `<article class="school-card" id="school-${school.id}" data-area="${school.area}">
+    <header><span class="flag">${escape(school.areaName)}</span><h3>${escape(school.name)}</h3></header>
+    <p>${escape(school.summary)}</p>
+    <dl>${item("適合誰", school.fit)}${item("適合程度", school.audience)}${item("教學語言", school.language)}${item("集合點", school.meeting)}${item("教練資歷", school.coaches)}</dl>
+    <div class="school-pickup"><strong>${escape(pickupTypes[pickup[school.id].type])}</strong><p>${escape(pickup[school.id].summary)}</p><a href="#pickup-${school.id}" data-pickup-link="${school.id}">完整接送條款</a></div>
+    ${school.conditions ? `<p class="alert-text">${escape(school.conditions)}</p>` : ""}
+    <details ${expanded.has(`school-${school.id}`) ? "open" : ""}><summary>查看時段、團課、費用和聯絡</summary><dl>
+    ${item("上課安排", school.logistics)}${item("費用條款", school.costs)}${item("團體課", school.group)}${item("預約必問", school.ask)}
+    <dt>聯絡</dt><dd>${school.email ? `<a href="mailto:${escape(school.email)}">${escape(school.email)}</a><br>` : ""}${school.phones.map(phone => `<a href="tel:${escape(phone.replace(/[^+＋\d]/g, "").replace("＋", "+"))}">${escape(phone)}</a>`).join("<br>")}${school.whatsapp ? `<br>${external(school.whatsapp, "WhatsApp")}` : ""}</dd></dl>
+    <div class="source-links">${school.links.map(link => external(link.url, link.label)).join("")}</div></details>
+    <div class="row">${external(school.booking, "校方預約", "btn dark")}${external(school.source, "校方課程頁", "btn outline")}${shortlistButton(school)}<a href="#reviews" data-reviews="${school.id}">看評論及分析</a></div></article>`).join("");
+}
+
+function renderCatalogue() {
+  const selected = document.querySelector("#catalogue-school").value;
+  const records = window.ShigaCatalogue;
+  document.querySelector("#catalogue-list").innerHTML = schools.filter(school => selected === "any" || selected === school.id).map(school => {
+    const record = records[school.id];
+    return `<article class="school-card" id="catalogue-${school.id}"><header><span class="flag">${escape(school.areaName)}</span><h3>${escape(school.name)}</h3></header>
+      <div class="table-scroll" tabindex="0" aria-label="${escape(school.short)} 各班價目"><table><thead><tr><th scope="col">班型／時段</th><th scope="col">費用／計價單位</th></tr></thead>
+      <tbody>${record.prices.map(([label, price]) => `<tr><th scope="row">${escape(label)}</th><td>${escape(price)}</td></tr>`).join("")}</tbody></table></div>
+      <p class="fineprint">${escape(record.note)}</p>
+      <details><summary>查看校方分級及入班要求</summary><dl>${record.levels.map(([label, content]) => item(label, content)).join("")}</dl></details>
+      <div class="source-links">${record.sources.map(([label, url]) => external(url, label)).join("")}</div></article>`;
+  }).join("");
+}
+
+const catalogueSchool = document.querySelector("#catalogue-school");
+schools.forEach(school => catalogueSchool.add(new Option(school.short, school.id)));
+catalogueSchool.addEventListener("change", renderCatalogue);
+renderCatalogue();
+
+function renderPickup() {
+  const matches = schools.filter(school => pickupFilter.value === "any" || pickup[school.id].type === pickupFilter.value);
+  document.querySelector("#pickup-list").innerHTML = matches.map(school => {
+    const policy = pickup[school.id];
+    return `<article class="panel pickup-card" id="pickup-${school.id}"><header><span class="flag ${policy.type === "self" ? "amber" : ""}">${escape(policy.status ?? pickupTypes[policy.type])}</span><h3>${escape(school.short)}</h3></header><p>${escape(policy.summary)}</p>
+      <details><summary>範圍、費用及例外</summary><dl>${policy.details.map(detail => item(detail.label, detail.value)).join("")}</dl></details>
+      <div class="source-links">${policy.sources.map(source => external(source.url, source.label)).join("")}</div></article>`;
+  }).join("");
+}
+
+function renderComparison() {
+  document.querySelector("#shortlist-count").textContent = shortlist.size;
+  document.querySelector("#clear-shortlist").disabled = shortlist.size === 0;
+  const panel = document.querySelector("#shortlist");
+  const selected = schools.filter(school => shortlist.has(school.id));
+  if (!selected.length) {
+    panel.innerHTML = '<p class="empty">你的清單還未有學校。<a href="#schools">查看學校</a>並加入想比較的選項。</p>';
+    return;
+  }
+  const settings = selection();
+  const quotes = options(settings, true);
+  const row = (label, render) => `<tr><th scope="row">${label}</th>${selected.map(school => `<td>${render(school)}</td>`).join("")}</tr>`;
+  panel.innerHTML = `<div class="table-scroll" tabindex="0" aria-label="候選學校橫向捲動比較表格"><table class="compare-table"><thead><tr><th scope="col">比較項目</th>${selected.map(school => `<th scope="col"><a href="#school-${school.id}" data-school-link="${school.id}">${escape(school.short)}</a></th>`).join("")}</tr></thead><tbody>
+    ${row("符合條件最低價", school => {
+      const matching = quotes.filter(course => course.school === school.id).sort((a, b) => (a.price ?? Infinity) - (b.price ?? Infinity) || a.published - b.published);
+      const course = matching[0];
+      return course ? `${priceLabel(course)}<span class="secondary">${escape(courseLabel(course))} · ${escape(slotLabel(course, settings))}</span>` : "未見符合條件的公開方案";
+    })}
+    ${row("集合點", school => escape(school.meeting))}${row("接送", school => escape(pickup[school.id].summary))}${row("語言", school => escape(school.language))}
+    ${row("私人課人數", school => `最多 ${Math.max(...courses.filter(course => course.school === school.id).map(course => course.max))} 人／教練`) }
+    ${row("教練資料", school => escape(school.coaches))}${row("預約", school => external(school.booking, "校方預約"))}
+    ${row("候選", school => shortlistButton(school, true))}</tbody></table></div>`;
+}
+
+function updateReviews(reset = true) {
+  if (reset) reviewLimit = 18;
+  const platform = reviewPlatform.value;
+  const id = reviewSchoolId;
+  const query = reviewSearch.value.trim().toLowerCase();
+  const matchesFilter = record => (id === "any" || id === record.school) && (platform === "any" || platform === record.platform);
+  const search = record => [record.platform, record.title, record.summary, record.coverage, record.date, excerptByUrl.get(record.url)?.original, schoolById[record.school]?.name].filter(Boolean).join(" ").toLowerCase().includes(query);
+  const sources = reviewData.sources.filter(record => matchesFilter(record) && search(record));
+  const kind = reviewKind.value;
+  const byKind = record => kind === "any" || (kind === "lesson" && record.kind === "lesson") || (kind === "other" && record.kind !== "lesson") || (kind === "concern" && ["concern", "mixed"].includes(record.tone));
+  const reviews = reviewData.reviews.filter(record => matchesFilter(record) && byKind(record) && search(record));
+  const order = reviewOrder.value;
+  if (order === "latest") reviews.sort((a, b) => String(b.date ?? "").localeCompare(String(a.date ?? "")));
+  if (order === "oldest") reviews.sort((a, b) => String(a.date ?? "9999").localeCompare(String(b.date ?? "9999")));
+  if (order === "concern") reviews.sort((a, b) => Number(["concern", "mixed"].includes(b.tone)) - Number(["concern", "mixed"].includes(a.tone)));
+  if (order === "original") reviews.sort((a, b) => Number(excerptByUrl.has(b.url)) - Number(excerptByUrl.has(a.url)));
+  const excerptCount = reviews.filter(record => excerptByUrl.has(record.url)).length;
+  const count = document.querySelector("#review-count");
+  count.textContent = `${reviews.length} 則符合 · ${excerptCount} 則有原文短摘 · 正顯示 ${Math.min(reviews.length, reviewLimit)} 則`;
+  const gap = document.querySelector("#review-evidence-gap");
+  const schoolRecords = reviewData.reviews.filter(record => record.school === id);
+  gap.hidden = id === "any" || schoolRecords.some(record => record.kind === "lesson");
+  if (!gap.hidden) gap.textContent = "這間學校未找到可逐則核對的志賀滑雪課評論。可在此查看查到的相關資料，以及下方對證據缺口的分析。";
+  document.querySelector("#review-sources").innerHTML = sources.length ? `<details class="source-browser"><summary>平台清單及評論分頁（${sources.length}）</summary><div class="source-grid">${sources.map(record => `<article class="source"><small>${escape(schoolById[record.school]?.short ?? "志賀高原")} · ${escape(record.platform)}</small><br>${external(record.url, record.title)}<p>${escape(record.coverage)}</p></article>`).join("")}</div></details>` : "";
+  document.querySelector("#review-list").innerHTML = reviews.slice(0, reviewLimit).map(record => {
+    const excerpt = excerptByUrl.get(record.url);
+    const kindName = reviewTypes[record.kind] ?? "相關資料";
+    return `<article class="review-card"><small>${escape(schoolById[record.school]?.short)} · ${escape(record.platform)} · ${escape(record.date || "日期未公開")}${record.rating ? ` · ${escape(record.rating)}/5` : ""}</small><h3>${escape(record.title)}</h3><span class="flag ${record.tone === "concern" || record.kind === "other-resort" ? "amber" : ""}">${escape(kindName)}${record.tone === "concern" ? " · 負面經驗" : record.tone === "mixed" ? " · 評價有保留" : ""}</span><p>${escape(record.summary)}</p>${excerpt ? `<div class="original"><small>原文短摘及繁中翻譯</small><blockquote>${escape(excerpt.original)}</blockquote><p>${escape(window.ShigaExcerptTranslations[excerpt.original] ?? "")}</p></div>` : ""}${external(record.url, "到原平台讀全文")}</article>`;
+  }).join("") || '<p class="empty">未找到符合篩選的逐則評論。可清除關鍵字，或在下方查看來源與證據分析。</p>';
+  document.querySelector("#review-more").hidden = reviewLimit >= reviews.length;
+  document.querySelector("#review-all").hidden = reviewLimit >= reviews.length;
+}
+
+function renderAnalysis() {
+  const element = document.querySelector("#review-analysis");
+  const id = reviewSchoolId;
+  const analysis = analyses[id];
+  if (!analysis) {
+    element.innerHTML = '<h3>按學校查看 AI 分析</h3><p class="muted">揀一間學校，就可看評論共識、負評、證據限制及預約前值得問的問題。</p>';
+    return;
+  }
+  element.innerHTML = `<p class="eyebrow">評論的 AI 分析</p><h3>${escape(schoolById[id].name)}</h3><p class="analysis-verdict">${escape(analysis.verdict)}</p>
+    <div class="analysis-coverage"><strong>已核對的評論範圍</strong><p>${escape(analysis.coverage)}</p></div>
+    <div class="analysis-grid">${analysis.sections.map(section => `<section><h4>${escape(section.label)}</h4><p>${escape(section.text)}</p></section>`).join("")}</div>
+    <div class="analysis-questions"><h4>預約時要問清的問題</h4><ol>${analysis.questions.map(question => `<li>${escape(question)}</li>`).join("")}</ol></div>
+    <div class="source-links">${analysis.sources.map(source => external(source.url, source.label)).join("")}</div>`;
+}
+
+function selectReviewSchool(id) {
+  reviewSchoolId = id;
+  reviewSchoolButtons.querySelectorAll("[data-review-school]").forEach(button => button.setAttribute("aria-pressed", button.dataset.reviewSchool === id));
+  reviewSearch.value = "";
+  reviewPlatform.value = "any";
+  reviewKind.value = "any";
+  updateReviews();
+  renderAnalysis();
+}
+
+function updateInquiry() {
+  const school = schoolById[inquirySchool.value];
+  const settings = selection();
+  const course = settings.duration === "full" ? "a full-day private lesson" : settings.duration === "any" ? "a private lesson" : `a ${settings.duration}-hour private lesson`;
+  const session = { any: "", am: " starting in the morning", pm: " starting in the afternoon", night: " starting in the evening" }[settings.session];
+  const sport = settings.sport === "ski" ? "skiing" : "snowboarding";
+  if (!inquiryEdited) inquiry.value = `Hello ${school.name},\n\nCould you confirm availability for ${course}${session} ${settings.date ? `on ${settings.date}` : "on [preferred date]"} for ${settings.people} ${settings.people === 1 ? "person" : "people"}, for ${sport}${settings.language === "en" ? " in English" : ""}?\n\nExperience / ages: [fill in]\nAccommodation: [fill in]\n\nPlease tell me the meeting point, coach’s qualifications, actual on-snow hours and total price including extras. Could we keep the same coach on consecutive dates? If suitable terrain is closed, what are the options and refund terms?\n\nThank you.`;
+  const send = document.querySelector("#send");
+  send.href = school.email ? `mailto:${school.email}?subject=${encodeURIComponent("Shiga Kogen lesson enquiry")}&body=${encodeURIComponent(inquiry.value)}` : school.contact;
+  send.textContent = school.email ? "開啟預填電郵" : "開啟校方聯絡頁";
+}
+
+function renderDecision() {
+  renderPrices();
+  renderComparison();
+}
+
+filters.addEventListener("change", () => { renderDecision(); updateInquiry(); });
+filters.addEventListener("submit", event => event.preventDefault());
+document.querySelector("#reset").addEventListener("click", () => {
+  filters.reset();
+  shortlistOnly.checked = false;
+  document.querySelector('[data-metric="total"]').click();
+  updateInquiry();
+});
+shortlistOnly.addEventListener("change", renderPrices);
+schoolArea.addEventListener("change", renderSchools);
+pickupFilter.addEventListener("change", renderPickup);
+document.querySelectorAll("[data-metric]").forEach(button => button.addEventListener("click", () => {
+  metric = button.dataset.metric;
+  document.querySelectorAll("[data-metric]").forEach(other => other.setAttribute("aria-pressed", other === button));
+  renderPrices();
+}));
+document.querySelector("#clear-shortlist").addEventListener("click", () => {
+  shortlist.clear();
+  saveShortlist();
+  renderDecision();
+  renderSchools();
+});
+document.addEventListener("click", event => {
+  const target = event.target.closest("[data-save], [data-school-link], [data-reviews], [data-pickup-link], [data-review-school]");
+  if (!target) return;
+  if (target.dataset.save) {
+    const id = target.dataset.save;
+    const parent = target.closest("section")?.id;
+    if (shortlist.has(id)) shortlist.delete(id);
+    else shortlist.add(id);
+    saveShortlist();
+    renderDecision();
+    renderSchools();
+    const restored = document.querySelector(`#${parent} [data-save="${id}"]`);
+    restored?.focus({ preventScroll: true });
+  } else if (target.dataset.schoolLink) {
+    const school = schoolById[target.dataset.schoolLink];
+    if (schoolArea.value !== "any" && schoolArea.value !== school.area) {
+      schoolArea.value = "any";
+      renderSchools();
+    }
+    document.querySelector(`#school-${school.id} details`).open = true;
+  } else if (target.dataset.pickupLink) {
+    const id = target.dataset.pickupLink;
+    if (pickupFilter.value !== "any" && pickupFilter.value !== pickup[id].type) {
+      pickupFilter.value = "any";
+      renderPickup();
+    }
+    document.querySelector(`#pickup-${id} details`).open = true;
+  } else {
+    selectReviewSchool(target.dataset.reviewSchool ?? target.dataset.reviews);
+  }
+});
+
+const schoolOptions = schools.map(school => `<option value="${school.id}">${escape(school.short)}</option>`).join("");
+inquirySchool.innerHTML = schoolOptions;
+inquirySchool.value = "skiwi";
+inquirySchool.addEventListener("change", updateInquiry);
+inquiry.addEventListener("input", () => { inquiryEdited = true; updateInquiry(); });
+document.querySelector("#copy").addEventListener("click", async () => {
+  const status = document.querySelector("#copy-status");
+  try {
+    await navigator.clipboard.writeText(inquiry.value);
+    status.textContent = "已複製查詢內容。";
+  } catch {
+    inquiry.focus();
+    inquiry.select();
+    status.textContent = "已選取查詢內容，可按 Ctrl+C 或 ⌘C 複製。";
+  }
+});
+reviewSchoolButtons.innerHTML = [{ id: "any", short: "全部" }, ...schools].map(school => `<button class="btn outline" type="button" data-review-school="${school.id}" aria-pressed="${school.id === reviewSchoolId}">${escape(school.short)}</button>`).join("");
+const platforms = [...new Set([...reviewData.sources, ...reviewData.reviews].map(record => record.platform))].sort();
+reviewPlatform.insertAdjacentHTML("beforeend", platforms.map(platform => `<option>${escape(platform)}</option>`).join(""));
+reviewPlatform.addEventListener("change", () => updateReviews());
+reviewKind.addEventListener("change", () => updateReviews());
+reviewOrder.addEventListener("change", () => updateReviews());
+reviewSearch.addEventListener("input", () => updateReviews());
+document.querySelector("#review-more").addEventListener("click", () => { reviewLimit += 24; updateReviews(false); });
+document.querySelector("#review-all").addEventListener("click", () => { reviewLimit = Infinity; updateReviews(false); });
+
+renderDecision();
+renderSchools();
+renderPickup();
+updateReviews();
+renderAnalysis();
+updateInquiry();
+
+</script>
 </body>
 </html>
