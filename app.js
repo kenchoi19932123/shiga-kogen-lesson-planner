@@ -93,6 +93,33 @@ function priceLabel(course) {
     : `<span class="money">${money.format(course.price)}</span>`;
 }
 
+function renderFocusCourses() {
+  const panels = [{ title: "全日團體課", rows: window.ShigaFullDayGroups }];
+  for (const session of ["am", "pm"]) {
+    const quotes = options({ session, duration: "3", people: 2, language: "en", area: "any", budget: Infinity })
+      .sort((a, b) => (a.price ?? a.published) - (b.price ?? b.published));
+    const rows = schools.map(school => {
+      const course = quotes.find(quote => quote.school === school.id);
+      if (!course) return { school: school.id, note: "未見公開價目" };
+      const timing = course.session === session ? course.slot : "時段需確認";
+      const note = course.pending ? `公布價 · ${course.pending} · ${timing}` : `每組 · ${timing}`;
+      return { school: school.id, price: course.price ?? course.published, note, source: course.source };
+    });
+    panels.push({ title: `${sessions[session]}私人課`, rows });
+  }
+
+  document.querySelector("#focus-course-tables").innerHTML = panels.map(({ title, rows }, index) => `
+    <article class="panel focus-course-panel">
+      <h3 id="focus-course-${index}">${escape(title)}</h3>
+      <table aria-labelledby="focus-course-${index}"><thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead>
+        <tbody>${rows.map(row => `<tr>
+          <th scope="row"><a href="#school-${row.school}" data-school-link="${row.school}">${escape(schoolById[row.school].short)}</a></th>
+          <td>${row.price === undefined ? "" : external(row.source, money.format(row.price), "money")}<span class="secondary">${escape(row.note)}</span></td>
+        </tr>`).join("")}</tbody>
+      </table>
+    </article>`).join("");
+}
+
 function courseLabel(course) {
   return `${course.hours} 小時${course.label ? ` · ${course.label}` : ""}`;
 }
@@ -383,6 +410,7 @@ document.querySelector("#review-more").addEventListener("click", () => { reviewL
 document.querySelector("#review-all").addEventListener("click", () => { reviewLimit = Infinity; updateReviews(false); });
 
 renderDecision();
+renderFocusCourses();
 renderSchools();
 renderPickup();
 updateReviews();

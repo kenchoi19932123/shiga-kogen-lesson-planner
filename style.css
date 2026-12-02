@@ -23,3 +23,16 @@ input[type=date] {
 #catalogue-list .fineprint { margin-top: 0; }
 #catalogue-list .source-links { margin-top: auto; }
 .original blockquote + p { margin-top: .35rem; }
+
+.focus-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.focus-course-panel { padding: 0; overflow: hidden; }
+.focus-course-panel h3 { padding: 1rem .85rem; color: var(--fir); }
+.focus-course-panel th[scope=row] { width: 43%; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .focus-course-grid { grid-template-columns: 1fr; }
+}
