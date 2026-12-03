@@ -32,6 +32,19 @@ input[type=date] {
 #catalogue-list .source-links { margin-top: auto; }
 .original blockquote + p { margin-top: .35rem; }
 
+
+.focus-course-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.focus-course-panel { padding: 0; overflow: hidden; }
+.focus-course-panel h3 { padding: 1rem .85rem; color: var(--fir); }
+.focus-course-panel th[scope=row] { width: 43%; overflow-wrap: anywhere; }
+@media (max-width: 900px) {
+  .focus-course-grid { grid-template-columns: 1fr; }
+}
 </style>
   
   
@@ -43,7 +56,7 @@ input[type=date] {
   <a class="skip" href="#main">跳到主要內容</a>
   <header class="top"><div class="wrap top-inner">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">△</span><span>志賀高原<small>滑雪選課</small></span></a>
-    <nav aria-label="主要導覽"><a href="#prices">比較價目</a><a href="#schools">學校詳情</a><a href="#catalogue">班型與分級</a><a href="#pickup">接送安排</a><a href="#reviews">公開評論</a><a href="#plan">預約準備</a></nav>
+    <nav aria-label="主要導覽"><a href="#focus-courses">重點課程</a><a href="#prices">比較價目</a><a href="#schools">學校詳情</a><a href="#catalogue">班型與分級</a><a href="#pickup">接送安排</a><a href="#reviews">公開評論</a><a href="#plan">預約準備</a></nav>
     <a class="btn outline compact" href="#comparison">候選清單 <span id="shortlist-count">0</span></a>
   </div></header>
 
@@ -52,11 +65,16 @@ input[type=date] {
       <p class="eyebrow hero-meta">日本長野 · 2026–27 雪季</p>
       <h1 id="title">志賀高原<br>滑雪學校比較</h1>
       <p class="hero-summary">先揀上課時段和人數，再比較實際雪上教學時間、教練、集合地點和學員評價。</p>
-      <div class="row hero-actions"><a class="btn primary" href="#prices">比較私人課程</a><a class="btn glass" href="#schools">查看六間學校</a></div>
+      <div class="row hero-actions"><a class="btn primary" href="#focus-courses">查看重點課程</a><a class="btn glass" href="#schools">查看六間學校</a></div>
     </div><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:IwasugeyamaSkiArea.jpg" target="_blank" rel="noopener">從奧志賀眺望岩菅山 · JoelynnJoelynn</a></section>
 
     <div class="wrap">
       <aside class="trip-note"><span class="signal" aria-hidden="true"></span><div><strong>雪季及上課安排</strong><p>雪道開放和教練空位需向校方確認。住宿地點會影響早課集合，跨區前先查接駁班次。</p></div><div class="row"><a href="https://shigakogen-ski.or.jp/english/index.php" target="_blank" rel="noopener">雪場營運</a><a href="https://www.shigakogen.gr.jp/english/topics/shigakogen-ski-infomation.html" target="_blank" rel="noopener">官方接駁資料</a></div></aside>
+
+      <section id="focus-courses" class="section" aria-labelledby="focus-courses-title">
+        <div class="section-head"><div><h2 id="focus-courses-title">重點課程價目</h2><p class="muted">價格為日圓。私人課以 2 人同組、3 小時英語課比較。點擊價格可查看校方價目。</p></div></div>
+        <div id="focus-course-tables" class="focus-course-grid"></div>
+      </section>
 
       <section id="prices" class="section" aria-labelledby="prices-title">
         <div class="section-head"><div><p class="eyebrow">私人課程</p><h2 id="prices-title">價目比較</h2><p class="muted">按所選條件查看每組費用，亦可按每小時雪上教學費比較。</p></div><button class="btn outline" type="button" id="reset">重設篩選</button></div>
@@ -3545,6 +3563,17 @@ const sissBoard = "https://www.shigaskischool.com/ski-snowboard-lessons/snowboar
 const canyonsShiga = "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/";
 const rideLessons = "https://ride-shiga.com/experiences/ski-snowboarding-lessons/";
 
+window.ShigaFullDayGroups = [
+  { school: "sugiyama", price: 9500, note: "每人 · 4–12 歲雙板", source: sugiyamaLessons },
+  { school: "siss", price: 16500, note: "每人 · 13 歲起雙板／單板", source: sissSki },
+  { school: "siss", price: 17000, note: "每人 · 兒童雙板", source: sissSki },
+  { school: "ride", price: 21000, note: "每人 · 一般團課", source: rideLessons },
+  { school: "ride", price: 22000, note: "每人 · 4–12 歲兒童班", source: "https://ride-shiga.com/experiences/kids-group-lessons/" },
+  { school: "ys", price: 45000, note: "海外客自組團 · 4 人起，計價單位待確認", source: "https://ys-outdoorschool.com/ski-school/" },
+  { school: "skiwi", note: "校方只提供私人課" },
+  { school: "canyons", note: "志賀分校只提供私人課" },
+];
+
 window.ShigaCatalogue = {
   ys: {
     prices: [
@@ -3764,6 +3793,33 @@ function priceLabel(course) {
   return course.price === null
     ? `<span class="flag amber">${escape(course.pending)}</span><span class="secondary">公布價 ${money.format(course.published)}</span>`
     : `<span class="money">${money.format(course.price)}</span>`;
+}
+
+function renderFocusCourses() {
+  const panels = [{ title: "全日團體課", rows: window.ShigaFullDayGroups }];
+  for (const session of ["am", "pm"]) {
+    const quotes = options({ session, duration: "3", people: 2, language: "en", area: "any", budget: Infinity })
+      .sort((a, b) => (a.price ?? a.published) - (b.price ?? b.published));
+    const rows = schools.map(school => {
+      const course = quotes.find(quote => quote.school === school.id);
+      if (!course) return { school: school.id, note: "未見公開價目" };
+      const timing = course.session === "unknown" ? "時段需確認" : course.slot;
+      const note = course.pending ? `每組公布價 · ${course.pending} · ${timing}` : `每組 · ${timing}`;
+      return { school: school.id, price: course.price ?? course.published, note, source: course.source };
+    });
+    panels.push({ title: `${sessions[session]}私人課`, rows });
+  }
+
+  document.querySelector("#focus-course-tables").innerHTML = panels.map(({ title, rows }, index) => `
+    <article class="panel focus-course-panel">
+      <h3 id="focus-course-${index}">${escape(title)}</h3>
+      <table aria-labelledby="focus-course-${index}"><thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead>
+        <tbody>${rows.map(row => `<tr>
+          <th scope="row"><a href="#school-${row.school}" data-school-link="${row.school}">${escape(schoolById[row.school].short)}</a></th>
+          <td>${row.price === undefined ? "" : external(row.source, money.format(row.price), "money")}<span class="secondary">${escape(row.note)}</span></td>
+        </tr>`).join("")}</tbody>
+      </table>
+    </article>`).join("");
 }
 
 function courseLabel(course) {
@@ -4055,6 +4111,7 @@ reviewSearch.addEventListener("input", () => updateReviews());
 document.querySelector("#review-more").addEventListener("click", () => { reviewLimit += 24; updateReviews(false); });
 document.querySelector("#review-all").addEventListener("click", () => { reviewLimit = Infinity; updateReviews(false); });
 
+renderFocusCourses();
 renderDecision();
 renderSchools();
 renderPickup();

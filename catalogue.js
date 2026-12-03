@@ -7,6 +7,17 @@ const sissBoard = "https://www.shigaskischool.com/ski-snowboard-lessons/snowboar
 const canyonsShiga = "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/";
 const rideLessons = "https://ride-shiga.com/experiences/ski-snowboarding-lessons/";
 
+window.ShigaFullDayGroups = [
+  { school: "sugiyama", price: 9500, note: "每人 · 4–12 歲雙板", source: sugiyamaLessons },
+  { school: "siss", price: 16500, note: "每人 · 13 歲起雙板／單板", source: sissSki },
+  { school: "siss", price: 17000, note: "每人 · 兒童雙板", source: sissSki },
+  { school: "ride", price: 21000, note: "每人 · 一般團課", source: rideLessons },
+  { school: "ride", price: 22000, note: "每人 · 4–12 歲兒童班", source: "https://ride-shiga.com/experiences/kids-group-lessons/" },
+  { school: "ys", price: 45000, note: "海外客自組團 · 4 人起，計價單位待確認", source: "https://ys-outdoorschool.com/ski-school/" },
+  { school: "skiwi", note: "校方只提供私人課" },
+  { school: "canyons", note: "志賀分校只提供私人課" },
+];
+
 window.ShigaCatalogue = {
   ys: {
     prices: [
