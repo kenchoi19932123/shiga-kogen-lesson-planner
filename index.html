@@ -41,6 +41,7 @@ input[type=date] {
 }
 .focus-course-panel { padding: 0; overflow: hidden; }
 .focus-course-panel h3 { padding: 1rem .85rem; color: var(--fir); }
+.focus-course-link { padding: .75rem .85rem; font-size: .9rem; }
 .focus-course-panel th[scope=row] { width: 43%; overflow-wrap: anywhere; }
 @media (max-width: 900px) {
   .focus-course-grid { grid-template-columns: 1fr; }
@@ -56,7 +57,7 @@ input[type=date] {
   <a class="skip" href="#main">跳到主要內容</a>
   <header class="top"><div class="wrap top-inner">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">△</span><span>志賀高原<small>滑雪選課</small></span></a>
-    <nav aria-label="主要導覽"><a href="#focus-courses">重點課程</a><a href="#prices">比較價目</a><a href="#schools">學校詳情</a><a href="#catalogue">班型與分級</a><a href="#pickup">接送安排</a><a href="#reviews">公開評論</a><a href="#plan">預約準備</a></nav>
+    <nav aria-label="主要導覽"><a href="#group-classes">團體課價目</a><a href="#prices">私人課比較</a><a href="#schools">學校詳情</a><a href="#catalogue">班型與分級</a><a href="#pickup">接送安排</a><a href="#reviews">公開評論</a><a href="#plan">預約準備</a></nav>
     <a class="btn outline compact" href="#comparison">候選清單 <span id="shortlist-count">0</span></a>
   </div></header>
 
@@ -65,7 +66,7 @@ input[type=date] {
       <p class="eyebrow hero-meta">日本長野 · 2026–27 雪季</p>
       <h1 id="title">志賀高原<br>滑雪學校比較</h1>
       <p class="hero-summary">先揀上課時段和人數，再比較實際雪上教學時間、教練、集合地點和學員評價。</p>
-      <div class="row hero-actions"><a class="btn primary" href="#focus-courses">查看重點課程</a><a class="btn glass" href="#schools">查看六間學校</a></div>
+      <div class="row hero-actions"><a class="btn primary" href="#group-classes">查看團體課價目</a><a class="btn glass" href="#schools">查看六間學校</a></div>
     </div><a class="photo-credit" href="https://commons.wikimedia.org/wiki/File:IwasugeyamaSkiArea.jpg" target="_blank" rel="noopener">從奧志賀眺望岩菅山 · JoelynnJoelynn</a></section>
 
     <div class="wrap">
@@ -73,11 +74,55 @@ input[type=date] {
 
       <section id="focus-courses" class="section" aria-labelledby="focus-courses-title">
         <div class="section-head"><div><h2 id="focus-courses-title">重點課程價目</h2><p class="muted">價格為日圓。私人課以 2 人同組、3 小時英語課比較。點擊價格可查看校方價目。</p></div></div>
-        <div id="focus-course-tables" class="focus-course-grid"></div>
+        <div class="focus-course-grid">
+          <article class="panel focus-course-panel" id="group-classes" aria-labelledby="group-classes-title">
+            <h3 id="group-classes-title">全日團體課</h3>
+            <table aria-labelledby="group-classes-title">
+              <thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a href="#school-siss" data-school-link="siss">Shiga International Ski School</a></th>
+                  <td><a class="money" href="https://www.shigaskischool.com/ski-snowboard-lessons/ski-group-lessons/">¥16,500</a><span class="secondary">每人 · 13 歲起 · 雙板／<a href="https://www.shigaskischool.com/ski-snowboard-lessons/snowboard-group-lessons/">單板</a> · 4 小時教學</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#school-siss" data-school-link="siss">Shiga International Ski School</a></th>
+                  <td><a class="money" href="https://www.shigaskischool.com/ski-snowboard-lessons/ski-group-lessons/">¥17,000</a><span class="secondary">每人 · 兒童雙板 · 包午餐及課堂雪票</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#school-sugiyama" data-school-link="sugiyama">Sugiyama</a></th>
+                  <td><a class="money" href="https://www.sugiyama-ski.com/lesson/detail_permanent/">¥9,500</a><span class="secondary">每人 · 4–12 歲雙板</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#school-ride" data-school-link="ride">Ride Shiga</a></th>
+                  <td><a class="money" href="https://ride-shiga.com/experiences/ski-snowboarding-lessons/">¥21,000</a><span class="secondary">每人 · 一般團體課</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#school-ride" data-school-link="ride">Ride Shiga</a></th>
+                  <td><a class="money" href="https://ride-shiga.com/experiences/kids-group-lessons/">¥22,000</a><span class="secondary">每人 · 4–12 歲兒童班</span></td>
+                </tr>
+                <tr>
+                  <th scope="row"><a href="#school-ys" data-school-link="ys">Y’s</a></th>
+                  <td><a class="money" href="https://ys-outdoorschool.com/ski-school/">¥45,000</a><span class="secondary">海外客自組團 · 4 人起，計價單位待確認</span></td>
+                </tr>
+                <tr><th scope="row"><a href="#school-skiwi" data-school-link="skiwi">Skiwi</a></th><td>只提供私人課</td></tr>
+                <tr><th scope="row"><a href="#school-canyons" data-school-link="canyons">Canyons</a></th><td>志賀分校只提供私人課</td></tr>
+              </tbody>
+            </table>
+            <p class="focus-course-link"><a href="#schools">查看各校半日團體課及其他時段</a></p>
+          </article>
+          <article class="panel focus-course-panel" aria-labelledby="focus-private-am-title">
+            <h3 id="focus-private-am-title">上午私人課</h3>
+            <table aria-labelledby="focus-private-am-title"><thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead><tbody id="focus-private-am"></tbody></table>
+          </article>
+          <article class="panel focus-course-panel" aria-labelledby="focus-private-pm-title">
+            <h3 id="focus-private-pm-title">下午私人課</h3>
+            <table aria-labelledby="focus-private-pm-title"><thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead><tbody id="focus-private-pm"></tbody></table>
+          </article>
+        </div>
       </section>
 
       <section id="prices" class="section" aria-labelledby="prices-title">
-        <div class="section-head"><div><p class="eyebrow">私人課程</p><h2 id="prices-title">價目比較</h2><p class="muted">按所選條件查看每組費用，亦可按每小時雪上教學費比較。</p></div><button class="btn outline" type="button" id="reset">重設篩選</button></div>
+        <div class="section-head"><div><h2 id="prices-title">私人課價目比較</h2><p class="muted">按所選條件查看每組費用，亦可按每小時雪上教學費比較。</p></div><div class="row"><a href="#group-classes">查看團體課價目</a><button class="btn outline" type="button" id="reset">重設篩選</button></div></div>
         <form id="filters" class="filter-box">
           <label>擬上課日期<input type="date" name="date"></label>
           <label>課程時長<select name="duration"><option value="any">所有時長</option><option value="1">1 小時</option><option value="2">2 小時</option><option value="3" selected>3 小時</option><option value="4">4 小時</option><option value="5">5 小時</option><option value="6">6 小時</option><option value="full">全日／長課套票</option></select></label>
@@ -3563,17 +3608,6 @@ const sissBoard = "https://www.shigaskischool.com/ski-snowboard-lessons/snowboar
 const canyonsShiga = "https://canyons.jp/en/winter-tours/shiga-kogen-ski-school/";
 const rideLessons = "https://ride-shiga.com/experiences/ski-snowboarding-lessons/";
 
-window.ShigaFullDayGroups = [
-  { school: "sugiyama", price: 9500, note: "每人 · 4–12 歲雙板", source: sugiyamaLessons },
-  { school: "siss", price: 16500, note: "每人 · 13 歲起雙板／單板", source: sissSki },
-  { school: "siss", price: 17000, note: "每人 · 兒童雙板", source: sissSki },
-  { school: "ride", price: 21000, note: "每人 · 一般團課", source: rideLessons },
-  { school: "ride", price: 22000, note: "每人 · 4–12 歲兒童班", source: "https://ride-shiga.com/experiences/kids-group-lessons/" },
-  { school: "ys", price: 45000, note: "海外客自組團 · 4 人起，計價單位待確認", source: "https://ys-outdoorschool.com/ski-school/" },
-  { school: "skiwi", note: "校方只提供私人課" },
-  { school: "canyons", note: "志賀分校只提供私人課" },
-];
-
 window.ShigaCatalogue = {
   ys: {
     prices: [
@@ -3795,31 +3829,26 @@ function priceLabel(course) {
     : `<span class="money">${money.format(course.price)}</span>`;
 }
 
-function renderFocusCourses() {
-  const panels = [{ title: "全日團體課", rows: window.ShigaFullDayGroups }];
+function renderFocusPrivateCourses() {
   for (const session of ["am", "pm"]) {
     const quotes = options({ session, duration: "3", people: 2, language: "en", area: "any", budget: Infinity })
       .sort((a, b) => (a.price ?? a.published) - (b.price ?? b.published));
-    const rows = schools.map(school => {
-      const course = quotes.find(quote => quote.school === school.id);
-      if (!course) return { school: school.id, note: "未見公開價目" };
-      const timing = course.session === "unknown" ? "時段需確認" : course.slot;
-      const note = course.pending ? `每組公布價 · ${course.pending} · ${timing}` : `每組 · ${timing}`;
-      return { school: school.id, price: course.price ?? course.published, note, source: course.source };
-    });
-    panels.push({ title: `${sessions[session]}私人課`, rows });
-  }
 
-  document.querySelector("#focus-course-tables").innerHTML = panels.map(({ title, rows }, index) => `
-    <article class="panel focus-course-panel">
-      <h3 id="focus-course-${index}">${escape(title)}</h3>
-      <table aria-labelledby="focus-course-${index}"><thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead>
-        <tbody>${rows.map(row => `<tr>
-          <th scope="row"><a href="#school-${row.school}" data-school-link="${row.school}">${escape(schoolById[row.school].short)}</a></th>
-          <td>${row.price === undefined ? "" : external(row.source, money.format(row.price), "money")}<span class="secondary">${escape(row.note)}</span></td>
-        </tr>`).join("")}</tbody>
-      </table>
-    </article>`).join("");
+    document.querySelector(`#focus-private-${session}`).innerHTML = schools.map(school => {
+      const course = quotes.find(quote => quote.school === school.id);
+      let price = "";
+      let note = "未見公開價目";
+      if (course) {
+        const timing = course.session === "unknown" ? "時段需確認" : course.slot;
+        note = course.pending ? `每組公布價 · ${course.pending} · ${timing}` : `每組 · ${timing}`;
+        price = external(course.source, money.format(course.price ?? course.published), "money");
+      }
+      return `<tr>
+        <th scope="row"><a href="#school-${school.id}" data-school-link="${school.id}">${escape(schoolById[school.id].short)}</a></th>
+        <td>${price}<span class="secondary">${escape(note)}</span></td>
+      </tr>`;
+    }).join("");
+  }
 }
 
 function courseLabel(course) {
@@ -3893,11 +3922,11 @@ function renderSchools() {
   document.querySelector("#school-grid").innerHTML = filtered.map(school => `<article class="school-card" id="school-${school.id}" data-area="${school.area}">
     <header><span class="flag">${escape(school.areaName)}</span><h3>${escape(school.name)}</h3></header>
     <p>${escape(school.summary)}</p>
-    <dl>${item("適合誰", school.fit)}${item("適合程度", school.audience)}${item("教學語言", school.language)}${item("集合點", school.meeting)}${item("教練資歷", school.coaches)}</dl>
+    <dl>${item("適合誰", school.fit)}${item("適合程度", school.audience)}${item("教學語言", school.language)}${item("團體課價目", school.group)}${item("集合點", school.meeting)}${item("教練資歷", school.coaches)}</dl>
     <div class="school-pickup"><strong>${escape(pickupTypes[pickup[school.id].type])}</strong><p>${escape(pickup[school.id].summary)}</p><a href="#pickup-${school.id}" data-pickup-link="${school.id}">完整接送條款</a></div>
     ${school.conditions ? `<p class="alert-text">${escape(school.conditions)}</p>` : ""}
-    <details ${expanded.has(`school-${school.id}`) ? "open" : ""}><summary>查看時段、團課、費用和聯絡</summary><dl>
-    ${item("上課安排", school.logistics)}${item("費用條款", school.costs)}${item("團體課", school.group)}${item("預約必問", school.ask)}
+    <details ${expanded.has(`school-${school.id}`) ? "open" : ""}><summary>查看時段、費用和聯絡</summary><dl>
+    ${item("上課安排", school.logistics)}${item("費用條款", school.costs)}${item("預約必問", school.ask)}
     <dt>聯絡</dt><dd>${school.email ? `<a href="mailto:${escape(school.email)}">${escape(school.email)}</a><br>` : ""}${school.phones.map(phone => `<a href="tel:${escape(phone.replace(/[^+＋\d]/g, "").replace("＋", "+"))}">${escape(phone)}</a>`).join("<br>")}${school.whatsapp ? `<br>${external(school.whatsapp, "WhatsApp")}` : ""}</dd></dl>
     <div class="source-links">${school.links.map(link => external(link.url, link.label)).join("")}</div></details>
     <div class="row">${external(school.booking, "校方預約", "btn dark")}${external(school.source, "校方課程頁", "btn outline")}${shortlistButton(school)}<a href="#reviews" data-reviews="${school.id}">看評論及分析</a></div></article>`).join("");
@@ -4111,7 +4140,7 @@ reviewSearch.addEventListener("input", () => updateReviews());
 document.querySelector("#review-more").addEventListener("click", () => { reviewLimit += 24; updateReviews(false); });
 document.querySelector("#review-all").addEventListener("click", () => { reviewLimit = Infinity; updateReviews(false); });
 
-renderFocusCourses();
+renderFocusPrivateCourses();
 renderDecision();
 renderSchools();
 renderPickup();

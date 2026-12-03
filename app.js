@@ -93,31 +93,26 @@ function priceLabel(course) {
     : `<span class="money">${money.format(course.price)}</span>`;
 }
 
-function renderFocusCourses() {
-  const panels = [{ title: "全日團體課", rows: window.ShigaFullDayGroups }];
+function renderFocusPrivateCourses() {
   for (const session of ["am", "pm"]) {
     const quotes = options({ session, duration: "3", people: 2, language: "en", area: "any", budget: Infinity })
       .sort((a, b) => (a.price ?? a.published) - (b.price ?? b.published));
-    const rows = schools.map(school => {
-      const course = quotes.find(quote => quote.school === school.id);
-      if (!course) return { school: school.id, note: "未見公開價目" };
-      const timing = course.session === "unknown" ? "時段需確認" : course.slot;
-      const note = course.pending ? `每組公布價 · ${course.pending} · ${timing}` : `每組 · ${timing}`;
-      return { school: school.id, price: course.price ?? course.published, note, source: course.source };
-    });
-    panels.push({ title: `${sessions[session]}私人課`, rows });
-  }
 
-  document.querySelector("#focus-course-tables").innerHTML = panels.map(({ title, rows }, index) => `
-    <article class="panel focus-course-panel">
-      <h3 id="focus-course-${index}">${escape(title)}</h3>
-      <table aria-labelledby="focus-course-${index}"><thead><tr><th scope="col">學校</th><th scope="col">價格</th></tr></thead>
-        <tbody>${rows.map(row => `<tr>
-          <th scope="row"><a href="#school-${row.school}" data-school-link="${row.school}">${escape(schoolById[row.school].short)}</a></th>
-          <td>${row.price === undefined ? "" : external(row.source, money.format(row.price), "money")}<span class="secondary">${escape(row.note)}</span></td>
-        </tr>`).join("")}</tbody>
-      </table>
-    </article>`).join("");
+    document.querySelector(`#focus-private-${session}`).innerHTML = schools.map(school => {
+      const course = quotes.find(quote => quote.school === school.id);
+      let price = "";
+      let note = "未見公開價目";
+      if (course) {
+        const timing = course.session === "unknown" ? "時段需確認" : course.slot;
+        note = course.pending ? `每組公布價 · ${course.pending} · ${timing}` : `每組 · ${timing}`;
+        price = external(course.source, money.format(course.price ?? course.published), "money");
+      }
+      return `<tr>
+        <th scope="row"><a href="#school-${school.id}" data-school-link="${school.id}">${escape(schoolById[school.id].short)}</a></th>
+        <td>${price}<span class="secondary">${escape(note)}</span></td>
+      </tr>`;
+    }).join("");
+  }
 }
 
 function courseLabel(course) {
@@ -191,11 +186,11 @@ function renderSchools() {
   document.querySelector("#school-grid").innerHTML = filtered.map(school => `<article class="school-card" id="school-${school.id}" data-area="${school.area}">
     <header><span class="flag">${escape(school.areaName)}</span><h3>${escape(school.name)}</h3></header>
     <p>${escape(school.summary)}</p>
-    <dl>${item("適合誰", school.fit)}${item("適合程度", school.audience)}${item("教學語言", school.language)}${item("集合點", school.meeting)}${item("教練資歷", school.coaches)}</dl>
+    <dl>${item("適合誰", school.fit)}${item("適合程度", school.audience)}${item("教學語言", school.language)}${item("團體課價目", school.group)}${item("集合點", school.meeting)}${item("教練資歷", school.coaches)}</dl>
     <div class="school-pickup"><strong>${escape(pickupTypes[pickup[school.id].type])}</strong><p>${escape(pickup[school.id].summary)}</p><a href="#pickup-${school.id}" data-pickup-link="${school.id}">完整接送條款</a></div>
     ${school.conditions ? `<p class="alert-text">${escape(school.conditions)}</p>` : ""}
-    <details ${expanded.has(`school-${school.id}`) ? "open" : ""}><summary>查看時段、團課、費用和聯絡</summary><dl>
-    ${item("上課安排", school.logistics)}${item("費用條款", school.costs)}${item("團體課", school.group)}${item("預約必問", school.ask)}
+    <details ${expanded.has(`school-${school.id}`) ? "open" : ""}><summary>查看時段、費用和聯絡</summary><dl>
+    ${item("上課安排", school.logistics)}${item("費用條款", school.costs)}${item("預約必問", school.ask)}
     <dt>聯絡</dt><dd>${school.email ? `<a href="mailto:${escape(school.email)}">${escape(school.email)}</a><br>` : ""}${school.phones.map(phone => `<a href="tel:${escape(phone.replace(/[^+＋\d]/g, "").replace("＋", "+"))}">${escape(phone)}</a>`).join("<br>")}${school.whatsapp ? `<br>${external(school.whatsapp, "WhatsApp")}` : ""}</dd></dl>
     <div class="source-links">${school.links.map(link => external(link.url, link.label)).join("")}</div></details>
     <div class="row">${external(school.booking, "校方預約", "btn dark")}${external(school.source, "校方課程頁", "btn outline")}${shortlistButton(school)}<a href="#reviews" data-reviews="${school.id}">看評論及分析</a></div></article>`).join("");
@@ -409,7 +404,7 @@ reviewSearch.addEventListener("input", () => updateReviews());
 document.querySelector("#review-more").addEventListener("click", () => { reviewLimit += 24; updateReviews(false); });
 document.querySelector("#review-all").addEventListener("click", () => { reviewLimit = Infinity; updateReviews(false); });
 
-renderFocusCourses();
+renderFocusPrivateCourses();
 renderDecision();
 renderSchools();
 renderPickup();
